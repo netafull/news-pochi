@@ -1,6 +1,30 @@
 {
- "generated": "2026-11-30T00:45:19Z",
+ "generated": "2026-11-30T01:45:10Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/apple-intelligence-609348/",
+   "title": "Siri AIは1日20トークンか〜iOS27.3の機能別上限値をリーカーが報告",
+   "blog": "iphone-mania",
+   "published": "2026-11-30T01:34:29Z",
+   "summary": "iOS27.3におけるSiri AIなどの1日の利用上限について、機能ごとの具体的な数字をリーカーが報告しました。pdfu氏によると、Siri AIの標準枠は端末ごとに1日20トークンです。iCloud+の2TBプランで […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/30/siri-ai-request-iphone.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/11/30/231120.html",
+   "title": "UQ WiMAX、Netflixの料金改定に伴い｢ギガ放題プラスS Netflixパック｣と｢ギガ放題プラス Netflixパック｣の料金を来年6月より値上げ",
+   "blog": "taisy0",
+   "published": "2026-11-30T01:20:39Z",
+   "summary": "本日、UQコミュニケーションズが、2026年11月14日からのNetflixの料金改定に伴い、UQ WiMAXの「ギガ放題プラスS Netflixパック」「ギガ放題プラス Netflixパック」の料金を2027年6月1日 […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/11/th_UQ-WiMAX.jpg"
+  },
+  {
+   "url": "https://gori.me/macmini/173227",
+   "title": "M5 Pro Mac mini、Amazonブラックフライデーで3万円引き。24GBの壁を越えないなら買いでいい",
+   "blog": "gorime",
+   "published": "2026-11-30T01:18:09Z",
+   "summary": "M5 Pro搭載のMac miniが、Amazonブラックフライデーで10％オフ、3万円引きになった。実機でレビューした僕の答えは、動画の書き出しと7B〜14BのローカルAIなら十分速く、32Bの大きなモデルは24GBでは厳しい。家で動かし…",
+   "image": "https://gori.me/uploads/2026/07/Apple-EDIX-Booth-The-Lab-Experience-58-800x534.jpg"
+  },
   {
    "url": "https://gori.me/iphone/iphone-news/173221",
    "title": "iPhone Duoの画面割れ、交換より修理優先へ。ライブ中に割れた配信者も話題に",
@@ -2544,30 +2568,6 @@
    "published": "2026-11-23T01:45:23Z",
    "summary": "iOSの内部コードから未公開機能や仕様を見つけて投稿してきたリーカーのpdfu氏（＠itspdfu）が、新たにX（旧Twitter）にてiPhone Duoのロック画面に関する興味深い情報を共有しています。 同氏の投稿に […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/23/iPhone-duo-pdfu-1123_3.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/mac-608985/",
-   "title": "MacBook Neo 2はA19 Proと12GBメモリ搭載で2027年春発表と予想",
-   "blog": "iphone-mania",
-   "published": "2026-11-23T01:18:12Z",
-   "summary": "Appleがエントリー向けノートパソコン市場への参入を目的に投入したMacBook Neoについて、次期モデル（仮称：MacBook Neo 2）の最新情報を、Bloombergのマーク・ガーマン記者がニュースレター「P […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/23/MacBook-Neo-2-AC-1123.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/11/23/230793.html",
-   "title": "X、タイムラインを誤って更新した際に元の位置に戻れるボタンを準備中",
-   "blog": "taisy0",
-   "published": "2026-11-23T01:05:57Z",
-   "summary": "Xが、タイムラインを誤って更新してしまった際に元の位置に戻れる機能を準備していることが分かりました。 これはリバースエンジニアのAaron氏が発見したもので、タイムラインの更新を元に戻す機能を準備中とのこと。 タイムライ […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/11/xtimelineundobutton.jpg"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0213159.html",
-   "title": "iPhone Duo、ロック画面のウィジェットが2か所に増える可能性｜右端に縦並びでテスト中か",
-   "blog": "netaful-apple",
-   "published": "2026-11-23T01:00:00Z",
-   "summary": "MacRumorsによると、AppleはiPhone Duoのロック画面で、ウィジェットを置けるエリアをもう1か所増やす実験的なインターフェースをテストしているそうです。 右端に縦並びの「Complication Col... 投稿 iPh…",
-   "image": "https://netaful.jp/wp-content/uploads/2026/11/iphone-duo-compli-column-485x547.jpg"
   }
  ]
 }
