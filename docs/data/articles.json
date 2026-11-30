@@ -1,6 +1,30 @@
 {
- "generated": "2026-11-30T08:45:11Z",
+ "generated": "2026-11-30T09:45:12Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/ipad-609358/",
+   "title": "iPadOS27.3でiPadに追加される注目の3つの機能",
+   "blog": "iphone-mania",
+   "published": "2026-11-30T09:32:22Z",
+   "summary": "次期アップデートiPadOS27.3ではウインドウ操作の効率化やカメラのSiriモード、フリーボードの強化など3つの注目機能が追加される見込みです。本記事では単なる機能紹介にとどまらず、過去のiPadOSからの変化や実用 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/30/802b32dc0ac959dc9044e2337f78f4e7.jpeg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-609350/",
+   "title": "iPhoneのロック画面が広告だらけ？iOS28で通知の刷新が噂",
+   "blog": "iphone-mania",
+   "published": "2026-11-30T09:15:44Z",
+   "summary": "ロック画面の通知を開いたら、注文の連絡ではなくクーポンの案内だった、という経験はないでしょうか。海外メディアは11月25日（現地時間）、規約に反する通知広告とiOS28の通知の噂を伝えました。何が違反にあたるのかを整理し […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/30/aedef738737ee427fd335ef882ca3301.png"
+  },
+  {
+   "url": "https://www.macotakara.jp/sale/entry-52473.html",
+   "title": "Amazon、Apple Gift Cardデジタル版ギフトカード購入で5%分のAmazonポイント付与するキャンペーンを実施中（12/7まで）",
+   "blog": "macotakara",
+   "published": "2026-11-30T08:55:01Z",
+   "summary": "プライム会員限定セール プライム会員に5%分Amazonポイント付与（ポイントアップキャンペーン同時開催中） Amazon.co.jpが、1回の注文につき5,000円以上の購入を対象に「プライム会員限定セール プライム会員に5%分Amazo…",
+   "image": "https://www.macotakara.jp/archives/001/202611/8fc988df1591b990.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/11/30/231128.html",
    "title": "アスクがUnihertzのQWERTY物理キーボード搭載スマホ「Titan 2 Elite」を取り扱い開始",
@@ -2560,30 +2584,6 @@
    "published": "2026-11-23T10:08:46Z",
    "summary": "海外メディアの報道によると、iOS27の純正カレンダーに、文章入力とSiri AIによる予定の一括登録などの新機能が加わりました。欄を1つずつ埋める手間がどう減るのか、学校行事やシフト、会議でどう使い分けるか、自動で入っ […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/23/9ec404bd2ae583b8c769fadeb5a43626.png"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-59/entry-52421.html",
-   "title": "iPhone Duo 対応アプリのまとめ",
-   "blog": "macotakara",
-   "published": "2026-11-23T09:44:51Z",
-   "summary": "iPhone Duo App Store iPhone Duo対応アプリのまとめです。 iPhone用アプリのフレキシブル表示も含まれています。 2026年10月22日( 木 ) Amazon、電子書籍アプリ「Amazon Kindle」が…",
-   "image": "https://www.macotakara.jp/archives/001/202611/f86f1cceea4a3787.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-287559/",
-   "title": "リュウジの至高のレシピ ポテトサラダ【ファミリーマート】美味しいポテトサラダです!!",
-   "blog": "inukichi",
-   "published": "2026-11-23T09:00:00Z",
-   "summary": "【商品紹介】 ファミリーマートの商品「リュウジの至高のレシピ ポテトサラダ」を食べてみました。 料理研究家リュウジ氏監修商品です。ガーリックとブラックペッパーを効かせた、パンチのあるポテトサラダです。たまねぎの食感とベー […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/11/2026112146.jpg"
-  },
-  {
-   "url": "https://shingekifood.com/entry/2026/11/23/174556",
-   "title": "ローソン「盛りすぎ！バスチー」が最高！数量限定でお得、人気スイーツが約50％増量",
-   "blog": "shingeki",
-   "published": "2026-11-23T08:45:56Z",
-   "summary": "【進撃のグルメ】ローソン「盛りすぎ！バスチー」 毎日、進撃の正直レビューをお届けします。 2026年11月23日（月）より、ローソンが「盛りすぎ！バスチー-バスク風チーズケーキ-（324円）」を新発売しました。 北海道産生クリームと3種類の…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/1972fcc75d86ce9b1cfca0286f24e939f6f1c6d3/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261123%2F20261123174010.jpg"
   }
  ]
 }
