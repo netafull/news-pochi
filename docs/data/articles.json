@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-01T04:45:18Z",
+ "generated": "2026-12-01T05:45:19Z",
  "articles": [
+  {
+   "url": "https://gori.me/apps/iphone-app-news/173293",
+   "title": "iPhoneのApp Storeにスパイウェアが約半年。回線テストを装い、11回の更新で審査を通過",
+   "blog": "gorime",
+   "published": "2026-12-01T05:41:18Z",
+   "summary": "iPhoneのApp Storeに、回線テストアプリ「MySupport」を装ったスパイウェア「UltraMob」が約半年並んでいた。合い言葉を入れるとマイクや位置情報、写真・動画に触れられる作りで、11回の更新で審査を通過した。被害者は見…",
+   "image": "https://gori.me/uploads/2026/12/1796103275654-pongracz-noemi-whR6dMp_4OI-unsplash-800x534.jpg"
+  },
+  {
+   "url": "https://supersalariedman.blogspot.com/2024/12/godiva_10.html",
+   "title": "実食！GODIVAどらもっちダブルショコラ（ローソン）カロリー糖質は？",
+   "blog": "supersalariedman",
+   "published": "2026-12-01T05:36:10Z",
+   "summary": "ローソンから「Uchi Café×GODIVAどらもっちダブルショコラ」登場！ 2026年12月！まるっとわかるキャプテン福田の実食レビュー！ローソンから「Uchi Café×GODIVAどらもっちダブルショコラ」新発売！カロリー糖質も記載…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhoft1ZA9qRILwjGpb0YMxnYUamo6l8mApqgw9Wki9ronI-UFyhe5utctd-ocWk9Uz6MoHbYYFHOScwLzEbm5o6jv6rEACxVT1DglxD7zb2u8t2HdgxUf39-t2YqgxV9yPPz0A1NmZ5eXHH1bJDVAMOKvkN1gmKrdYuG5lNNM2w4-pAmAygThZgku0Lp1n/s72-w640-h344-c/IMG_E3976.JPG"
+  },
+  {
+   "url": "https://gori.me/google/google-news/173288",
+   "title": "Google、検索履歴はオンのままAI学習だけ断れる設定を追加。提供は今後数カ月かけて段階的に",
+   "blog": "gorime",
+   "published": "2026-12-01T05:13:18Z",
+   "summary": "Googleが、検索サービス履歴をオンにしたまま、今後の利用データを生成AIの学習に使わせない設定を追加する。対象は検索、マップなど。これまでは履歴自体をオフにするしかなかった。提供は今後数カ月かけて世界で段階的に進み、日本での提供開始日は…",
+   "image": "https://gori.me/uploads/2026/12/1796101900299-search-services-history-controls-800x431.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/01/231168.html",
+   "title": "｢iPhone 18e｣のものとされるダミーユニットの写真——ついにDynamic Islandを採用か",
+   "blog": "taisy0",
+   "published": "2026-12-01T05:02:03Z",
+   "summary": "リーカーのSonny Dickson氏が、Appleが来春に発売すると言われている「iPhone 18e」のものとされるダミーユニットの写真を公開しています。 これが本当に「iPhone 18e」の図面等をもとに作成され […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/iphone18edummy.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/01/231164.html",
+   "title": "LINEで相手の友だちリストから自分を消せる｢プレミアムブロック｣が今冬以降に有料会員向けに利用可能に——明日から｢LINEラボ｣で先行無料提供を開始",
+   "blog": "taisy0",
+   "published": "2026-12-01T04:56:18Z",
+   "summary": "本日、LINEヤフーが、月額制サービス「LYPプレミアム」の「LYPプレミアム スタンダードプラン」および「LYPプレミアム with Netflix」の新たな会員特典として、通常の「ブロック」機能に加え、自分のプロフィ […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/linePremiumblock1.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/01/231161.html",
    "title": "Nothing、｢Ear (note)｣の発売に合わせて録音した音声を整理・分析できる新アプリ｢Essential｣をリリースへ——iOSやデスクトップにも対応",
