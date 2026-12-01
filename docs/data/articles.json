@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-01T20:45:12Z",
+ "generated": "2026-12-01T21:45:15Z",
  "articles": [
+  {
+   "url": "https://gori.me/google/google-news/173315",
+   "title": "Google Search ConsoleにAI機能のクリック数とCTRが追加。これまで見えたのは表示回数だけ",
+   "blog": "gorime",
+   "published": "2026-12-01T21:30:38Z",
+   "summary": "GoogleがSearch Consoleに、AI OverviewsとAIモードのクリック数とCTRを追加した。AI検索の話題をまとめたクエリグループやインプレッションシェア、YouTubeやXなどSNS・動画のレポートも加わる。Favo…",
+   "image": "https://gori.me/uploads/2026/12/1796157351335-Blog_Ecosystem_1125-width-800x450.jpeg"
+  },
+  {
+   "url": "https://gori.me/apps/watch-app-news/173314",
+   "title": "Claudeの公式Apple Watchアプリがリリース！全プラン対応、音声入力・スピーカー返答が基本",
+   "blog": "gorime",
+   "published": "2026-12-01T21:00:09Z",
+   "summary": "Anthropicが、Apple Watch向けの「Claude」アプリを米国時間12月1日に公開した。Freeを含む全プランで使え、起動すると音声モードで待ち受ける。過去の会話をタップして再開することもできる。必要なのはwatchOS 2…",
+   "image": "https://gori.me/uploads/2026/12/1796156686886-Claude-Watch-App-02-800x600.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/apple-609453/",
    "title": "NAND価格が約2年ぶり下落 DRAM高騰も鈍化でiPhone値上げに歯止めか",
