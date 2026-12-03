@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-03T22:45:17Z",
+ "generated": "2026-12-03T23:45:17Z",
  "articles": [
+  {
+   "url": "https://taisy0.com/2026/12/04/231279.html",
+   "title": "一部のM5搭載Macと｢Studio Display XDR｣など120Hz以上のリフレッシュレート対応ディスプレイの組み合わせで動きがカクつく問題が報告される",
+   "blog": "taisy0",
+   "published": "2026-12-03T23:35:58Z",
+   "summary": "MacRumorsによると、M5 Pro/M5 Max/M5 Ultraチップを搭載したMacのユーザーから、Appleの「Studio Display XDR」やその他の120Hz以上のリフレッシュレートに対応したディ […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/maxresdefault.jpg"
+  },
+  {
+   "url": "https://gori.me/mac/mac-news/173382",
+   "title": "Studio Display XDR＋M5 Pro以上のMac、120Hzでカクつく不具合が報告。60Hzに下げれば解消",
+   "blog": "gorime",
+   "published": "2026-12-03T22:48:47Z",
+   "summary": "M5 Pro、M5 Max、M5 Ultra搭載のMacで、Studio Display XDRなど120Hz以上の外部ディスプレイを使うとスクロールがカクつく不具合が報告されている。内蔵ディスプレイでは起きず、60Hzに下げれば止まる。原…",
+   "image": "https://gori.me/uploads/2026/12/1796337879433-Hands-on-with-iPad-mini-A20-Pro-and-MacBook-Pro-PROLED-Display-52-800x534.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/04/231277.html",
    "title": "Apple、2026年の｢App Store Awards｣を発表——今年のベストiPhoneアプリは｢(Not Boring) Camera｣",
@@ -8,6 +24,14 @@
    "published": "2026-12-03T22:30:00Z",
    "summary": "本日、Appleが、2026年のベストアプリとベストゲームを作った開発者を称える「App Store Awards」の受賞作を発表しました。 2026年の「App Store Awards」では、iPhone、iPad、 […]",
    "image": "https://taisy0.com/wp-content/uploads/2025/12/AppStoreAwards2025.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-289662/",
+   "title": "ミルクティーオールドファッションドーナツ【セブンイレブン】ミルクティーの味わいを楽しめるドーナツです!!",
+   "blog": "inukichi",
+   "published": "2026-12-03T22:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの今週の新商品「ミルクティーオールドファッションドーナツ」を食べてみました。 オールドファッション生地に紅茶風味のシロップを染み込ませ、ミルクティー風味のコーチングやザクザク食感のクッキー・ク […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122638-2.jpg"
   },
   {
    "url": "https://gori.me/apple/apple-news/173376",
@@ -2592,22 +2616,6 @@
    "published": "2026-11-27T00:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「新潟県産コシヒカリおむすび 厚切り牛たん」を食べてみました。 香ばしく焼き上げた厚切りの牛たんを中具にしたおむすびです。 298円（税込321.84円） 2026年11月24日 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/05/2026113318.jpg"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0216244.html",
-   "title": "「iPhone 20 Pro」にセラミック採用の限定モデルか｜20周年モデルの部品をリーカーが入手",
-   "blog": "netaful-apple",
-   "published": "2026-11-26T23:45:00Z",
-   "summary": "MacRumorsによると、Appleは2027年の発売が見込まれる20周年記念の「iPhone 20 Pro」に、セラミックを使った限定モデルを用意する可能性があるそうです。 「iPhone 20 Pro」の限定モデル... 投稿 「iP…",
-   "image": "https://netaful.jp/wp-content/uploads/2025/10/iphone-sample-485x392.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/11/27/231015.html",
-   "title": "｢Insta360 Ace Pro 3｣のプロモーション資料が流出——特徴やスペックが明らかに",
-   "blog": "taisy0",
-   "published": "2026-11-26T23:08:45Z",
-   "summary": "Insta360は中国で12月1日にフラッグシップアクションカメラ「Insta360 Ace Pro 3」を発表予定ですが、リーカーのIgor Bogdanov氏が、「Insta360 Ace Pro 3」のマーケティン […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/10/insta360acepro3leak.jpg"
   }
  ]
 }
