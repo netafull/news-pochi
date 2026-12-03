@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-03T04:45:14Z",
+ "generated": "2026-12-03T05:45:13Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/sale-609506/",
+   "title": "iPhone18 Pro向け純正アクセサリーなどが、ヨドバシで15%割引セール中",
+   "blog": "iphone-mania",
+   "published": "2026-12-03T05:03:21Z",
+   "summary": "ヨドバシ・ドット・コムで2026年12月27日まで「Apple製品 Holidayキャンペーン」が開催されており、iPhone18 Pro向け純正ケースなどが、通常価格から15%割引で販売されています。 「Apple製品 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/03/yodobashi-holiday.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-609508/",
+   "title": "カメラのないiPhoneが登場！約68万円からの改造品は誰向け？",
+   "blog": "iphone-mania",
+   "published": "2026-12-03T05:00:14Z",
+   "summary": "ウクライナの高級カスタムブランドLischynaが、カメラなどをハードウェアから無効化できるiPhone「STEALTH」シリーズを展開しています。 iPhone Air、iPhone18 Pro（Max）、iPhone […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/03/90f95247ac1aa4fce5f724cb5c4aa49c.png"
+  },
   {
    "url": "https://gori.me/iphone/iphone-news/173357",
    "title": "カメラもFace IDも無い、67万円のiPhoneが登場。マイクは隔離、解錠はパスコードだけ",
@@ -2672,14 +2688,6 @@
    "published": "2026-11-26T06:00:00Z",
    "summary": "【商品紹介】 ローソンの商品「盛りすぎ！ソース焼そば」を食べてみました。 香ばしい香りとコクのある甘めのソースが食欲そそるソース焼そば。麺重量は通常規格の1.5倍！総重量は600gオーバー！ 559円(税込) 発売日 2 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/01/2026111661.jpg"
-  },
-  {
-   "url": "https://gori.me/iphone/iphone-news/173098",
-   "title": "iPhoneのSafariは初期60Hz。機能フラグを切れば120Hzにできるって知ってた？",
-   "blog": "gorime",
-   "published": "2026-11-26T05:20:47Z",
-   "summary": "iPhoneのSafariは、120Hz対応の画面でもJavaScriptで描く動きとタッチ入力を初期状態で毎秒60回に抑えている。僕のiPhoneとMacでも60と出たが、機能フラグをオフにするとSafariは120Hzになった。iPho…",
-   "image": "https://gori.me/uploads/2026/11/1795641054855-Safari-FPS-Rendering-test-800x450.jpg"
   }
  ]
 }
