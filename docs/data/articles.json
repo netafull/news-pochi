@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-03T03:45:21Z",
+ "generated": "2026-12-03T04:45:14Z",
  "articles": [
+  {
+   "url": "https://gori.me/iphone/iphone-news/173357",
+   "title": "カメラもFace IDも無い、67万円のiPhoneが登場。マイクは隔離、解錠はパスコードだけ",
+   "blog": "gorime",
+   "published": "2026-12-03T04:34:40Z",
+   "summary": "Lischynaが、カメラとFace IDを外したiPhoneの「Stealth」特別版を発表した。対象はiPhone 18 Pro（Max）、iPhone Duo、iPhone Airで、価格は4,200ドルから。マイクの隔離、USB-C…",
+   "image": "https://gori.me/uploads/2026/12/1796271729056-NoCamera-iphone18pro-iphoneduo-800x450.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/03/231249.html",
    "title": "Microsoft、｢XBOX ワイヤレス ヘッドセット｣の新モデルを準備中",
@@ -2672,30 +2680,6 @@
    "published": "2026-11-26T05:20:47Z",
    "summary": "iPhoneのSafariは、120Hz対応の画面でもJavaScriptで描く動きとタッチ入力を初期状態で毎秒60回に抑えている。僕のiPhoneとMacでも60と出たが、機能フラグをオフにするとSafariは120Hzになった。iPho…",
    "image": "https://gori.me/uploads/2026/11/1795641054855-Safari-FPS-Rendering-test-800x450.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/11/26/230944.html",
-   "title": "Apple、インドでは7店舗目となる新しい直営店｢Apple Kukatpally｣を12月10日にオープンへ——オリジナル壁紙も配布中",
-   "blog": "taisy0",
-   "published": "2026-11-26T04:35:27Z",
-   "summary": "Appleが、現地時間の12月10日、インドに新しい直営店「Apple Kukatpally」をオープンすることを案内しています。 「Apple Kukatpally」は、インドのハイデラバードにあるショッピングモール「 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/11/apple_wallpaper_kukatpally_desktop.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/11/26/230940.html",
-   "title": "ディーフ、iPhone 18 Pro/Duoのリアカメラ全体を保護する「HYBRID CAMERA PROTECTOR」を発売",
-   "blog": "taisy0",
-   "published": "2026-11-26T04:30:14Z",
-   "summary": "ディーフが、iPhoneのカメラレンズ部分を保護する「HYBRID CAMERA PROTECTOR」を発売しました。 「HYBRID CAMERA PROTECTOR」は、iPhoneの大きく飛び出したカメラレンズ部分 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/11/HYBRID-CAMERA-PROTECTOR-41.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609228/",
-   "title": "折りたたみiPadは2029年以降か〜iPadへのmacOS搭載や新製品計画の最新情報",
-   "blog": "iphone-mania",
-   "published": "2026-11-26T03:50:10Z",
-   "summary": "Bloombergのマーク・ガーマン記者が、「Power On」ポッドキャストの質疑応答回で、iPadへのmacOS搭載や折りたたみiPadの開発状況、2027年春に登場すると噂される「iPhone Air 2」について […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/26/MacBook-Air-OLED-AH-1126.jpg"
   }
  ]
 }
