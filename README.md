@@ -14,7 +14,7 @@ https://news.netaful.jp/ — ニュース系ブログのRSSを系統別（Apple�
 | `scripts/fetch_feeds.py` | フィード取得→正規化→前回分と合流→`docs/data/` 出力（標準ライブラリのみ） |
 | `build.py` | `static/` から `docs/`（HTML・CSS・JS・アセット・robots・sitemap・CNAME）を生成 |
 | `static/app.js`, `static/style.css` | 画面。`app.js` 前半は純粋関数（呪文・購読モデル・絞り込み・日時） |
-| `static/assets/` | アイコン・OGP。元は `~/Desktop/Claude/pochi-branding` の `python3 make_branding.py news`（配置先をここに向けてある） |
+| `static/assets/` | アイコン・OGP。元は `~/Documents/Claude/Code/pochi-branding` の `python3 make_branding.py news`（配置先をここに向けてある） |
 | `docs/` | **生成物。手で直さない**。`docs/data/articles.json`・`status.json`・`blogs.json` は fetch の出力 |
 | `tests/` | `python3 -m unittest discover -s tests`（JSのテストは macOS の osascript が必要。無ければスキップ） |
 | `.github/workflows/update.yml` | 更新（workflow_dispatch のみ） |
