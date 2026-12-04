@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-03T23:45:17Z",
+ "generated": "2026-12-04T00:45:19Z",
  "articles": [
+  {
+   "url": "https://netaful.jp/apple/0216860.html",
+   "title": "Apple、2026年の「App Store Awards」発表｜今年を代表するアプリ＆ゲーム17本",
+   "blog": "netaful-apple",
+   "published": "2026-12-04T00:00:00Z",
+   "summary": "Appleが、2026年の「App Store Awards」の受賞作を発表しました。今年を代表するアプリとゲーム17本が選ばれています。 受賞作は、45本のファイナリストの中から、世界中のApp Storeエディターに... 投稿 App…",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/app-store-awards-2026-485x314.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/04/231283.html",
+   "title": "Microsoftの開発者向けカンファレンス｢Build｣、来年は6月9日〜10日に開催へ",
+   "blog": "taisy0",
+   "published": "2026-12-03T23:47:59Z",
+   "summary": "少し早いですが、米Microsoftが、毎年恒例の開発者向けカンファレンス「Build」を来年は現地時間の6月9日〜10日に開催することを発表しました。 「Build 2027」は現地時間の6月9日〜10日に米サンフラン […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/th_Microsoft-Build-2027.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/ios-609543/",
+   "title": "App Storeのサブスク最大100人分購入へ〜ファミリー共有との違いは？",
+   "blog": "iphone-mania",
+   "published": "2026-12-03T23:46:24Z",
+   "summary": "Appleは、2026年6月の世界開発者会議（WWDC）で発表していたApp Storeの自動更新型サブスクリプションの「グループ購入」について、詳しい技術仕様を開発者向けに公開しました。 購入者を含む最大100人が対象 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/04/1c5cde48395dc1008055be714da5a032.png"
+  },
   {
    "url": "https://taisy0.com/2026/12/04/231279.html",
    "title": "一部のM5搭載Macと｢Studio Display XDR｣など120Hz以上のリフレッシュレート対応ディスプレイの組み合わせで動きがカクつく問題が報告される",
@@ -8,6 +32,14 @@
    "published": "2026-12-03T23:35:58Z",
    "summary": "MacRumorsによると、M5 Pro/M5 Max/M5 Ultraチップを搭載したMacのユーザーから、Appleの「Studio Display XDR」やその他の120Hz以上のリフレッシュレートに対応したディ […]",
    "image": "https://taisy0.com/wp-content/uploads/2026/12/maxresdefault.jpg"
+  },
+  {
+   "url": "https://netaful.jp/iphone/0216837.html",
+   "title": "「iPhone 20 Pro」の噂：チタンフレームが復活か？チタンパウダーの発注が急増",
+   "blog": "netaful-apple",
+   "published": "2026-12-03T23:00:00Z",
+   "summary": "MacRumorsによると、2027年に納品予定のチタンパウダーの発注が大幅に増えていて、20周年記念モデルの「iPhone 20 Pro」でチタンフレームが復活する見方が強まっています。 「iPhone 20 Pro」... 投稿 「iP…",
+   "image": "https://netaful.jp/wp-content/uploads/2025/10/iphone-sample-485x392.jpg"
   },
   {
    "url": "https://gori.me/mac/mac-news/173382",
@@ -2608,14 +2640,6 @@
    "published": "2026-11-27T00:49:25Z",
    "summary": "毎日、進撃の正直レビューをお届けします。 2026年11月27日（金）から11月29日（日）までの3日間限定、不二家洋菓子店が「半額キャンペーン」を実施しています。 不二家のブラックフライデー、「チョコ生ケーキ（小物）」と「ホワイトチョコ生…",
    "image": "https://cdn.image.st-hatena.com/image/scale/4f252df3db077547a2882e8e5fd255d500a93a67/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261030%2F20261030174534.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-250653/",
-   "title": "【2026年11月24日発売】新潟県産コシヒカリおむすび 厚切り牛たん【セブンイレブン】牛たんを使った美味しいおむすびです!!",
-   "blog": "inukichi",
-   "published": "2026-11-27T00:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの今週の新商品「新潟県産コシヒカリおむすび 厚切り牛たん」を食べてみました。 香ばしく焼き上げた厚切りの牛たんを中具にしたおむすびです。 298円（税込321.84円） 2026年11月24日 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/05/2026113318.jpg"
   }
  ]
 }
