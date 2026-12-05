@@ -153,9 +153,12 @@ def parse_date(s):
             dt = datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
         except ValueError:
             return None
-    if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=datetime.timezone.utc)
-    return dt.astimezone(datetime.timezone.utc)
+    try:
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return dt.astimezone(datetime.timezone.utc)
+    except OverflowError:  # 0001-01-01T00:00:00+05:00 のようにUTC換算で範囲外になる日付は「日付なし」扱い
+        return None
 
 
 def iso(dt):
@@ -197,42 +200,53 @@ def parse_feed(data):
         raise ValueError(f"RSS/Atomではない: <{kind}>")
     out = []
     for it in items:
-        url = ""
-        if kind == "feed":
-            links = children(it, "link")
-            alt = [l for l in links if l.get("rel") in (None, "alternate")]
-            url = (alt[0].get("href") if alt else "") or ""
-        else:
-            url = first_text(it, "link")
-            if not is_http(url):
-                g = first_text(it, "guid")
-                url = g if is_http(g) else ""
-        url = url.strip()
-        title = clean_text(first_text(it, "title"))
-        if not is_http(url) or not title:
+        try:
+            r = _parse_item(it, kind)
+        except (ValueError, OverflowError) as e:  # 壊れた記事1件でフィード全体を失敗させない
+            print(f"記事を捨てた（{type(e).__name__}: {e}）", file=sys.stderr)
             continue
-        # 本文: 要約には description / summary を優先し、無ければ content。画像探しには両方を使う
-        desc = first_text(it, "description", "summary")
-        full = first_text(it, "content") if kind == "feed" else first_text(it, "encoded")
-        cats = []
-        for c in children(it, "category"):
-            v = c.get("term") or "".join(c.itertext())
-            if v and v.strip():
-                cats.append(v.strip())
-        for c in children(it, "subject"):  # dc:subject
-            v = "".join(c.itertext()).strip()
-            if v:
-                cats.append(v)
-        date = parse_date(first_text(it, "pubDate", "published", "updated", "date"))
-        out.append({
-            "url": normalize_url(url),
-            "title": title,
-            "published": date,
-            "summary": make_summary(desc or full),
-            "image": find_image(it, (full or "") + "\n" + (desc or "")),
-            "categories": cats,
-        })
+        if r:
+            out.append(r)
     return out
+
+
+def _parse_item(it, kind):
+    """記事1件 → dict。URL・タイトルが無ければ None。壊れていれば ValueError/OverflowError。"""
+    url = ""
+    if kind == "feed":
+        links = children(it, "link")
+        alt = [l for l in links if l.get("rel") in (None, "alternate")]
+        url = (alt[0].get("href") if alt else "") or ""
+    else:
+        url = first_text(it, "link")
+        if not is_http(url):
+            g = first_text(it, "guid")
+            url = g if is_http(g) else ""
+    url = url.strip()
+    title = clean_text(first_text(it, "title"))
+    if not is_http(url) or not title:
+        return None
+    # 本文: 要約には description / summary を優先し、無ければ content。画像探しには両方を使う
+    desc = first_text(it, "description", "summary")
+    full = first_text(it, "content") if kind == "feed" else first_text(it, "encoded")
+    cats = []
+    for c in children(it, "category"):
+        v = c.get("term") or "".join(c.itertext())
+        if v and v.strip():
+            cats.append(v.strip())
+    for c in children(it, "subject"):  # dc:subject
+        v = "".join(c.itertext()).strip()
+        if v:
+            cats.append(v)
+    date = parse_date(first_text(it, "pubDate", "published", "updated", "date"))
+    return {
+        "url": normalize_url(url),
+        "title": title,
+        "published": date,
+        "summary": make_summary(desc or full),
+        "image": find_image(it, (full or "") + "\n" + (desc or "")),
+        "categories": cats,
+    }
 
 
 def strip_suffix(title, suffix):
@@ -289,13 +303,16 @@ def run(config, bundle, fetcher, existing_articles, old_status, now):
     suffix = {b["id"]: b.get("title_suffix", "") for b in blogs}
     existing_articles = [{**a, "title": strip_suffix(a.get("title", ""), suffix.get(a.get("blog"), ""))}
                          for a in existing_articles]
+    # 日付なしの記事は、保存済みの同じURLの published を引き継ぐ（毎時「新着」になって7日で消えないのを防ぐ）
+    prev_published = {normalize_url(a.get("url", "")): a["published"]
+                      for a in existing_articles if isinstance(a.get("published"), str)}
     for b in blogs:
         prev = (old_status or {}).get("blogs", {}).get(b["id"], {})
         errors, ok_count, kept, excluded, imgs = [], 0, [], 0, 0
         for feed in b["feeds"]:
             try:
                 raw = parse_feed(fetcher.get(feed))
-            except (FetchError, ValueError) as e:
+            except (FetchError, ValueError, OverflowError) as e:
                 errors.append(f"{feed}: {e}")
                 continue
             ok_count += 1
@@ -309,7 +326,10 @@ def run(config, bundle, fetcher, existing_articles, old_status, now):
                 pub = r["published"] or now
                 if pub > now + datetime.timedelta(days=1):
                     pub = now
-                kept.append({"url": r["url"], "title": strip_suffix(r["title"], b.get("title_suffix", "")), "blog": b["id"], "published": iso(pub),
+                published = iso(pub)
+                if r["published"] is None and r["url"] in prev_published:
+                    published = prev_published[r["url"]]
+                kept.append({"url": r["url"], "title": strip_suffix(r["title"], b.get("title_suffix", "")), "blog": b["id"], "published": published,
                              "summary": r["summary"], "image": r["image"]})
         # ブログ内（複数フィード間）の重複を落とす
         uniq, seen = [], set()
