@@ -365,3 +365,61 @@ class TitleSuffixTest(unittest.TestCase):
         self.assertEqual(titles["https://ex.com/n"], "新しい記事")
         self.assertEqual(titles["https://ex.com/old"], "古い記事")
         self.assertEqual(titles["https://ex.com/x"], "別ブログ｜キャプテン福田")  # 他ブログには効かない
+
+
+def _rss(*items):
+    return '<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>' + "".join(items) + "</channel></rss>"
+
+
+def _item(link, title="題", date=None):
+    d = f"<pubDate>{date}</pubDate>" if date else ""
+    return f"<item><title>{title}</title><link>{link}</link>{d}</item>"
+
+
+class PerArticleErrorTest(unittest.TestCase):
+    def run_(self, xml, existing=()):
+        f = FakeFetcher({"u1": xml})
+        return ff.run(cfg(), bundle(blog("a", ["u1"])), f, list(existing), {}, NOW)
+
+    def test_out_of_range_date_does_not_break_feed(self):
+        self.assertIsNone(ff.parse_date("0001-01-01T00:00:00+05:00"))
+        self.assertIsNone(ff.parse_date("9999-12-31T23:59:59-05:00"))
+        xml = _rss(_item("https://ex.com/ok", date="Tue, 24 Nov 2026 04:00:00 +0000"),
+                   _item("https://ex.com/low", date="0001-01-01T00:00:00+05:00"),
+                   _item("https://ex.com/high", date="9999-12-31T23:59:59-05:00"))
+        arts, st, _ = self.run_(xml)
+        self.assertEqual({a["url"] for a in arts}, {"https://ex.com/ok", "https://ex.com/low", "https://ex.com/high"})
+        self.assertIsNone(st["blogs"]["a"]["last_error"])
+
+    def test_overflow_in_feed_is_caught_in_run(self):
+        class Boom:
+            def get(self, url):
+                raise OverflowError("x")
+        arts, st, _ = ff.run(cfg(), bundle(blog("a", ["u1"]), blog("b", ["u2"])), Boom(), [], {}, NOW)
+        self.assertEqual(arts, [])
+        self.assertIn("x", st["blogs"]["a"]["last_error"])  # 落ちずにエラーとして記録される
+        self.assertIn("x", st["blogs"]["b"]["last_error"])
+
+    def test_bad_url_article_dropped_others_kept(self):
+        xml = _rss(_item("https://ex.com/1", date="Tue, 24 Nov 2026 04:00:00 +0000"),
+                   _item("http://[bad/"),
+                   _item("https://ex.com/2", date="Tue, 24 Nov 2026 03:00:00 +0000"))
+        items = ff.parse_feed(xml.encode("utf-8"))
+        self.assertEqual([i["url"] for i in items], ["https://ex.com/1", "https://ex.com/2"])
+        arts, st, _ = self.run_(xml)
+        self.assertEqual(len(arts), 2)
+        self.assertIsNone(st["blogs"]["a"]["last_error"])
+        self.assertEqual(st["blogs"]["a"]["feeds_ok"], 1)
+
+    def test_undated_article_keeps_published_across_runs(self):
+        xml = _rss(_item("https://ex.com/nodate"))
+        arts, _, _ = self.run_(xml)
+        self.assertEqual(arts[0]["published"], "2026-11-24T06:00:00Z")
+        later = NOW + datetime.timedelta(hours=3)
+        f = FakeFetcher({"u1": xml})
+        arts2, _, _ = ff.run(cfg(), bundle(blog("a", ["u1"])), f, arts, {}, later)
+        self.assertEqual(arts2[0]["published"], "2026-11-24T06:00:00Z")  # 取得時刻に更新されない
+        # 日付ありの記事は従来どおり新しい値で更新される
+        xml3 = _rss(_item("https://ex.com/nodate", date="Tue, 24 Nov 2026 07:00:00 +0000"))
+        arts3, _, _ = ff.run(cfg(), bundle(blog("a", ["u1"])), FakeFetcher({"u1": xml3}), arts, {}, later)
+        self.assertEqual(arts3[0]["published"], "2026-11-24T07:00:00Z")
