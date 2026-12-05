@@ -9,6 +9,7 @@ import datetime
 import email.utils
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -23,6 +24,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS_DATA = ROOT / "docs/data"
 SUMMARY_MAX = 120
 ROBOTS_TOKEN = "NewsPochi"
+# 有効なフィードのこの割合以上が失敗した回は「異常」とみなし、Actions の実行を赤にする
+# （GitHub が持ち主にメールで知らせる）。0.8 = 8割。全滅（失敗率1.0）は必ず含む。
+# 根拠: 数本の一時的な失敗（ブログ側の不調・タイムアウト）は毎時あり得るので鳴らさない。
+# 8割以上が同時に落ちるのは、ネットワーク・UA拒否・実行環境の問題など「こちら側」の異常のサイン
+FAILURE_RATIO_THRESHOLD = 0.8
 
 
 def load_json(path, default=None):
@@ -375,7 +381,15 @@ def write_if_changed(path, obj, stable=False):
     return True
 
 
-def main(fetcher=None, now=None, data_dir=DOCS_DATA):
+def failure_summary(status, threshold=FAILURE_RATIO_THRESHOLD):
+    """(失敗フィード数, 全フィード数, 異常か) を返す。フィードが0本のときは異常にしない。"""
+    blogs = status.get("blogs", {}).values()
+    total = sum(s["feeds_total"] for s in blogs)
+    failed = sum(s["feeds_total"] - s["feeds_ok"] for s in blogs)
+    return failed, total, total > 0 and failed / total >= threshold
+
+
+def main(fetcher=None, now=None, data_dir=DOCS_DATA, output_path=None):
     config = load_json(ROOT / "config.json")
     bundle = load_json(ROOT / "data/blogs.json")
     # enabled: false のブログは掲載をやめる（購読リストからも消え、記事も次の実行で消える。id は欠番として残す）
@@ -393,6 +407,14 @@ def main(fetcher=None, now=None, data_dir=DOCS_DATA):
         print(f"{b['id']}: 取得{s['fetched']} 画像あり{s['with_image']} 除外{s['excluded']} "
               f"フィード{s['feeds_ok']}/{s['feeds_total']}" + (f" エラー: {s['last_error']}" if s["last_error"] else ""))
     print(f"記事 計{len(articles)}件")
+    failed, total, bad = failure_summary(status)
+    print(f"フィード失敗 {failed}/{total}" + (f"（しきい値{FAILURE_RATIO_THRESHOLD:.0%}以上のため異常）" if bad else ""))
+    # 異常の印。データは上で書き終えているので、ここで落とさず印だけ残す（取れた分のコミット・公開を妨げない）。
+    # ワークフローの最後のステップがこの出力を見て失敗させる
+    out = output_path or os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as f:
+            f.write(f"feeds_failed={failed}\nfeeds_total={total}\nfetch_failed={'true' if bad else 'false'}\n")
     return articles, status
 
 
