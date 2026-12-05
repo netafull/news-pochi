@@ -46,6 +46,7 @@ jobs:
         run: python3 -m unittest discover -s tests
 
       - name: フィードを取得
+        id: fetch
         run: python3 scripts/fetch_feeds.py
 
       - name: サイトを生成
@@ -77,3 +78,12 @@ jobs:
             git commit -m "サイトを再生成 ($(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M'))"
           fi
           git push origin HEAD:main
+
+      # 有効なフィードの大半(しきい値は scripts/fetch_feeds.py の FAILURE_RATIO_THRESHOLD)が
+      # 失敗した回は、取れた分のコミット・公開を済ませたあとで実行を赤にする。
+      # GitHub が持ち主にメールで知らせるので、これを失敗の通知とする
+      - name: フィード取得の異常を知らせる
+        if: always() && steps.fetch.outputs.fetch_failed == 'true'
+        run: |
+          echo "::error::フィードの取得に失敗が多すぎます (${{ steps.fetch.outputs.feeds_failed }}/${{ steps.fetch.outputs.feeds_total }})。取れた分は公開済みです"
+          exit 1
