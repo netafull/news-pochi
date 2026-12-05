@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-05T02:45:11Z",
+ "generated": "2026-12-05T03:45:17Z",
  "articles": [
+  {
+   "url": "https://gori.me/mac/mac-news/173449",
+   "title": "40年前のMac Plusで本家Linuxが起動。7.83MHzの68000、メモリ4MBで動く",
+   "blog": "gorime",
+   "published": "2026-12-05T03:16:48Z",
+   "summary": "1986年発売のMacintosh Plusで、本家のLinuxカーネルを起動させる「Nugget Linux」が公開された。MMUを持たない68000（7.83MHz）とメモリ4MB、800KBのフロッピーという素のMac Plusが前提…",
+   "image": "https://gori.me/uploads/2026/12/1796440442674-LInux-runs-on-Macintosh-Plus-800x450.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/05/231335.html",
+   "title": "｢Android Auto｣でYouTube公式アプリが利用可能に——但し、日本車は対象外",
+   "blog": "taisy0",
+   "published": "2026-12-05T03:09:03Z",
+   "summary": "9To5Googleによると、Googleが今年5月に発表していた通り、「Android Auto」向けYouTube公式アプリの提供が開始されたことが分かりました。 Googleは今年5月に「Android Auto」 […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/Androidautoyoutube-1.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-289893/",
+   "title": "かつおだし香る醤油だれで食べる鶏めし【セブンイレブン】醤油だれの美味しさにハマります!!",
+   "blog": "inukichi",
+   "published": "2026-12-05T03:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの今週の新商品「かつおだし香る醤油だれで食べる鶏めし」を食べてみました。 食べやすく切った鶏の唐揚げに、かつおだしが効いた醤油だれをかけて食べるお弁当です。 550円（税込594円） 2026 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121256.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/manual-609561/",
    "title": "Siriは機内モードで使える？iPhone17 Proで9項目を実機検証",
@@ -2720,22 +2744,6 @@
    "published": "2026-11-28T04:25:11Z",
    "summary": "毎日、進撃の正直レビューをお届けします。 2026年11月27日（金）より、日高屋が「チゲ味噌ラーメン」を新発売しました。 冬の定番商品が今年も登場、豚肉、国産ニラ、国産玉ねぎ、白菜キムチなどを使用した具だくさんの一杯です。 辛さの異なる数…",
    "image": "https://cdn.image.st-hatena.com/image/scale/bfe68ef9fe8308e556d46f205ad686630a5b5d85/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261128%2F20261128132226.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609282/",
-   "title": "iPhone20 Proシリーズに開発リソース集中〜標準モデルはAirと統合か",
-   "blog": "iphone-mania",
-   "published": "2026-11-28T03:25:21Z",
-   "summary": "2027年秋に発売が見込まれるiPhone発売20周年記念モデル「iPhone20 Proシリーズ」（仮称）について、Appleが利益の確保と技術革新を同シリーズに集中させているとの見解が、中国SNS「Weibo」に投稿 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/28/iphone20-pro-x08-1128.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-288509/",
-   "title": "さつまいも御飯幕の内【セブンイレブン】さつまいも御飯が美味しい幕の内弁当です!!",
-   "blog": "inukichi",
-   "published": "2026-11-28T03:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの今週の新商品「さつまいも御飯幕の内」を食べてみました。 さつまいも御飯に、鶏むね肉の焼き鳥，煮物，かにかま入りかき揚げ，だし巻き玉子などを組み合わせた幕の内弁当です。 598円（税込645. […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/11/2026111537.jpg"
   }
  ]
 }
