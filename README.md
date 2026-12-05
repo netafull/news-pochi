@@ -86,6 +86,8 @@ GitHub Pages は静的なので、サイトの画面から設定を保存する�
 
 更新は Cloud Scheduler から1時間ごと（GitHub の schedule は欠測が多いので使わない）。ジョブ名の予定は `news-pochi-update`。
 
+失敗の通知：有効なフィードの8割以上（`scripts/fetch_feeds.py` の `FAILURE_RATIO_THRESHOLD`）が同じ回に失敗すると、取れた分のコミット・公開を済ませたあとで update の実行が赤になり、GitHub から持ち主へメールが届く。数本の失敗では赤にしない。実行ログに `フィード失敗 n/全体` を1行出す。
+
 状態の確認：`docs/data/status.json` にブログごとの `last_success`・`last_error`・取得件数・除外件数・画像あり件数がある。1つのフィードが失敗しても他は更新され、失敗したブログの既存記事は7日まで残る。`articles.json` と `status.json` は、タイムスタンプ以外が前回と同じなら書き換えない（毎時の無駄なコミットを避けるため。画面の「データの最終更新」は記事データが変わった時刻）。
 
 ### ④ 呪文と cookie の仕様

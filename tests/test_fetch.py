@@ -226,6 +226,37 @@ class MainTest(unittest.TestCase):
             self.assertEqual((d / "articles.json").read_bytes(), first)  # 中身が同じなら書き換えない
             self.assertEqual(json.loads(first)["articles"][0]["url"], "https://ex.com/atom1")
 
+    def _run_signal(self, ok_urls):
+        """ok_urls のフィードだけ取れる回を回し、(出力ファイルの中身, data_dir の articles.json の有無) を返す。"""
+        with tempfile.TemporaryDirectory() as t:
+            d, out = Path(t) / "data", Path(t) / "out.txt"
+            ff.main(fetcher=FakeFetcher({u: ATOM for u in ok_urls}), now=NOW, data_dir=d, output_path=out)
+            return out.read_text(encoding="utf-8"), (d / "articles.json").exists()
+
+    def test_all_failed_sets_flag_but_writes_data(self):
+        text, wrote = self._run_signal([])
+        self.assertIn("fetch_failed=true", text)
+        self.assertTrue(wrote)  # 印があってもデータは書かれる
+
+    def test_partial_failure_no_flag(self):
+        urls = self._urls()
+        text, wrote = self._run_signal(urls[:-1])  # 1本だけ失敗
+        self.assertIn("fetch_failed=false", text)
+        self.assertTrue(wrote)
+
+    def test_mostly_failed_sets_flag(self):
+        urls = self._urls()
+        text, _ = self._run_signal(urls[:1])
+        self.assertIn("fetch_failed=true", text)
+        self.assertIn(f"feeds_total={len(urls)}", text)
+
+    def test_failure_summary_threshold(self):
+        def st(ok, total):
+            return {"blogs": {"a": {"feeds_ok": ok, "feeds_total": total}}}
+        self.assertEqual(ff.failure_summary(st(1, 5)), (4, 5, True))   # ちょうど8割
+        self.assertEqual(ff.failure_summary(st(2, 5)), (3, 5, False))  # 6割
+        self.assertEqual(ff.failure_summary({"blogs": {}}), (0, 0, False))
+
     def _urls(self):
         b = json.loads((Path(__file__).resolve().parent.parent / "data/blogs.json").read_text(encoding="utf-8"))
         return [u for x in b["blogs"] for u in x["feeds"]]
