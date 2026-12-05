@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-05T18:45:11Z",
+ "generated": "2026-12-05T21:45:20Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/apple-609631/",
+   "title": "Foxconnがサイバー攻撃被害で55GBのデータ流出〜未発表設計図は大丈夫？",
+   "blog": "iphone-mania",
+   "published": "2026-12-05T21:30:00Z",
+   "summary": "iPhoneの組み立てなどを手掛ける電子機器受託製造サービス（EMS）大手のFoxconn（鴻海精密工業）が、グループ内の一部情報システムに対するサイバー攻撃を受けたことを明らかにしました。 ダークウェブではハッカー集団 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/06/witdisplay-1206.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-250318/",
    "title": "【2026年12月1日発売】マルちゃん 縦型ビッグ 赤いたぬき天うどん【セブンイレブン】美味しいカップ麺です!!",
@@ -2696,14 +2704,6 @@
    "published": "2026-11-28T22:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「香ばし炒めの焼きそばパン」を食べてみました。 専用に開発した丸太麺とソースを合わせ香ばしく炒めた焼きそばをトッピングしました。マヨネーズがアクセントとなりお食事にもおやつにもお […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/04/2026111338-1.jpg"
-  },
-  {
-   "url": "https://gori.me/mac/mac-news/173195",
-   "title": "MacBook ProでGTA VIが動いた。M4 Proで3〜5fps、有志が変換ツールを重ねて実現",
-   "blog": "gorime",
-   "published": "2026-11-28T21:35:39Z",
-   "summary": "『GTA VI』をAppleシリコンのMacで動かす有志のプロジェクト「Halfwave」が登場。M4 Pro・48GBのMacBook Proで約3〜5fps、船の運転中は約2fpsにとどまる。複数の変換ツールを重ねた仕組みと、Take-…",
-   "image": "https://gori.me/uploads/2026/11/1795897857156-Grand-Theft-Auto-VI-on-Mac-800x451.jpg"
   }
  ]
 }
