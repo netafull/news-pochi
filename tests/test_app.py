@@ -74,8 +74,6 @@ class JsRunnerRequiredTest(unittest.TestCase):
 
 
 @unittest.skipUnless(RUNNER, "node も osascript も無いのでJSのロジックは未検証")
-
-
 class AppLogicTest(unittest.TestCase):
     def run_case(self, **kw):
         base = {"subs": [], "spells": [], "known": ["a", "b", "c"], "strs": [], "sub": {"mode": "all"}, "tid": "a",
