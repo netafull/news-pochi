@@ -1,6 +1,8 @@
-"""static/app.js の純粋関数の検証。macOS の osascript(JXA) で実行する（node 不要）。
-osascript が無い環境ではスキップする。"""
+"""static/app.js の純粋関数の検証。
+実行系は node を優先し、無ければ macOS の osascript(JXA) を使う。どちらも無ければスキップする。
+CI では環境変数 REQUIRE_JS_TESTS=1 を立て、実行系が見つからないときはスキップでなく失敗にする。"""
 import json
+import os
 import shutil
 import subprocess
 import tempfile
@@ -9,7 +11,8 @@ from pathlib import Path
 
 JS = Path(__file__).resolve().parent.parent / "static/app.js"
 
-RUNNER = r"""
+# 実行系ごとの違いは app.js と case.json の読み込みだけ。検証本体（COMMON）は共通。
+JXA_HEAD = r"""
 ObjC.import('Foundation');
 function readFile(p){ return ObjC.unwrap($.NSString.stringWithContentsOfFileEncodingError($(p), $.NSUTF8StringEncoding, null)); }
 var args = $.NSProcessInfo.processInfo.arguments;
@@ -17,6 +20,18 @@ var jsPath = ObjC.unwrap(args.objectAtIndex(args.count - 2));
 var casePath = ObjC.unwrap(args.objectAtIndex(args.count - 1));
 var N = eval(readFile(jsPath) + ";NewsPochi");
 var C = JSON.parse(readFile(casePath));
+"""
+
+# app.js は document が無ければ画面側の処理を始めない作りなので、スタブ無しで読み込める
+NODE_HEAD = r"""
+var fs = require('fs');
+var jsPath = process.argv[process.argv.length - 2];
+var casePath = process.argv[process.argv.length - 1];
+var N = new Function(fs.readFileSync(jsPath, 'utf8') + ";return NewsPochi;")();
+var C = JSON.parse(fs.readFileSync(casePath, 'utf8'));
+"""
+
+COMMON = r"""
 var out = {
   enc: C.subs.map(function (s) { return N.encodeSpell(s); }),
   dec: C.spells.map(function (t) { return N.decodeSpell(t, C.known); }),
@@ -31,9 +46,36 @@ var out = {
 };
 JSON.stringify(out);
 """
+RUNNER_JXA = JXA_HEAD + COMMON
+RUNNER_NODE = NODE_HEAD + COMMON.replace("JSON.stringify(out);", "process.stdout.write(JSON.stringify(out));")
 
 
-@unittest.skipUnless(shutil.which("osascript"), "osascript が無いのでJSのロジックは未検証")
+def pick_runner():
+    """(実行コマンドの先頭, ランナー本文) を返す。node 優先、無ければ osascript、どちらも無ければ None。"""
+    want = os.environ.get("JS_RUNNER")  # node / osascript を指定したいとき（ローカルでの突き合わせ用）
+    node = shutil.which("node") if want in (None, "", "node") else None
+    if node:
+        return [node], RUNNER_NODE
+    if want in (None, "", "osascript") and shutil.which("osascript"):
+        return ["osascript", "-l", "JavaScript"], RUNNER_JXA
+    return None
+
+
+RUNNER = pick_runner()
+REQUIRED = os.environ.get("REQUIRE_JS_TESTS") == "1"
+
+
+class JsRunnerRequiredTest(unittest.TestCase):
+    """REQUIRE_JS_TESTS=1（CI）で実行系が無いとき、JSのテストが黙ってスキップされないようにする。"""
+
+    def test_runner_available(self):
+        if REQUIRED and RUNNER is None:
+            self.fail("REQUIRE_JS_TESTS=1 だが node も osascript も見つからない（JSのテストが走らない）")
+
+
+@unittest.skipUnless(RUNNER, "node も osascript も無いのでJSのロジックは未検証")
+
+
 class AppLogicTest(unittest.TestCase):
     def run_case(self, **kw):
         base = {"subs": [], "spells": [], "known": ["a", "b", "c"], "strs": [], "sub": {"mode": "all"}, "tid": "a",
@@ -41,9 +83,10 @@ class AppLogicTest(unittest.TestCase):
         base.update(kw)
         with tempfile.TemporaryDirectory() as t:
             t = Path(t)
-            (t / "runner.js").write_text(RUNNER, encoding="utf-8")
+            cmd, body = RUNNER
+            (t / "runner.js").write_text(body, encoding="utf-8")
             (t / "case.json").write_text(json.dumps(base), encoding="utf-8")
-            r = subprocess.run(["osascript", "-l", "JavaScript", str(t / "runner.js"), str(JS), str(t / "case.json")],
+            r = subprocess.run(cmd + [str(t / "runner.js"), str(JS), str(t / "case.json")],
                                capture_output=True, text=True, timeout=60)
         if r.returncode != 0:
             raise RuntimeError(r.stderr)

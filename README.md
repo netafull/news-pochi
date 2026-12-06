@@ -16,7 +16,7 @@ https://news.netaful.jp/ — ニュース系ブログのRSSを系統別（Apple�
 | `static/app.js`, `static/style.css` | 画面。`app.js` 前半は純粋関数（呪文・購読モデル・絞り込み・日時） |
 | `static/assets/` | アイコン・OGP。元は `~/Documents/Claude/Code/pochi-branding` の `python3 make_branding.py news`（配置先をここに向けてある） |
 | `docs/` | **生成物。手で直さない**。`docs/data/articles.json`・`status.json`・`blogs.json` は fetch の出力 |
-| `tests/` | `python3 -m unittest discover -s tests`（JSのテストは macOS の osascript が必要。無ければスキップ） |
+| `tests/` | `python3 -m unittest discover -s tests`（JSのテストは node を優先し、無ければ macOS の osascript で動く。どちらも無ければスキップ。`JS_RUNNER=node|osascript` で実行系を指定でき、`REQUIRE_JS_TESTS=1` だと実行系が無いときスキップでなく失敗する。CI はこれを立てている） |
 | `.github/workflows/update.yml` | 更新（workflow_dispatch のみ） |
 | `.github/workflows/test.yml` | push・PR でテスト |
 

@@ -21,6 +21,11 @@ jobs:
       - name: ブログ設定の確認
         run: python3 scripts/check_blogs.py
 
-      # JSのテストは macOS の osascript(JXA) を使うため、Linuxではスキップされる
+      # JSのテストは node（ubuntuに標準で入っている）で動く。
+      # REQUIRE_JS_TESTS=1 のとき、node が無ければスキップでなく失敗にする
       - name: テスト
-        run: python3 -m unittest discover -s tests
+        env:
+          REQUIRE_JS_TESTS: "1"
+        run: |
+          node --version
+          python3 -m unittest discover -s tests -v
