@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-06T16:45:24Z",
+ "generated": "2026-12-06T17:45:11Z",
  "articles": [
+  {
+   "url": "https://www.macotakara.jp/iphone_app_store/entry-52523.html",
+   "title": "自由に配置できるフリックキーボード「KumiKey」が、AIを使った変換や音声入力を改善（完全無料）",
+   "blog": "macotakara",
+   "published": "2026-12-06T16:52:44Z",
+   "summary": "KumiKey 1.3.3 KumiKeyが、iPhone/iPad用キーボードアプリ「KumiKey 1.3.3」をApp Storeにて配信を開始しています。 12キー、候補欄、QWERTY、記号とカーソルのキーを指で動かして、大きさも…",
+   "image": "https://www.macotakara.jp/archives/001/202612/d54ffa2ac4623869.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/iphone_app_store/entry-52522.html",
+   "title": "Halans、iPhone Duo用ウエストレベルファインダーカメラアプリ「DuoFlex Camera」をリリース",
+   "blog": "macotakara",
+   "published": "2026-12-06T16:40:47Z",
+   "summary": "DuoFlex Camera Halansが、iPhone Duo用ウエストレベルファインダーカメラアプリ「DuoFlex Camera」をApp Storeにて配信を開始しています。 カメラ側を立てた状態でiPhone Duoを半分に折り…",
+   "image": "https://www.macotakara.jp/archives/001/202612/6b19ac82e8327123.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/software/entry-52519.html",
+   "title": "HitPaw、画像補正機能を強化したAI画像編集ソフトウェア「HitPaw FotorPea for Mac 6.0.0」をリリース",
+   "blog": "macotakara",
+   "published": "2026-12-06T16:16:03Z",
+   "summary": "HitPaw FotorPea for Mac 6.0.0 HitPawが、写真・高画質化ソフトウェア「HitPaw FotorPea for Mac 6.0.0」をリリースしています。 今回のアップデートでは、「自動強化」に新たなナチュラ…",
+   "image": "https://www.macotakara.jp/archives/001/202612/e7e85686168165ff.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/apple-609672/",
    "title": "2027年の新製品は2段階投入か〜iPhone18が先行しAir 2は第2弾？",
@@ -2728,22 +2752,6 @@
    "published": "2026-11-29T18:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「揚げうどん コンソメ」を食べてみました。 うどんを揚げたおてがるスナックです。やみつきになるコンソメ味です。 178円（税込192.24円） 2026年11月24日（火）以降順 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/11/2026112365-6.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/iphone_app_store/entry-52470.html",
-   "title": "iPhone/iPadをMacのセカンドディスプレイとして利用できるアプリ「OpenDisplay」がiPhone Duoに対応",
-   "blog": "macotakara",
-   "published": "2026-11-29T17:25:45Z",
-   "summary": "OpenDisplay 1.30.0 Philip Poloczekが、iPhone/iPad用セカンドディスプレイアプリ「OpenDisplay 1.30.0」を、App Storeにて無料配信を開始しています。 このバージョンから、iP…",
-   "image": "https://www.macotakara.jp/archives/001/202611/fd75b4d182bd124d.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/iphone_app_store/entry-52469.html",
-   "title": "iPhone DuoやApple TVに対応したMac向けリモートデスクトップアプリ「Ferry」をリリース",
-   "blog": "macotakara",
-   "published": "2026-11-29T16:57:45Z",
-   "summary": "Ferry Lin Zechaoが、iPhone/iPad/Apple TV用Macリモートデスクトップアプリ「Ferry」を、App Storeにて無料配信を開始しています。 Macだけでなく、Windows や Linux の標準的な …",
-   "image": "https://www.macotakara.jp/archives/001/202611/0e17382dcd8b9b9d.jpg"
   }
  ]
 }
