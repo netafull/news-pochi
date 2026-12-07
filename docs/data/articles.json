@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-07T18:45:11Z",
+ "generated": "2026-12-07T21:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/mac/mac-news/173561",
+   "title": "MacでWindowsゲームが動く無料ツールDAISY 1.2。変換は約10分、仮想マシン不要",
+   "blog": "gorime",
+   "published": "2026-12-07T21:30:00Z",
+   "summary": "Windowsのゲームを一度だけ書き換えてMacアプリにする無料ツール「DAISY」の1.2が12月3日に公開された。Direct3DをMetalに置き換える。TechPowerUpの試験ではChocolate Doomの変換に約10分かか…",
+   "image": "https://gori.me/uploads/2026/12/1796655619551-aditya-parikh-vGuL50WisFU-unsplash-800x600.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-94566/",
    "title": "【2026年12月2日発売】牛肉の旨み ビーフシチュードリア【セブンイレブン】美味しいビーフシチュードリアです!!",
@@ -2576,22 +2584,6 @@
    "published": "2026-11-30T22:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの商品「ちぎりチーズフォンデュ」を食べてみました。 ちぎって食べるチーズフォンデュのような惣菜パンです。 228円（税込246.24円） 2026年11月24日（火）以降順次発売 熱量：327 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026112648.jpg"
-  },
-  {
-   "url": "https://gori.me/apple/apple-news/173250",
-   "title": "Apple Music「Replay ’26」公開。年間チャートに日本の曲が延べ27曲、M!LKは4つ全部に",
-   "blog": "gorime",
-   "published": "2026-11-30T21:40:13Z",
-   "summary": "Apple Musicが「Replay ’26」を公開し、初めて再生した日からの履歴を見られる「リプレイ：オールタイム」を追加した。年間チャートでは日本の曲がグローバルに3曲、Singに12曲、歌詞に8曲、空間オーディオに4曲入り、M!LK…",
-   "image": "https://gori.me/uploads/2026/12/1796072311929-Apple-Music-Replay-26-redesign-800x450.jpg"
-  },
-  {
-   "url": "https://gori.me/apple/apple-news/173245",
-   "title": "Apple (RED)支援20周年。Apple Watch Series 12など5製品が一気に登場",
-   "blog": "gorime",
-   "published": "2026-11-30T21:00:41Z",
-   "summary": "Appleが世界エイズデーと(RED)との連携20周年にあわせ、HomePod mini 2、Apple Watch Series 12、AirTag、AirPods Pro 3、AirPods Max 2の(RED)を発表した。予約は11…",
-   "image": "https://gori.me/uploads/2026/12/1796071771517-PRODUCT-RED-collection-800x450.jpg"
   }
  ]
 }
