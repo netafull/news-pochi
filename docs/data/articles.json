@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-08T21:45:21Z",
+ "generated": "2026-12-08T22:45:45Z",
  "articles": [
+  {
+   "url": "https://gori.me/iphone/iphone-news/173610",
+   "title": "Face IDのiPhone、顔を待たずApple Watchで解除か。iOS 27のコードにテスト",
+   "blog": "gorime",
+   "published": "2026-12-08T22:10:00Z",
+   "summary": "Face IDのiPhoneでも、顔を待たずにApple Watchでロックを解除できるようになるかもしれない。pdfu氏が12月6日にiOSのコードで見つけたテストの中身と、今の仕組みとの違い、Apple PayやパスワードがDuoと同じ…",
+   "image": "https://gori.me/uploads/2026/12/1796708341773-Apple-Watch-and-iPhone-Duo-03-800x600.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-191732/",
+   "title": "【2026年12月1日発売】ミニロール たまご＆ハムチーズ【セブンイレブン】定番具材の美味しい組み合わせです!!",
+   "blog": "inukichi",
+   "published": "2026-12-08T22:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの商品「ミニロール たまご＆ハムチーズ」を食べてみました。 コッペパンに定番具材のたまごとハム，クリームチーズソースなどを挟み、複数の味わいが楽しめる手軽に持ち運びしやすいボックスタイプのロー […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/07/2026121240.jpg"
+  },
+  {
+   "url": "https://gori.me/ios/ios-news/173625",
+   "title": "HomeView、ChatGPTやClaudeが使えたら世界変わりそう。iOS 27.3 RCでAIアプリのフラグが有効に",
+   "blog": "gorime",
+   "published": "2026-12-08T21:55:42Z",
+   "summary": "Apple HomeViewで、ChatGPTやClaudeなど音声で会話するAIアプリが使えるようになりそうだ。iOS 27.3のリリース候補版（RC）で機能フラグが有効になっていた。使うにはiPhoneとHomeViewの両方が27.3…",
+   "image": "https://gori.me/uploads/2026/12/1796718294767-HomeView-with-Claude-image-800x640.jpeg"
+  },
   {
    "url": "https://gori.me/apps/iphone-app-news/173595",
    "title": "iPhoneでLinuxが動く。LinuxRunnerはUTMの10〜15倍とうたい、Blender約20fps",
@@ -2648,70 +2672,6 @@
    "published": "2026-12-01T22:51:13Z",
    "summary": "セブンイレブンから「ふんわり食感ミルクティードーナツ」登場！ まるっとわかるキャプテン福田の実食レビュー！セブンイレブンから「ふんわり食感ミルクティードーナツ」新発売！カロリー糖質も記載。画像満載。断面画像も！ふんわりとしたイースト生地のド…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgn5O1vRxS7tQrCncB7O9wN-wY2Q2SBNtj3YA9zrXY2wh_KqjrvN11d9dLby0_-qb37_vV7NmgoZprtaHoO7sx8JWxhknuXZdBFhx8HPCwJ1weReZXK9wyG3QauVu2CgvzOF9TIKGNZb0sfdQdZIUAs2ffddA8ZzU1iUhTWnym0ktwdo6CLqy4mbjcwXXTP/s72-w640-h574-c/IMG_E4030.JPG"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/02/231220.html",
-   "title": "Insta360の謎のカード型リモコン「Card Remote」がFCCの認証を取得",
-   "blog": "taisy0",
-   "published": "2026-12-01T22:36:13Z",
-   "summary": "The New Cameraによると、Insta360の新しいアクセサリ「Card Remote」がFCC（米連邦通信委員会）の認証を取得したことが分かりました。 2026年11月25日付で、FCC-ID「2AWWH-C […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/th_insta360-card-remote-fcc-label.jpg"
-  },
-  {
-   "url": "https://supersalariedman.blogspot.com/2025/12/blog-post_4.html",
-   "title": "実食！ミニかまくら（セブン）カロリー糖質は？",
-   "blog": "supersalariedman",
-   "published": "2026-12-01T22:28:35Z",
-   "summary": "セブンイレブンから「ミニかまくら」登場！ 2026年12月！まるっとわかるキャプテン福田の実食レビュー！セブンイレブンから「ミニかまくら」新発売！カロリー糖質も記載。画像満載。断面画像も！クリーミーな味わいの口どけの良いホイップクリームと濃…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRRpNjyrba5g94uRGw8lFo27dDtWaKJtnnsQknvYW7UfImQyRxpteX7wu4c8kzrb5BiiV1vRD4bx6hX6CZeACsk1HEa14EPcWUm5JrBX06WJZnzTIz8kMMhABG8tpL-_9b16kq_rOKZb4Ga6PCxkbVvmqPbL6BCPccHoYDyCXMc8_-0JljbZJxv_ffFR7n/s72-w640-h418-c/IMG_E0808.JPG"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/02/231216.html",
-   "title": "Anthropicの｢Claude｣アプリがApple Watchに対応",
-   "blog": "taisy0",
-   "published": "2026-12-01T22:25:45Z",
-   "summary": "Anthropicの「Claude」アプリがApple Watchに対応しました。 本日、同社は「Claude」のPhone向けアプリをバージョン1.261130.19にアップデートし、新たにApple Watchのサポ […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/Claude-1.jpg"
-  },
-  {
-   "url": "https://gori.me/music-accessories/headphones/173323",
-   "title": "Beats 360、ファームウェア4A306を配信開始。接続画面の不具合、直るといいな……",
-   "blog": "gorime",
-   "published": "2026-12-01T22:25:45Z",
-   "summary": "Appleがヘッドフォン「Beats 360」の新ファームウェア4A306を配信した。MacRumorsによると配信は米国時間2026年12月1日で、前のバージョンは4A262。更新内容は現時点で分かっておらず、日本向けの配信状況も未確認だ…",
-   "image": "https://gori.me/uploads/2026/09/Beats-360-Early-Review-AirPodsMax2-Comparison-21-800x534.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/02/231214.html",
-   "title": "Apple、｢Beats 360｣向けに最新ファームウェアアップデート｢4A306｣をリリース",
-   "blog": "taisy0",
-   "published": "2026-12-01T22:15:35Z",
-   "summary": "MacRumorsによると、AppleがBeatsの新型ヘッドホン「Beats 360」向けに最新のファームウェアアップデートをリリースしたことが分かりました。 今回のアップデートにより、ファームウェアのバージョンは「4 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/09/Beats-360-1-1.jpg"
-  },
-  {
-   "url": "https://gori.me/mac/mac-news/173321",
-   "title": "Mac非公式移植のGTA VI、3〜5fps→27.35fpsに進化",
-   "blog": "gorime",
-   "published": "2026-12-01T22:10:09Z",
-   "summary": "開発者のJohnnyが、非公式のGTA VI Mac移植をMacBook Pro（M5 Pro・メモリ64GB）で27.35fpsまで動かしたとMacGenerationが伝えた。Appleの変換の仕組みD3DMetalをやめ、Metalを…",
-   "image": "https://gori.me/uploads/2026/12/1796161904272-27fps-on-gta-VI-mbp-m5pro-800x523.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/02/231212.html",
-   "title": "Apple、｢iOS 27.3｣や｢macOS 27.3｣などのパブリックベータ3を提供開始",
-   "blog": "taisy0",
-   "published": "2026-12-01T22:08:00Z",
-   "summary": "本日、Appleが、「iOS 27.3」や「macOS 27.3」などのパブリックベータ3の提供を開始しました。 パブリックベータ3がリリースされているのは、「iOS 27.3」「iPadOS 27.3」「macOS 2 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/06/th_Apple-OS-27-updates-260608_big.large_2x.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-39556/",
-   "title": "【2026年11月28日発売】コク旨たまごサラダロール【セブンイレブン】間違いない美味しさのロールパンです!!",
-   "blog": "inukichi",
-   "published": "2026-12-01T22:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの商品「コク旨たまごサラダロール」を食べてみました。 定番商品であるたまごサラダを挟んだロールパンです。コクを上げたたまごサラダをトッピングしました。 138円（税込149.04円） 2026 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/08/2026111838.jpg"
   }
  ]
 }
