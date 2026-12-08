@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-08T20:45:18Z",
+ "generated": "2026-12-08T21:45:21Z",
  "articles": [
+  {
+   "url": "https://gori.me/apps/iphone-app-news/173595",
+   "title": "iPhoneでLinuxが動く。LinuxRunnerはUTMの10〜15倍とうたい、Blender約20fps",
+   "blog": "gorime",
+   "published": "2026-12-08T21:30:10Z",
+   "summary": "iPhoneやiPadでARM64向けのLinuxアプリを動かすオープンソースのアプリ「LinuxRunner」がGitHubで公開中。脱獄は不要で、外部ディスプレイ出力やClaude Codeの実行、サーバー用途に対応する。App Sto…",
+   "image": "https://gori.me/uploads/2026/12/1796697601427-zorin-desktop-with-iphone-800x450.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/etc/category-60/entry-52539.html",
+   "title": "Apple、安定性を改善したAndroid TV用Apple TVアプリ「Apple TV for Android TV 17.0.5」を提供開始",
+   "blog": "macotakara",
+   "published": "2026-12-08T20:51:32Z",
+   "summary": "Apple TV for Android TV Appleが、Android TV用Apple TVアプリ「Apple TV for Android 17.0.5」を提供開始しています。 サポートシステムはAndroid 8.0以上となりま…",
+   "image": "https://www.macotakara.jp/archives/001/202511/819dbe1690311a444859569b193dd5dfc4aa6034a3a31fdb21f6a03c2e8fdfc6.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/etc/category-60/entry-52538.html",
+   "title": "Apple、バグ修正したデバイス管理アプリ「Apple Business 2.0.7」をリリース",
+   "blog": "macotakara",
+   "published": "2026-12-08T20:51:14Z",
+   "summary": "Apple Business Appleが、iPhone/iPad/Mac/Apple Vision Pro用ビジネス向けデバイス管理ツールアプリ「Apple Business 2.0.7」を、App Storeにて配布を開始しています。 …",
+   "image": "https://www.macotakara.jp/archives/001/202604/366ce2f41795543942f9a48cf4f7205c13d765bb96b62af49934c3f701e72d4a.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/etc/category-60/entry-52537.html",
+   "title": "Apple、安定性を改善したMac用音楽製作アプリ「Logic Pro 13.0.1」を配布開始",
+   "blog": "macotakara",
+   "published": "2026-12-08T20:51:00Z",
+   "summary": "Logic Pro Appleが、Mac用音楽制作ソフトウェア「Logic Pro 13.0.1」の配布を開始しています。 Mac用Logic Proには、作曲、ビートメイキング、編集、ミキシングを行える高機能クリエイティブツールがもれなく…",
+   "image": "https://www.macotakara.jp/archives/001/202311/499ce393912dc091073c1bada702c32f7463ba13c11d94ec4e3f7a60bed7c008.png"
+  },
+  {
+   "url": "https://www.macotakara.jp/etc/category-60/entry-52535.html",
+   "title": "Apple、安定性を改善したMacアプリ「MainStage 5.0.1」をリリース",
+   "blog": "macotakara",
+   "published": "2026-12-08T20:50:44Z",
+   "summary": "MainStage Appleが、Mac用アプリ「MainStage 5.0」の配布を開始しています。（Apple Creator Studio版はこちら） 必要システム環境として、macOS Tahoe 26.1以降、Appleシリコン搭…",
+   "image": "https://www.macotakara.jp/archives/001/202601/f2e37ad7d5b6eda5c8682c7d6e689d705c142da505f60ba79308730c9e1d2a5d.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/etc/category-60/entry-52534.html",
+   "title": "Apple、安定性を改善した「Logic Remote 1.5.9」を配布開始",
+   "blog": "macotakara",
+   "published": "2026-12-08T20:50:22Z",
+   "summary": "Logic Remote Appleが、iPhone/iPad用Logic Proリモートアプリ「[Logic Remote 1.5.9](https://apps.apple.com/jp/app/logic-remote/id63839…",
+   "image": "https://www.macotakara.jp/archives/001/202611/0e60a8017d7e47c5f4836c8d09d4d1e90eef628746ab4cc797d94c78cc0488f9.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/iphone_app_store/entry-52533.html",
+   "title": "Googleの「Google スライド」アプリがiPhone用アプリのフレキシブル表示に対応",
+   "blog": "macotakara",
+   "published": "2026-12-08T20:50:05Z",
+   "summary": "Google スライド 1.2026.49104 Googleが、iPhone/iPad用プレゼンテーションアプリ「Google スライド 1.2026.49104」を、App Storeにて配信を開始しています。 このバージョンから、iP…",
+   "image": "https://www.macotakara.jp/archives/001/202612/5770415321640ed9.jpg"
+  },
   {
    "url": "https://shingekifood.com/entry/2026/12/09/040526",
    "title": "セブンイレブンから「じゃがりこ ピザポテト味 チーズ味ディップソース付」が新登場！カルビーのコラボ新商品",
@@ -2656,22 +2712,6 @@
    "published": "2026-12-01T22:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの商品「コク旨たまごサラダロール」を食べてみました。 定番商品であるたまごサラダを挟んだロールパンです。コクを上げたたまごサラダをトッピングしました。 138円（税込149.04円） 2026 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/08/2026111838.jpg"
-  },
-  {
-   "url": "https://gori.me/google/google-news/173315",
-   "title": "Google Search ConsoleにAI機能のクリック数とCTRが追加。これまで見えたのは表示回数だけ",
-   "blog": "gorime",
-   "published": "2026-12-01T21:30:38Z",
-   "summary": "GoogleがSearch Consoleに、AI OverviewsとAIモードのクリック数とCTRを追加した。AI検索の話題をまとめたクエリグループやインプレッションシェア、YouTubeやXなどSNS・動画のレポートも加わる。Favo…",
-   "image": "https://gori.me/uploads/2026/12/1796157351335-Blog_Ecosystem_1125-width-800x450.jpeg"
-  },
-  {
-   "url": "https://gori.me/apps/watch-app-news/173314",
-   "title": "Claudeの公式Apple Watchアプリがリリース！全プラン対応、音声入力・スピーカー返答が基本",
-   "blog": "gorime",
-   "published": "2026-12-01T21:00:09Z",
-   "summary": "Anthropicが、Apple Watch向けの「Claude」アプリを米国時間12月1日に公開した。Freeを含む全プランで使え、起動すると音声モードで待ち受ける。過去の会話をタップして再開することもできる。必要なのはwatchOS 2…",
-   "image": "https://gori.me/uploads/2026/12/1796156686886-Claude-Watch-App-02-800x600.jpg"
   }
  ]
 }
