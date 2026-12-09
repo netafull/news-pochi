@@ -36,6 +36,7 @@ RELATED = [
     ("https://michinoeki.netaful.jp/", "道の駅ポチ", "道の駅の駐車場と設備"),
     ("https://shinhatsubai.netaful.jp/", "新発売ポチ", "新商品を発売日でまとめて"),
     ("https://famires.netaful.jp/", "ファミレスポチ", "ファミレスの期間限定フェア"),
+    ("https://campaign.netaful.jp/", "キャンペーンポチ", "チェーンのキャンペーン"),
 ]
 
 
