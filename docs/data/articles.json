@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-09T08:45:21Z",
+ "generated": "2026-12-09T09:45:14Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/iphone18-609835/",
+   "title": "iPhone Duoが納期短縮【12/9】〜公式・キャリア・家電量販店の最新状況",
+   "blog": "iphone-mania",
+   "published": "2026-12-09T09:37:08Z",
+   "summary": "iPhone Duoについて、Appleオンラインストアの納期、家電量販店におけるSIMフリーモデルの販売状況、各キャリアの予約受付状況を確認しました。 Appleオンラインストアで注文した場合のお届け予定日は、2026 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/09/iphone-duo-inv-1209.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/iphone18-609824/",
+   "title": "【レビュー】iPhone18 Pro純正ケース〜シリコーンとテックウーブンを比較",
+   "blog": "iphone-mania",
+   "published": "2026-12-09T09:30:00Z",
+   "summary": "iPhone18 Pro向けの「MagSafe対応iPhone18 Proシリコーンケース」（以下、シリコーンケース）と「MagSafe対応iPhone18 Proテックウーブンケース」（以下、テックウーブンケース）を自 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/09/iPhone18-Pro-genuine-case.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/homepod-609820/",
+   "title": "ロボットアーム搭載HomeViewは2027年発売か〜日本での発売記事や価格を予想",
+   "blog": "iphone-mania",
+   "published": "2026-12-09T09:15:00Z",
+   "summary": "Appleが2027年内の発売を目指し、スマートディスプレイ「HomeView」のロボットアーム搭載モデル（開発コード：J595）の開発を進めていると、Bloombergのマーク・ガーマン記者が報じています。 これまで技 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/09/homeview-max-AH-1209.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-609810/",
+   "title": "FF14のMac版がApple Siliconネイティブ対応へ",
+   "blog": "iphone-mania",
+   "published": "2026-12-09T09:09:51Z",
+   "summary": "スクウェア・エニックスは現地時間12月7日、オンラインRPG『ファイナルファンタジーXIV（FF14）』のMac版を、将来的にApple Siliconにネイティブ対応させると米公式サイトで発表しました。現在のMac版は […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/03/13/Apple-MacBook-Neo-color-lineup-260304_big.large_2x.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/news/entry-52541.html",
+   "title": "愛知県、Appleと連携し「Aichi App Creator Camp」を開催すると発表",
+   "blog": "macotakara",
+   "published": "2026-12-09T09:08:52Z",
+   "summary": "Aichi App Creator Camp 愛知県が、Appleのアプリ開発及びApp StoreのエキスパートをSTATION Aiに招き、学生やスタートアップによるアプリ開発を通じた起業や新規ビジネスの創出を支援するプログラム「Aic…",
+   "image": "https://www.macotakara.jp/archives/001/202612/b86affc9350c62fc.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/ipad-609811/",
+   "title": "横浜市が350校超でiPad継続、神戸市など5市も新規採用",
+   "blog": "iphone-mania",
+   "published": "2026-12-09T09:01:08Z",
+   "summary": "Appleは12月8日、横浜市教育委員会がGIGAスクール構想の第2期でも学習用デバイスとしてiPadを採用し、市内350校以上で継続して活用すると発表しました。神戸市、名古屋市、さいたま市、京都市、堺市の5市も新たにi […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2022/12/31/Apple-iPad-10th-gen-1200-580x326.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/manual/function-609825/",
+   "title": "iPhoneはメジャーの代わりになる？元不動産営業が実測した差は最大約3cm",
+   "blog": "iphone-mania",
+   "published": "2026-12-09T08:52:26Z",
+   "summary": "iPhoneはメジャーの代わりになるのでしょうか。賃貸仲介営業を約5年経験した筆者が、iPhone15 Proの純正「計測」アプリとメジャーで机・室内ドア・窓枠の3カ所を測り比べたところ、最大約3cmの差が出ました。 家 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/09/2990a85702b017ed51cb75e53c6b5a42.png"
+  },
   {
    "url": "https://conmeshi.com/post-136744/",
    "title": "【2026最新】７プレミアム 大盛天ぷらそば【セブンイレブン】大盛で食べ応えがあります!!",
@@ -446,7 +502,7 @@
    "title": "WeChat、通常iPhoneでもLiquid Glass対応へ",
    "blog": "iphone-mania",
    "published": "2026-12-08T10:00:57Z",
-   "summary": "中国テンセントのメッセージアプリWeChat（微信）のiOS版で、通常のバー型iPhoneでもLiquid Glass（リキッドグラス）デザインを強制的に有効化できることが分かったと、中国メディアIT之家が現地時間12月 […]",
+   "summary": "中国テンセントのメッセージアプリWeChat（微信）のiOS版が、iPhone Duoに続いて通常のバー型iPhoneでもLiquid Glass（リキッドグラス）デザインに対応する見通しだと、中国メディアIT之家が現地 […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2025/06/10/Apple-WWDC25-iOS26-hero.jpg"
   },
   {
@@ -2704,22 +2760,6 @@
    "published": "2026-12-02T11:01:38Z",
    "summary": "KDDIは12月1日、auとUQ mobile、auでんきを対象にした年末キャンペーン「つながる大感謝祭」を開始しました。au PAY ゴールドカード会員が「iPhone Duo」へ機種変更すると最大2万7500円割引さ […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2022/11/16/b9987df5cfd8948a2fcf8fb087ef51fa-e1668593774338-580x324.png"
-  },
-  {
-   "url": "https://shingekifood.com/entry/2026/12/02/184131",
-   "title": "セブンイレブン「飲むどん兵衛」はリピート無し！話題の新商品、SNS・ブログ・YouTube・動画など向け",
-   "blog": "shingeki",
-   "published": "2026-12-02T09:41:31Z",
-   "summary": "【進撃のグルメ】セブンイレブン「日清の飲むどん兵衛 出汁缶」 毎日、進撃の正直レビューをお届けします。 2026年12月2日（水）より、セブンイレブンが「日清の飲むどん兵衛 出汁缶（170円）」を新発売しました。 「どん兵衛」の\"おだし\"の…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/d94e5fd7296d86d8f3a329912f0d2179324612a9/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261202%2F20261202183425.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iphone18-609470/",
-   "title": "iPhone Duoが遅れて発売も、Galaxy Z Fold8の販売台数上回る勢い",
-   "blog": "iphone-mania",
-   "published": "2026-12-02T09:15:00Z",
-   "summary": "調査会社Counterpoint Researchが公開した最新レポートによると、発売から最初の3週間における販売台数で、Appleの折りたたみiPhoneであるiPhone Duoが、SamsungのGalaxy Z […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/10/15/iPhone-Duo-vs-Z-Fold8-iPS.jpg"
   }
  ]
 }
