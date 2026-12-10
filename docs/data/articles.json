@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-10T20:45:14Z",
+ "generated": "2026-12-10T21:45:23Z",
  "articles": [
+  {
+   "url": "https://gori.me/apple-home/173697",
+   "title": "HomeView 27.3、正式リリース。ChatGPTやClaudeなどのAIアプリが音声で使える",
+   "blog": "gorime",
+   "published": "2026-12-10T21:00:00Z",
+   "summary": "HomeViewのソフトウェア「HomeView 27.3」が米国時間12月10日に配信された。ChatGPTやClaudeなどのAIアプリを音声で使えるようになり、iOS 27.3 RCで有効になっていた機能フラグが正式に入った。iPho…",
+   "image": "https://gori.me/uploads/2026/12/1796935602914-HomeView-OS-27_3-release-1-800x450.jpeg"
+  },
   {
    "url": "https://www.macotakara.jp/HomeView/entry-52555.html",
    "title": "HomeViewソフトウェア 27.3：環境音と映像再生アプリ「Soundscapes」が利用可能に",
@@ -2896,14 +2904,6 @@
    "published": "2026-12-03T22:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「ミルクティーオールドファッションドーナツ」を食べてみました。 オールドファッション生地に紅茶風味のシロップを染み込ませ、ミルクティー風味のコーチングやザクザク食感のクッキー・ク […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122638-2.jpg"
-  },
-  {
-   "url": "https://gori.me/apple/apple-news/173376",
-   "title": "BMWはCarPlay Ultraを拒否、Apple Musicは対応。約200万台で、日本は未発表",
-   "blog": "gorime",
-   "published": "2026-12-03T21:30:00Z",
-   "summary": "BMWとMINIの車載システムにApple Musicのアプリが直接入り、iPhoneをつながなくても車の画面だけで音楽が流れる。対象は約200万台で、BMWが12月2日に発表した。CarPlay Ultraは断りつつApple Music…",
-   "image": "https://gori.me/uploads/2026/12/1796310349336-BMW-Apple-Music-App-800x544.jpg"
   }
  ]
 }
