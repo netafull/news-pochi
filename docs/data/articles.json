@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-10T23:45:12Z",
+ "generated": "2026-12-11T00:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/microsoft/windows/173709",
+   "title": "WindowsでiOS 27が動く。折りたたみのiPhone Duoも起動、MacもiPhone本体も不要",
+   "blog": "gorime",
+   "published": "2026-12-11T00:43:05Z",
+   "summary": "Windows PCでiOS 27を動かせるオープンソースの「vphone-windows」がGitHubで公開された。QEMUでarm64をx86-64に変換し、描画はMetalからVulkanに置き換える。起動は約1分、アプリ起動は3.…",
+   "image": "https://gori.me/uploads/2026/12/1796949319885-Vphone-Windows-800x533.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/11/231597.html",
+   "title": "DJI、12月19日に台湾でドローンやアクションカメラを値上げへ——中国でも先月に続き2度目の値上げを実施との情報",
+   "blog": "taisy0",
+   "published": "2026-12-11T00:41:38Z",
+   "summary": "DJIは先月に中国で「Osmo Pocket 4」「Osmo Pocket 4P」「Osmo Nano」といったハンドベルドカメラの値上げを実施しましたが、The New Cameraによると、同社は12月19日に更なる […]",
+   "image": "https://taisy0.com/wp-content/uploads/2024/11/th_djilogo.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/11/231594.html",
+   "title": "Appleの｢HomeView｣、最新アップデートで日本語に対応",
+   "blog": "taisy0",
+   "published": "2026-12-11T00:23:36Z",
+   "summary": "本日、Appleが「HomeView」向けの最新ソフトウェアアップデート「HomeViewソフトウェア 27.3」をリリースしましたが、その「HomeViewソフトウェア 27.3」では日本語にも対応したことが分かりまし […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/10/th_Apple-HomeView-lineup-261013_Full-Bleed-Image.xlarge_2x.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/11/231588.html",
+   "title": "YouTubeのモバイル向け公式アプリで昔懐かしいアプリアイコンが復活——｢YouTube Premium｣加入者はアプリアイコンを変更可能に",
+   "blog": "taisy0",
+   "published": "2026-12-11T00:14:02Z",
+   "summary": "先月、YouTubeのiOS向け公式アプリで昔懐かしいアプリアイコンが復活するかもとお伝えしましたが、本日、その懐かしいクラシックアイコンが復活しました。 YouTubeは本日より「YouTube Premium」に加入 […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/youtubeicon.jpg"
+  },
+  {
+   "url": "https://gori.me/apps/watch-app-news/173706",
+   "title": "Grok Bot、Apple Watchに対応",
+   "blog": "gorime",
+   "published": "2026-12-11T00:03:38Z",
+   "summary": "Grok Bot公式のXアカウントが、Apple Watchに対応したと発表した。iPhone版アプリを最新版に更新すると、腕時計から通話ボタンで音声通話ができ、返答はテキストで表示される。必要なのはwatchOS 26以降で、日本での利用…",
+   "image": "https://gori.me/uploads/2026/12/1796947406915-Grokbot-on-Apple-Watch-800x448.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/11/231586.html",
    "title": "｢Samsung Galaxy Z Fold9｣はより薄いデザイン採用で、バッテリー容量は増加との情報",
@@ -115,7 +155,7 @@
   },
   {
    "url": "https://conmeshi.com/post-83057/",
-   "title": "【2026年12月8日発売】７プレミアム 中華蕎麦とみ田監修 豚まぜそば【セブンイレブン】美味しいです!!",
+   "title": "【2026年12月8日発売】７プレミアム 中華蕎麦とみ田監修 豚まぜそば【セブンイレブン】美味しい豚まぜそばです!!",
    "blog": "inukichi",
    "published": "2026-12-10T18:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「７プレミアム 中華蕎麦とみ田監修 豚まぜそば」を食べてみました。 食べ応えのある極太麺に、濃厚な豚骨醤油だれと生ニンニクがきいたパンチのある一皿です。 268円（税込289.4 […]",
@@ -2904,38 +2944,6 @@
    "published": "2026-12-04T00:52:16Z",
    "summary": "AppleCare+は修理を何回すれば元が取れるのでしょうか。 iPhone17を対象に、Apple直販のAppleCare+ 盗難・紛失プランに年払いで2年間加入した場合と、未加入の場合の費用を比較しました。画面修理1 […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/04/45ca81dda18827b5e38ce13fb006d5fd.png"
-  },
-  {
-   "url": "https://netaful.jp/apple/0216860.html",
-   "title": "Apple、2026年の「App Store Awards」発表｜今年を代表するアプリ＆ゲーム17本",
-   "blog": "netaful-apple",
-   "published": "2026-12-04T00:00:00Z",
-   "summary": "Appleが、2026年の「App Store Awards」の受賞作を発表しました。今年を代表するアプリとゲーム17本が選ばれています。 受賞作は、45本のファイナリストの中から、世界中のApp Storeエディターに... 投稿 App…",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/app-store-awards-2026-485x314.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-289678/",
-   "title": "ファミから（麻辣味）【ファミリーマート】辛味と痺れを楽しめるからあげです!!",
-   "blog": "inukichi",
-   "published": "2026-12-04T00:00:00Z",
-   "summary": "【商品紹介】 ファミリーマートの今週の新商品「ファミから（麻辣味）」を食べてみました。 花椒のさわやかな香りとしびれる辛さ、唐辛子のピリッとした辛さが特徴の一品です。電子レンジで温めると、さらにおいしくお召し上がりいただ […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121638-2.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/04/231283.html",
-   "title": "Microsoftの開発者向けカンファレンス｢Build｣、来年は6月9日〜10日に開催へ",
-   "blog": "taisy0",
-   "published": "2026-12-03T23:47:59Z",
-   "summary": "少し早いですが、米Microsoftが、毎年恒例の開発者向けカンファレンス「Build」を来年は現地時間の6月9日〜10日に開催することを発表しました。 「Build 2027」は現地時間の6月9日〜10日に米サンフラン […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/th_Microsoft-Build-2027.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/ios-609543/",
-   "title": "App Storeのサブスク最大100人分購入へ〜ファミリー共有との違いは？",
-   "blog": "iphone-mania",
-   "published": "2026-12-03T23:46:24Z",
-   "summary": "Appleは、2026年6月の世界開発者会議（WWDC）で発表していたApp Storeの自動更新型サブスクリプションの「グループ購入」について、詳しい技術仕様を開発者向けに公開しました。 購入者を含む最大100人が対象 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/04/1c5cde48395dc1008055be714da5a032.png"
   }
  ]
 }
