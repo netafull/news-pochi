@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-11T00:45:12Z",
+ "generated": "2026-12-11T01:45:22Z",
  "articles": [
+  {
+   "url": "https://gori.me/microsoft/windows/173714",
+   "title": "WindowsでMacアプリが1つずつ窓に。WSM 0.2.7、メモリ6GB以上、起動は約47〜49秒",
+   "blog": "gorime",
+   "published": "2026-12-11T01:20:32Z",
+   "summary": "Windows PCでMacのアプリを1つずつ窓として動かせるオープンソースの「WSM」がGitHubで公開された。裏で仮想化したmacOSを動かし、画面だけをタスクバー付きの窓で表示する。メモリ6GB以上が条件で、起動は約47〜49秒。作…",
+   "image": "https://gori.me/uploads/2026/12/1796950725618-Xcode-on-Windows-800x450.jpg"
+  },
   {
    "url": "https://gori.me/microsoft/windows/173709",
    "title": "WindowsでiOS 27が動く。折りたたみのiPhone Duoも起動、MacもiPhone本体も不要",
@@ -2920,30 +2928,6 @@
    "published": "2026-12-04T02:03:18Z",
    "summary": "Apple Developer ニュース Appleが、デベロッパ向けの最新のテクノロジー、イベント、ポリシーを確認できる「ニュース」ページをリニューアルしています。 ようやく、同社の大きな写真やタイル状のレイアウトを採用した「Newsro…",
    "image": "https://www.macotakara.jp/archives/001/202612/f05e8a18711850a5.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/news/entry-52501.html",
-   "title": "Apple、2026年のベストアプリとベストゲームを表彰する「App Store Awards 2026」を発表",
-   "blog": "macotakara",
-   "published": "2026-12-04T01:35:15Z",
-   "summary": "App Store Awards 2026 Appleが、Appleのエコシステム全体でユーザー体験を高めた、17本のアプリとゲーム「App Store Awards 2026」を発表しています。 John Ternus CEOは「私たちは…",
-   "image": "https://www.macotakara.jp/archives/001/202512/fce4ea6cc67b596e9024dbb51916d3eaf0d3f9435eb4b60b786f83ae03f530f1.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iphone18-609545/",
-   "title": "iPhone Duoの修理部品が不足と報道〜画面が割れたら交換か待つことになる？",
-   "blog": "iphone-mania",
-   "published": "2026-12-04T01:20:44Z",
-   "summary": "海外メディアによると、iPhone Duoの修理部品が直営店で不足しているようです。部品がない場合は、交換用の端末で対応します。交換用の端末がないときは店頭の新品を渡すとされています。どちらも提供できない場合は取り寄せる […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/04/apple-iphone-duo-inner-outer-display.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iphone17-609546/",
-   "title": "iPhoneにAppleCare+は必要？約12万円の修理費からFPが判断",
-   "blog": "iphone-mania",
-   "published": "2026-12-04T00:52:16Z",
-   "summary": "AppleCare+は修理を何回すれば元が取れるのでしょうか。 iPhone17を対象に、Apple直販のAppleCare+ 盗難・紛失プランに年払いで2年間加入した場合と、未加入の場合の費用を比較しました。画面修理1 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/04/45ca81dda18827b5e38ce13fb006d5fd.png"
   }
  ]
 }
