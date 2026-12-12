@@ -149,7 +149,8 @@ def main_html(config):
 
 def build_index(config):
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": config["site_url"]}
-    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>\n'
+    ld_json = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    extra = f'<script type="application/ld+json">{ld_json}</script>\n'
     return (head(config, TITLE, DESC, config["site_url"], extra) + header("h1") + main_html(config)
             + footer(config)
             + '<script src="/static/app.js" defer></script>\n</body>\n</html>\n')

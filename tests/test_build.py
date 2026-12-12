@@ -17,6 +17,12 @@ def render(**over):
 
 
 class BuildTest(unittest.TestCase):
+    def test_jsonld_escapes_script_close(self):
+        idx, _ = render(site_url="https://example.test/</script><script>alert(1)</script>")
+        m = re.search(r'<script type="application/ld\+json">(.*?)</script>', idx, re.S)
+        self.assertIn("\\u003c/script>", m.group(1))
+        self.assertNotIn("<", m.group(1))
+
     def test_ga_empty_not_output(self):
         idx, nf = render(ga4_id="")
         self.assertNotIn("googletagmanager", idx)
