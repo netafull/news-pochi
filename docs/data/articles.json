@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-12T01:45:25Z",
+ "generated": "2026-12-12T02:45:25Z",
  "articles": [
+  {
+   "url": "https://netaful.jp/iphone/0219009.html",
+   "title": "「iPhone 21」の噂：斜めから見るとDynamic Islandの中身だけ見えなくなる「Privacy Island」",
+   "blog": "netaful-apple",
+   "published": "2026-12-12T02:00:00Z",
+   "summary": "MacRumorsによると「iPhone 21」には、斜めから見るとDynamic Islandの中身だけが見えなくなるプライバシー領域が付く可能性があるそうです。 Dynamic Islandだけ視野角を絞る「Priv... 投稿 「iP…",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-21-privacy-island-001-485x273.jpg"
+  },
   {
    "url": "https://netaful.jp/iphone/0219006.html",
    "title": "「iPhone 20 Pro」の噂：2027年秋のProは4機種か｜20周年モデル2サイズと通常デザイン2サイズ",
@@ -571,7 +579,7 @@
   },
   {
    "url": "https://www.macotakara.jp/HomeView/entry-52553.html",
-   "title": "Apple、Siri AI機能を強化した「HomeViewソフトウェア 27.3」を配布開始",
+   "title": "Apple、Siri AI機能を強化し日本語に対応した「HomeViewソフトウェア 27.3」を配布開始",
    "blog": "macotakara",
    "published": "2026-12-10T19:13:28Z",
    "summary": "HomeViewソフトウェア 27.3 Appleが、iOSのホームApp＞HomeView経由またはHomeViewのソフトウェアアップデートで「HomeViewソフトウェア 27.3」の配布を開始しています。 このアップデートでは、Si…",
@@ -3000,30 +3008,6 @@
    "published": "2026-12-05T03:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「かつおだし香る醤油だれで食べる鶏めし」を食べてみました。 食べやすく切った鶏の唐揚げに、かつおだしが効いた醤油だれをかけて食べるお弁当です。 550円（税込594円） 2026 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121256.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/manual-609561/",
-   "title": "Siriは機内モードで使える？iPhone17 Proで9項目を実機検証",
-   "blog": "iphone-mania",
-   "published": "2026-12-05T02:16:13Z",
-   "summary": "インターネットにつながらないとき、iPhoneのSiriにはどこまで頼めるのでしょうか。筆者のiPhone17 Proで、アラーム、計算、アプリの起動など9項目を通常の通信環境と機内モードで比較し、実行できた操作と、旅行 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/04/19492734ca3c8937ab34dc76c39e4eb5-1.jpg"
-  },
-  {
-   "url": "https://gori.me/cashless/173431",
-   "title": "フランス銀行大手、「サイドボタン2回押し」に対応。Appleと”決済スタメン”を取り合う形に",
-   "blog": "gorime",
-   "published": "2026-12-05T02:13:23Z",
-   "summary": "フランスのCrédit Agricoleが、iPhoneの横のボタン2回押しで開くアプリ「Paiement mobile CA」を2026年6月に公開した。決済子会社の社長はApple Payをやめる考えはないと話す。横のボタンを1つのアプ…",
-   "image": "https://gori.me/uploads/2019/03/apple-pay-japan-marcom-728x484.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iwatch-609587/",
-   "title": "Apple WatchへのTouch ID搭載実現が期待〜心電図測定も可能な特許出願",
-   "blog": "iphone-mania",
-   "published": "2026-12-05T02:11:03Z",
-   "summary": "Appleが出願した「将来のApple Watch向け多機能サイドボタンに関する特許（公開番号：US 2026/0376843 A1）」を、米国特許商標庁（USPTO）が現地時間2026年11月26日に公開しました。 こ […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/05/th_Patently-Apple-USPTO1205_2.jpg"
   }
  ]
 }
