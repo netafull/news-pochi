@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-12T00:45:11Z",
+ "generated": "2026-12-12T01:45:25Z",
  "articles": [
+  {
+   "url": "https://netaful.jp/iphone/0219006.html",
+   "title": "「iPhone 20 Pro」の噂：2027年秋のProは4機種か｜20周年モデル2サイズと通常デザイン2サイズ",
+   "blog": "netaful-apple",
+   "published": "2026-12-12T01:30:00Z",
+   "summary": "MacRumorsによると、Appleは2027年秋に「iPhone Pro」を4機種発売する計画だそうです。四辺が湾曲した20周年記念モデルが2サイズ、今と同じ通常デザインのモデルが2サイズという構成になる見込みです。... 投稿 「iP…",
+   "image": "https://netaful.jp/wp-content/uploads/2025/10/iphone-sample-485x392.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/iphone_app_store/entry-52562.html",
+   "title": "JA Tech、iPhone Duo用バスケットゴールゲームアプリ「Hoopfold」をリリース",
+   "blog": "macotakara",
+   "published": "2026-12-12T01:29:24Z",
+   "summary": "Hoopfold JA Technology Consulting LLCが、iPhone用バスケットゴールゲームアプリ「Hoopfold」を、App Storeにて配信を開始しています。 Hoopfoldは、ワンフリックで遊べるアーケード…",
+   "image": "https://www.macotakara.jp/archives/001/202612/242c4e34d9b95914.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/iphone_app_store/entry-52561.html",
+   "title": "JA Tech、iPhone Duo用レトロボーリングゲームアプリ「Strikefold」をリリース",
+   "blog": "macotakara",
+   "published": "2026-12-12T01:00:10Z",
+   "summary": "Strikefold JA Technology Consulting LLCが、iPhone用ボーリングゲームアプリ「Strikefold」を、App Storeにて配信を開始しています。 Strikefoldは、本格的なピンアクションが…",
+   "image": "https://www.macotakara.jp/archives/001/202612/47da03e210ddf1f1.jpg"
+  },
+  {
+   "url": "https://netaful.jp/iphone/0218996.html",
+   "title": "「iPhone Air 3」はAppleの2027〜2028年ロードマップに無い？｜超薄型モデルは2世代で終了の可能性",
+   "blog": "netaful-apple",
+   "published": "2026-12-12T00:30:00Z",
+   "summary": "MacRumorsによると、Appleの2027年から2028年にかけての製品ロードマップに「iPhone Air 3」が入っていないそうです。超薄型の「iPhone Air」は、2世代で終わる可能性が出てきました。 2... 投稿 「iP…",
+   "image": "https://netaful.jp/wp-content/uploads/2025/09/Apple-iPhone-Air-profile-250909-485x347.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-291198/",
    "title": "ご褒美サンド 厚切りロースカツ【セブンイレブン】贅沢な美味しさのサンドイッチです!!",
@@ -2992,38 +3024,6 @@
    "published": "2026-12-05T02:11:03Z",
    "summary": "Appleが出願した「将来のApple Watch向け多機能サイドボタンに関する特許（公開番号：US 2026/0376843 A1）」を、米国特許商標庁（USPTO）が現地時間2026年11月26日に公開しました。 こ […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/05/th_Patently-Apple-USPTO1205_2.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/ios-609581/",
-   "title": "iOS28のアクセスログ確認〜通知センター刷新と対応機種は？",
-   "blog": "iphone-mania",
-   "published": "2026-12-05T01:25:10Z",
-   "summary": "Appleが2027年に公開する次期iOS「iOS28」を搭載したとみられる端末からのWebアクセスが、海外メディアMacworldのサーバーログで確認されました。 前年のiOS27より早い時期からアクセスが記録されてお […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/05/th_iOS28-AH-1205.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/mac-609583/",
-   "title": "Mac向けAppleCare+が日本でも値上げ！最大16.8%、新旧料金比較",
-   "blog": "iphone-mania",
-   "published": "2026-12-05T01:15:03Z",
-   "summary": "米国で一部のMac向けAppleCare+の料金が値上げされたとの情報が入ってきました。iPhone Maniaで日本の料金を調査したところ、国内でも6モデル区分で値上げが実施されたことが確認できました。年額で最大4,0 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2023/09/02/7a1ec8648760f1c2fb28c17f2fd40747-580x326.jpg"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0216952.html",
-   "title": "「iPhone 18」の噂：量産の遅れはメモリ価格の高騰とJohn Ternus CEOの判断が原因か",
-   "blog": "netaful-apple",
-   "published": "2026-12-05T01:00:00Z",
-   "summary": "MacRumorsによると、iPhone 18の量産が遅れている背景には、メモリ価格の高騰とAppleのJohn Ternus CEOの判断があるということです。 「iPhone 18」量産の遅れの理由とは 中国のリーカ... 投稿 「iP…",
-   "image": "https://netaful.jp/wp-content/uploads/2025/10/iphone-sample-485x392.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609580/",
-   "title": "Appleではできなかった製品開発？ダイ氏がMetaを選んだ理由",
-   "blog": "iphone-mania",
-   "published": "2026-12-05T00:56:50Z",
-   "summary": "Appleでヒューマンインターフェースチームを率い、Dynamic IslandやLiquid Glassの開発を手掛けたアラン・ダイ氏がMetaへの移籍を発表してから約1年が経ちました。同氏はBloombergのマーク […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/05/Screenshot-from-2026-12-05-01-54-35.png"
   }
  ]
 }
