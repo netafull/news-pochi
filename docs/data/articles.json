@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-13T21:45:13Z",
+ "generated": "2026-12-13T22:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/iphone/iphone-news/173768",
+   "title": "iOS 28、マルチタスクを作り直しか。WWDCの目玉に、iPhone Duoと大画面Proが恩恵",
+   "blog": "gorime",
+   "published": "2026-12-13T22:15:31Z",
+   "summary": "Mark Gurman氏が、iOS 28ではマルチタスクとアプリの切り替えが6月のWWDCで発表される目玉になると報じた。Appleはハードウェアの変化を生かすため仕組みを設計し直しているという。恩恵はiPhone Duoと、画面が大きくな…",
+   "image": "https://gori.me/uploads/2017/11/iphone-x-multitask-723x487.jpg"
+  },
+  {
+   "url": "https://gori.me/macbookair/173764",
+   "title": "Appleの2027年新製品ラッシュ、初回は3月になりそう。iPhone 18eと18、MacBook Neo・Airなど5機種が3月までに登場か",
+   "blog": "gorime",
+   "published": "2026-12-13T21:55:12Z",
+   "summary": "BloombergのMark Gurman氏が、iPhone 18e、iPhone 18、エントリー向けiPad、MacBook Neo、MacBook Airの5機種を3月までに発表する計画だと改めて伝えた。どれも大きなアップグレードでは…",
+   "image": "https://gori.me/uploads/2026/03/iPhone-17e-Review-Is-it-finally-worth-it-19-800x534.jpg"
+  },
   {
    "url": "https://gori.me/ipad/ipadair/173763",
    "title": "Apple Pencil 2種、2027年前半に新型登場か。iPad AirとiPad Proも同時期",
@@ -2856,30 +2872,6 @@
    "published": "2026-12-06T23:00:00Z",
    "summary": "9to5Macが、2027年に登場が見込まれる「AirPods Pro 4」の4つの新機能の噂をまとめていました。 より高性能な「H3」チップ Appleは少なくとも2025年から、より高性能な「H3」チップの開発を進め... 投稿 「Ai…",
    "image": "https://netaful.jp/wp-content/uploads/2026/12/airpods-pro-4-485x242.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609660/",
-   "title": "auのiPhone17とiPhone17eが値下げ",
-   "blog": "iphone-mania",
-   "published": "2026-12-06T22:00:13Z",
-   "summary": "auの公式サイトで、iPhone17とiPhone17eの価格が12月5日の更新で変更されました。iPhone17 256GBは機種代金・一括（機種変更）・一括（新規）がいずれも186,800円から170,800円へ、i […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/06/25/Apple-iPhone-17-color-lineup-250909_big.large_2x.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-290232/",
-   "title": "７Ｐ ロールケーキ バニラ【セブンイレブン】シンプルで美味しいロールケーキです!!",
-   "blog": "inukichi",
-   "published": "2026-12-06T22:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの今週の新商品「７Ｐ ロールケーキ バニラ」を食べてみました。 スポンジ生地でくちどけの良いクリームを巻いた、シンプルなロールケーキです。 178円（税込192.24円） 2026年12月01 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122648.jpg"
-  },
-  {
-   "url": "https://gori.me/apple/apple-news/173541",
-   "title": "iPhoneのAIエージェント版App Store、Appleが議論。アプリを入れるとAIも自動で入る案",
-   "blog": "gorime",
-   "published": "2026-12-06T21:45:52Z",
-   "summary": "Appleが、アプリをダウンロードするとその会社のAIエージェントも自動でインストールされる、エージェント向けのApp Store案を社内で議論していたとBloombergが報じた。決まった計画ではなく、開設時期や日本での提供予定は出ていな…",
-   "image": "https://gori.me/uploads/2026/12/1796589389622-brett-jordan-ZVhbwDfLtYU-unsplash-800x600.jpg"
   }
  ]
 }
