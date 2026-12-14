@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-14T20:45:23Z",
+ "generated": "2026-12-14T21:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/ios/ios-news/173832",
+   "title": "Siri AIって便利なの？Appleが教えてくれた「試してほしい10のこと」",
+   "blog": "gorime",
+   "published": "2026-12-14T21:35:37Z",
+   "summary": "Siri AIがiOS 27.3などで、メールの一括整理（最大1,000項目）やSafariのページ全体を踏まえた回答に対応した。Appleが挙げた使い方10個を、メール、ヘルスケア、MacとiPadなど場面別に整理。対応言語は10言語に増…",
+   "image": "https://gori.me/uploads/2026/06/WWDC26-OS-Keynote-Presentation-Photos-341-800x534.jpg"
+  },
+  {
+   "url": "https://gori.me/ios/ios-news/173829",
+   "title": "iOS 27.3など各OSが正式リリース。Duoの”簡易Face ID”、新ヘルスケア、Safariの縦タブまで",
+   "blog": "gorime",
+   "published": "2026-12-14T21:00:55Z",
+   "summary": "iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3など7つのOSの配信が始まった。Siri AIは1回の頼みで最大1,000件のメールや写真を扱え、HomePod mini 2とApple TVでは日本語…",
+   "image": "https://gori.me/uploads/2026/12/1797278421534-ios27_3-Official-updates-800x500.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/etc/tvOS/entry-52599.html",
+   "title": "tvOS 27.3：Apple TV 4Kで日本語に対応したSiri AIが利用可能に",
+   "blog": "macotakara",
+   "published": "2026-12-14T20:53:53Z",
+   "summary": "tvOS 27.3：Siri と Apple Intelligence tvOS 27.3以降から、Apple TV 4K (第2世代)以降で、Siri AIの言語対応が拡大され、日本語に対応しています。 Siri AI を使用してスマート…",
+   "image": "https://www.macotakara.jp/archives/001/202612/d3a4e598ac1fb763.jpg"
+  },
   {
    "url": "https://www.macotakara.jp/category-54/entry-52593.html",
    "title": "iOS 27.3：iPhone Duoのアウターディスプレイで「簡易アクセス」機能が利用可能に",
@@ -3088,14 +3112,6 @@
    "published": "2026-12-07T22:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの商品「７プレミアム ビターキャラメルロール ３個入」を食べてみました。 キャラメルシートを折り込んだ生地にビターなキャラメルクリームを合わせた、うずまき型のデニッシュです。 158円（税込1 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121438-1.jpg"
-  },
-  {
-   "url": "https://gori.me/mac/mac-news/173561",
-   "title": "MacでWindowsゲームが動く無料ツールDAISY 1.2。変換は約10分、仮想マシン不要",
-   "blog": "gorime",
-   "published": "2026-12-07T21:30:00Z",
-   "summary": "Windowsのゲームを一度だけ書き換えてMacアプリにする無料ツール「DAISY」の1.2が12月3日に公開された。Direct3DをMetalに置き換える。TechPowerUpの試験ではChocolate Doomの変換に約10分かか…",
-   "image": "https://gori.me/uploads/2026/12/1796655619551-aditya-parikh-vGuL50WisFU-unsplash-800x600.jpg"
   }
  ]
 }
