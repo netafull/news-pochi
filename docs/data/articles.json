@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-15T09:45:23Z",
+ "generated": "2026-12-15T10:45:14Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/ios-610188/",
+   "title": "iOS27.3は137件の脆弱性を大型修正〜iOS26.7.4では62件が対象外",
+   "blog": "iphone-mania",
+   "published": "2026-12-15T10:06:32Z",
+   "summary": "iOS27.3は、Appleの一覧（12月14日付）で137件の脆弱性を修正しています。同じ12月14日付のiOS26.7.4の一覧と筆者が1件ずつ突き合わせると、うち62件は載っていませんでした。どちらの一覧にも、悪用 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/8bfafcbbbf7550b0de19fd7e666941be.png"
+  },
   {
    "url": "https://gori.me/microsoft/windows/173882",
    "title": "Windowsアプリの見本、まさかのApple製。MicrosoftのWinUI動画にApple MusicとApple TV",
@@ -3064,38 +3072,6 @@
    "published": "2026-12-08T12:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの商品「７プレミアム 今川焼カフェラテ ２個入」を食べてみました。 セブンカフェ原料のコーヒーエキスを使用し、コーヒーの香り豊かな味わいが楽しめる今川焼です。 218円（税込235.44円） […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122840.jpg"
-  },
-  {
-   "url": "https://shingekifood.com/entry/2026/12/08/193951",
-   "title": "セブンイレブン「二郎系まぜそば」を正直レビュー！「753円で高い」「特盛りの冷凍食品」「物足りない量」",
-   "blog": "shingeki",
-   "published": "2026-12-08T10:39:51Z",
-   "summary": "毎日、進撃の正直レビューをお届けします。 2026年12月8日（火）より、セブンイレブンが「セブンプレミアム 特盛り濃厚Ｇ系まぜそば（753円）」を新発売しました。 ガツンとしたにんにく背脂と醤油感のあるタレをワシワシ食感の麺と絡めた濃厚Ｇ…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/8bf77e39b48df395685df17e528b7bf538d0531e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261208%2F20261208193308.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/news/entry-52529.html",
-   "title": "Apple、ドイツの首都ベルリンにて5番目の「Apple Developer Center」をオープン",
-   "blog": "macotakara",
-   "published": "2026-12-08T10:38:30Z",
-   "summary": "Apple Developer Center Appleが、2026年12月8日にドイツの首都ベルリンにて、Appleの様々なテクノロジーやプラットフォームに関するデベロッパ向けセッション、ラボ、ワークショップ、アポイントメントを対面形式で…",
-   "image": "https://www.macotakara.jp/archives/001/202612/333a5943ea03e751.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609762/",
-   "title": "WeChat、通常iPhoneでもLiquid Glass対応へ",
-   "blog": "iphone-mania",
-   "published": "2026-12-08T10:00:57Z",
-   "summary": "中国テンセントのメッセージアプリWeChat（微信）のiOS版が、iPhone Duoに続いて通常のバー型iPhoneでもLiquid Glass（リキッドグラス）デザインに対応する見通しだと、中国メディアIT之家が現地 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2025/06/10/Apple-WWDC25-iOS26-hero.jpg"
-  },
-  {
-   "url": "https://shingekifood.com/entry/2026/12/08/185634",
-   "title": "すき家「コーヒーゼリークリームラテ」を正直レビュー！シェイクの方が安い・おいしい・大満足",
-   "blog": "shingeki",
-   "published": "2026-12-08T09:56:34Z",
-   "summary": "毎日、進撃の正直レビューをお届けします。 2026年12月8日（火）より、すき家が「コーヒーゼリークリームラテ」を新発売しました。 芳醇な味わいのクリームラテと、ぷるんとした食感のコーヒーゼリーを合わせた、スイーツのようなドリンクです。 今…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/f8edca74531cb98931b9105ba58131851440cfa1/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261208%2F20261208185215.jpg"
   }
  ]
 }
