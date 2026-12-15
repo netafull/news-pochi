@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-15T14:45:12Z",
+ "generated": "2026-12-15T15:45:13Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/ipad-610209/",
+   "title": "iPadがさらにMacに近づく？外部ディスプレイの新機能2つが判明",
+   "blog": "iphone-mania",
+   "published": "2026-12-15T15:30:08Z",
+   "summary": "iPadOS27の内部コードから、外部ディスプレイにホーム画面とロック画面を表示する2つの未公開機能が見つかったと、Appleの各OSの解析情報を発信しているpdfu氏（＠itspdfu）がXに投稿しました。Appleは […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/16/ipados27-pdfu-1216.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-610207/",
+   "title": "将来的にiPhone Flipと競合？Galaxy Z Flip9は開発継続見込み",
+   "blog": "iphone-mania",
+   "published": "2026-12-15T15:15:00Z",
+   "summary": "Samsungの社内サーバーに、縦折りスマートフォン「Galaxy Z Flip9」のSKU（型番：SM-F786BZKAEUX）が登録されていることが確認されました。一時ささやかれていた開発中止説を覆す新たな情報です。 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/th_iPhone-Flip-concept.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-610198/",
+   "title": "iOS27.4ベータをまもなく公開？2027年末までの新製品予想を更新【12/15】",
+   "blog": "iphone-mania",
+   "published": "2026-12-15T15:05:00Z",
+   "summary": "Appleが2026年12月15日、iOS27.3をリリースしました。早ければ1週間以内に、iOS27.4のベータテストが開始される見込みです。 iOS27.4のベータテストが1年前のiOS26.3と同様のスケジュール感 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/th_iPhone2027-AC-1215.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-610204/",
+   "title": "OpenAI初のAIデバイス、2027年第2四半期に量産開始し600万台出荷の可能性",
+   "blog": "iphone-mania",
+   "published": "2026-12-15T15:00:00Z",
+   "summary": "OpenAIが開発を進めている初のコンシューマー向け人工知能（AI）ハードウェアデバイスについて、新たなサプライチェーン情報および事業計画に関する見通しを、アナリストのミンチー・クオ氏が伝えています。 クオ氏の最新情報で […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/OpenAI-Jukan1215.jpg"
+  },
   {
    "url": "https://www.macotakara.jp/category-54/entry-52612.html",
    "title": "iOS 27.3：iPhone Duoのインナーディスプレイを閉じると画面ロックする「閉じてロック」機能が利用可能に",
@@ -3064,22 +3096,6 @@
    "published": "2026-12-08T17:14:46Z",
    "summary": "DKEYIT Apple Watch保護ケース Amazonが、DKEYITのApple Watch Series 12用Apple Watch Ultra風ケース「DKEYIT Apple Watch保護ケース」を、1,599円で販売して…",
    "image": "https://www.macotakara.jp/archives/001/202612/7cb5b21c7ac53dec.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-290572/",
-   "title": "味仙名古屋駅店監修 ニンニク麻婆豆腐【ローソン】ニンニクがきいた美味しい麻婆豆腐です!!",
-   "blog": "inukichi",
-   "published": "2026-12-08T15:00:00Z",
-   "summary": "【商品紹介】 ローソンの商品「味仙名古屋駅店監修 ニンニク麻婆豆腐」を食べてみました。 ニンニクの旨みと唐辛子・辣油のパンチある辛さがやみつきの麻婆豆腐。 430円(税込) 発売日 2026.12.01 熱量：173kc […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026123236-1.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/mac-609782/",
-   "title": "MacBook Proの頭痛で返品か待つか〜ミニLEDとの差額と1月20日の期限",
-   "blog": "iphone-mania",
-   "published": "2026-12-08T14:58:30Z",
-   "summary": "画面を見ると頭痛や目の疲れが出るPROLED XDRのMacBook Proを返すか迷っているなら、先に受け取り日と支払い方法を確かめてください。11月6日〜1月6日にApple Storeのオンラインで受け取った製品は […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/08/MacBook-Pro-PROLED-XDR-Display.webp"
   }
  ]
 }
