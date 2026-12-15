@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-15T13:45:14Z",
+ "generated": "2026-12-15T14:45:12Z",
  "articles": [
+  {
+   "url": "https://www.macotakara.jp/category-54/entry-52612.html",
+   "title": "iOS 27.3：iPhone Duoのインナーディスプレイを閉じると画面ロックする「閉じてロック」機能が利用可能に",
+   "blog": "macotakara",
+   "published": "2026-12-15T14:07:03Z",
+   "summary": "iOS 27.3：iPhone Duoの「閉じてロック」 iOS 27.3から、iPhone Duoのインナーディスプレイを閉じると画面ロックする「閉じてロック」機能が利用可能になりました。 設定＞画面表示と明るさ＞に「閉じてロック」が追加…",
+   "image": "https://www.macotakara.jp/archives/001/202612/f0a829c1ec2d7386.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/news/entry-52611.html",
+   "title": "Apple、ヒューストン工場で、Mac miniの最終組立を開始",
+   "blog": "macotakara",
+   "published": "2026-12-15T13:52:32Z",
+   "summary": "Appleのヒューストン工場 Appleが、ヒューストン工場でMac miniの最終組立を開始したと発表しています。 米国国内の顧客への出荷は来週開始される予定だそうです。 Mac miniの組み立ては、Appleのヒューストン事業拡大にお…",
+   "image": "https://www.macotakara.jp/archives/001/202602/b43db4212f7e25f28cff723eee9087e892f78200e76dc4ab72dcb5f175ce7cd8.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/apple-610199/",
    "title": "iPhone20特別版がテストラインで組み立て済みか〜チタン台座とガラス背面の組み合わせに",
@@ -3064,14 +3080,6 @@
    "published": "2026-12-08T14:58:30Z",
    "summary": "画面を見ると頭痛や目の疲れが出るPROLED XDRのMacBook Proを返すか迷っているなら、先に受け取り日と支払い方法を確かめてください。11月6日〜1月6日にApple Storeのオンラインで受け取った製品は […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/08/MacBook-Pro-PROLED-XDR-Display.webp"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609780/",
-   "title": "M7は最短半年で登場か？M1〜M6の発表間隔で見る本当の異例さ",
-   "blog": "iphone-mania",
-   "published": "2026-12-08T13:50:49Z",
-   "summary": "M7チップは早ければ2027年前半に出ると、米Bloombergのマーク・ガーマン氏が報じました。M6の発表から最短で半年ほどの計算ですが、Apple公式の発表日でM1からの間隔を数えると、M3→M4にも190日という前 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/08/d363b1487f84ff442e36079a632eb2b4.png"
   }
  ]
 }
