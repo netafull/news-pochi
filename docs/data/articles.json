@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-16T15:45:13Z",
+ "generated": "2026-12-16T16:45:20Z",
  "articles": [
+  {
+   "url": "https://www.macotakara.jp/news/entry-52621.html",
+   "title": "AppleとMicron Technology、米国製メモリで提携を拡大、約85億ドル（約1兆3,769億円）資金拠出",
+   "blog": "macotakara",
+   "published": "2026-12-16T16:26:35Z",
+   "summary": "Micron Technology：Apple AppleとMicron Technologyが、長年にわたるパートナーシップを拡大する一連の戦略的合意を発表しています。 この協力の中心となるのは、Appleの自社製5Gセルラーモデムに統合…",
+   "image": "https://www.macotakara.jp/archives/001/202612/00a397bdfb545da3.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/iphone18-610308/",
+   "title": "iPhone21 Proのモデムに米国製メモリ採用か〜Appleが大型契約",
+   "blog": "iphone-mania",
+   "published": "2026-12-16T15:50:06Z",
+   "summary": "Appleと米Micron Technologyは現地時間2026年12月16日、Appleが独自開発する5Gセルラーモデム向けメモリの開発・製造に関する約85億ドル（約1兆3,000億円）規模の契約を締結したと発表しま […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/09/12/iphone-20-concept-0912.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/apple-610293/",
    "title": "Apple、形状記憶合金とボールベアリング採用の新カメラ特許を取得",
@@ -3000,30 +3016,6 @@
    "published": "2026-12-09T17:59:17Z",
    "summary": "YouTube：空間ビデオ再生 Googleが、サポート情報「3D 動画のアップロード」を公開し、mov 形式または .mp4 形式のマルチビュー HEVC（MV-HEVC）をサポートしたと説明しています。 これには、iPhone または …",
    "image": "https://www.macotakara.jp/archives/001/202612/576a6f537667a520.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/sale/entry-52545.html",
-   "title": "Amazon、UGREENのANC＋AIノイズキャンセリング対応ワイヤレスヘッドフォン「UGREEN Studio Plus」を2,997円で販売中（タイムセール）",
-   "blog": "macotakara",
-   "published": "2026-12-09T16:19:02Z",
-   "summary": "UGREEN Studio Plus Amazonが、UGREENのANC＋AIノイズキャンセリング対応ワイヤレスヘッドフォン「UGREEN Studio Plus」を2,997円で販売しています。 Bluetooth 6.0仕様で、30m…",
-   "image": "https://www.macotakara.jp/archives/001/202612/feddc45d94431a42.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/app-609877/",
-   "title": "Apple Arcadeの人気ゲーム、友だちと遊べる新機能を追加！",
-   "blog": "iphone-mania",
-   "published": "2026-12-09T16:11:16Z",
-   "summary": "Appleは現地時間12月8日、Apple Arcadeの人気ゲーム「Sneaky Sasquatch（忍び足のサスクワッチ）」のアップデートを12月15日に公開すると発表しました。友だちと一緒に雪合戦やプレゼント交換な […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/09/Apple-Arcade-holiday-Sneaky-Sasquatch-key-art_big.large_2x.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/ios-609873/",
-   "title": "iOS27.3でSiriが3つ進化〜日本のiPhoneで恩恵が大きいのはどれ？",
-   "blog": "iphone-mania",
-   "published": "2026-12-09T15:55:40Z",
-   "summary": "日本時間12月15日に公開される見込みのiOS27.3で、新しいSiri「Siri AI」は、純正アプリの新しい操作、会話を要約するSiri Recap、4言語の追加の3点で進化します。このうちiPhone15 Pro以 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/10/0d68d69a9c027bfac59d4ac0f8ca1ddf.png"
   }
  ]
 }
