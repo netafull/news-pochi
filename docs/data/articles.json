@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-16T18:45:15Z",
+ "generated": "2026-12-16T21:45:10Z",
  "articles": [
+  {
+   "url": "https://gori.me/apple/apple-news/173946",
+   "title": "Apple、約85億ドルでMicronの米国製メモリを購入。自社5Gモデム向けに2028年生産開始",
+   "blog": "gorime",
+   "published": "2026-12-16T21:30:36Z",
+   "summary": "AppleとMicronが米国時間12月16日に戦略的合意を発表。Appleは自社設計の5Gモデムに載せるLPDDR5Xを、バージニア州Manassas工場から約85億ドルで購入する。Micronは10億ドル超を追加で投じて生産能力を広げる…",
+   "image": "https://gori.me/uploads/2026/08/samuel-angor-h2DMohtW9Y0-unsplash-800x534.jpg"
+  },
   {
    "url": "https://www.macotakara.jp/Vision/entry-52622.html",
    "title": "Apple、Apple Vision Pro（M5）のApple Store受取を停止、配送も2027年1月末までと大幅に遅れが生じる",
@@ -3000,14 +3008,6 @@
    "published": "2026-12-09T21:55:20Z",
    "summary": "Appleが2026年のApp Storeランキングを公開した。日本のiPhone無料アプリはChatGPTが1位、Google Geminiが2位で、マイナンバー関連のアプリも上位に入った。有料1位は280blocker、ゲームは無料がブ…",
    "image": "https://gori.me/uploads/2026/12/1796850177704-CHAPPY-aka-ChatGPT-free-app-ranking-2026-01-800x600.jpg"
-  },
-  {
-   "url": "https://gori.me/google/youtube/173657",
-   "title": "iPhone 15 Pro以降の空間ビデオ、YouTubeに直接投稿へ。Vision Proの撮影分も変換不要",
-   "blog": "gorime",
-   "published": "2026-12-09T21:35:00Z",
-   "summary": "YouTubeのヘルプに、iPhoneやApple Vision Proで録画した空間動画が3Dのアップロード対応形式として明記された。MV-HEVCの.movと.mp4に対応し、左右や上下に並べる変換は不要になる。立体で見られる機器の一覧…",
-   "image": "https://gori.me/uploads/2026/12/1796849865630-YouTube-Logo-with-Vision-Pro-800x534.jpeg"
   }
  ]
 }
