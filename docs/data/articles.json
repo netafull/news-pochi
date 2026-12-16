@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-16T21:45:10Z",
+ "generated": "2026-12-16T22:45:16Z",
  "articles": [
+  {
+   "url": "https://taisy0.com/2026/12/17/231788.html",
+   "title": "Apple、｢Vision Pro｣の販売を縮小——多くの店舗で店頭受け取り不可に",
+   "blog": "taisy0",
+   "published": "2026-12-16T22:42:05Z",
+   "summary": "Bloombergによると、Appleが「Vision Pro」の販売を縮小し始めたことが分かりました。 米国内の多くのApple Storeでは「Vision Pro」を店頭受け取りで購入することができなくなっており、 […]",
+   "image": "https://taisy0.com/wp-content/uploads/2023/06/th_Apple-WWCD23-Vision-Pro-with-battery-230605_big.large_2x.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/17/231784.html",
+   "title": "Apple、｢Beats Solo Buds｣向けに最新のファームウェアアップデートをリリース",
+   "blog": "taisy0",
+   "published": "2026-12-16T22:30:47Z",
+   "summary": "MacRumorsによると、本日、Appleが、Beatsの「Beats Solo Buds」向けに最新のファームウェアアップデートをリリースしたことが分かりました。 「Beats Solo Buds」向けのファームウェ […]",
+   "image": "https://taisy0.com/wp-content/uploads/2024/05/BeatsSoloBuds20240501.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-610309/",
+   "title": "画面を隠しても親指の動きだけで？AIがiPhoneのパスコードを5本中4本で10回以内に的中",
+   "blog": "iphone-mania",
+   "published": "2026-12-16T22:25:10Z",
+   "summary": "Face ID（顔認証）が通らないとき、電車やカフェでパスコードを手で打ち直すことがあります。画面が見えない動画からでも、AIが親指の動きでパスコードを推測し、5本中4本で10回以内に当てたと報じられました。ただ、盗み見 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/17/b6881de16fecf8cdbccd0dc03a184a43.png"
+  },
+  {
+   "url": "https://gori.me/iphone/iphone-news/173945",
+   "title": "iPhone 20周年モデルのProは大刷新…なのに無印は見た目据え置き？iPhone 18も20も、17とほぼ同じか",
+   "blog": "gorime",
+   "published": "2026-12-16T22:25:07Z",
+   "summary": "リーカーのFixed Focus Digitalが、2028年春に登場するiPhone 20とiPhone 20eについて主張した。無印は色の変更が中心で、iPhone 18も縦並びのデュアルカメラを維持し、見た目はiPhone 17とほぼ…",
+   "image": "https://gori.me/uploads/2025/12/iPhone17-17Pro-Air-Hands-On-Review-53-800x533.jpg"
+  },
+  {
+   "url": "https://gori.me/ios/ios-news/173943",
+   "title": "iOS 27.3、プライベートリレーのIP漏れが再発か。27.2.1まで直っていた穴が戻る",
+   "blog": "gorime",
+   "published": "2026-12-16T22:05:35Z",
+   "summary": "iOS 27.3で、iCloudプライベートリレーをオンにしていても、WebTransportを使うサイトに本当のIPアドレスが見えると研究者のMysk氏が指摘した。8月に見つかり、27.2.1まで直っていた問題の再発とみられる。Apple…",
+   "image": "https://gori.me/uploads/2025/01/Apple-security-lock-logo_inline.small_2x-800x450.jpg"
+  },
+  {
+   "url": "https://gori.me/lifestyle/173928",
+   "title": "山崎実業のマグネットシャワーホルダー、小さい子どもがいる家庭におすすめ。3段階の角度調整、ズレず安定感抜群",
+   "blog": "gorime",
+   "published": "2026-12-16T21:45:57Z",
+   "summary": "山崎実業の「角度が調節できるマグネットシャワーホルダー タワー」を浴室に2つ付けた。ポール式は高さを変えるたびに締め直す必要があり、子どもには扱いにくかった。背面のマグネットで壁に貼るだけで、角度は3段階。子どもも自分で付け替えている。1個…",
+   "image": "https://gori.me/uploads/2026/12/1797387372864-tower-yamazaki-shower-holder-13-800x600.jpg"
+  },
   {
    "url": "https://gori.me/apple/apple-news/173946",
    "title": "Apple、約85億ドルでMicronの米国製メモリを購入。自社5Gモデム向けに2028年生産開始",
@@ -2984,30 +3032,6 @@
    "published": "2026-12-09T22:45:28Z",
    "summary": "エミュレーター「Consoles」の2.0試験版が、PS2・PSP・ドリームキャストに対応した。TestFlightで12月4日に公開され、開発元のデモではApple TV 4K（第2世代）でPS2のソフトが約21〜34fpsで動く。ゲーム…",
    "image": "https://gori.me/uploads/2026/12/1796854756129-Playing-PS2-games-on-AppleTV-800x450.jpg"
-  },
-  {
-   "url": "https://gori.me/iphone-accessories/iphone-prepherial/173655",
-   "title": "この”UGREEN製AirTag”、E Ink画面付きです。「探す」対応かつ充電式",
-   "blog": "gorime",
-   "published": "2026-12-09T22:20:06Z",
-   "summary": "UGREENがAppleの「探す」に対応する、電子ペーパー画面つきのトラッカー「FineTrack Pro」を日本のAmazonで販売中。価格は4,790円で、AirTag（第2世代）の1個入りより690円安い。黒・白・黄・赤の4色で画像や…",
-   "image": "https://gori.me/uploads/2026/12/1796847846986-UGREEN-FineTrack-Pro-EInk-Version-1-800x500.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-290340/",
-   "title": "ホワイトソースとチキンのピザ【セブンイレブン】具材感あふれる惣菜パンです!!",
-   "blog": "inukichi",
-   "published": "2026-12-09T22:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの今週の新商品「ホワイトソースとチキンのピザ」を食べてみました。 シンプルなパン生地にホワイトソース，フレッシュたまねぎ，蒸し鶏，コーン，チーズを焼き上げたジューシー感のあるピザパンです。 2 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122899.jpg"
-  },
-  {
-   "url": "https://gori.me/apps/iphone-app-news/173674",
-   "title": "2026年iPhone無料アプリランキング、チャッピーが2年連続で王座。有料1位はアドブロッカー",
-   "blog": "gorime",
-   "published": "2026-12-09T21:55:20Z",
-   "summary": "Appleが2026年のApp Storeランキングを公開した。日本のiPhone無料アプリはChatGPTが1位、Google Geminiが2位で、マイナンバー関連のアプリも上位に入った。有料1位は280blocker、ゲームは無料がブ…",
-   "image": "https://gori.me/uploads/2026/12/1796850177704-CHAPPY-aka-ChatGPT-free-app-ranking-2026-01-800x600.jpg"
   }
  ]
 }
