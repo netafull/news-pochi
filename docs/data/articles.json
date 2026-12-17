@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-17T06:45:14Z",
+ "generated": "2026-12-17T07:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/mac/mac-news/173968",
+   "title": "ネットに転がってる「Macの直し方」系コマンド、ちょっと待て。パスワードや暗号資産を狙われる恐れ",
+   "blog": "gorime",
+   "published": "2026-12-17T07:20:46Z",
+   "summary": "MacPawのMoonlockが12月15日に公開した年次報告で、VirusTotalで分析された悪意あるMac実行ファイルの約12%が悪用された開発者ID付きだった。情報を盗むマルウェアは約750ドルで宣伝され、偽のAIツールや偽の直し方…",
+   "image": "https://gori.me/uploads/2026/12/1797489461295-dima-solomin-8bgkFqrG-aQ-unsplash-800x534.jpg"
+  },
+  {
+   "url": "https://gori.me/sale/apple-refurbished/173967",
+   "title": "Apple整備済Mac、24モデル追加。M4 Mac miniは11.5万円から、Mac Studioも在庫有り",
+   "blog": "gorime",
+   "published": "2026-12-17T06:53:15Z",
+   "summary": "Apple整備済Macに24モデルが追加され、現在149モデルが購入可能になった。M4搭載のMac miniは16GBユニファイドメモリ・256GB SSDの114,800円から、M4 Proモデルは237,800円から。Mac Studi…",
+   "image": "https://gori.me/uploads/2026/12/1797490104361-Mac-Refurbished-model-2026-12-17-800x692.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/iphone17-610324/",
+   "title": "iPhoneの容量は何GBあれば4年使える？FPが3.5万円の差を解説",
+   "blog": "iphone-mania",
+   "published": "2026-12-17T06:50:15Z",
+   "summary": "iPhone17の512GBは256GBより35,000円高く、4年使うと月約729円相当の負担になります。使わない容量への出費も、容量不足による予定外の買い替えも避けたいところです。約3年使った128GBのiPhone […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/17/c8e122d7226a243e4b4fc0db4c6bb504.png"
+  },
   {
    "url": "https://gori.me/it/173955",
    "title": "AIによる「iPhoneのパスコード推測」が話題、5本中4本で候補に正解。ただし4桁・固定カメラ・音声入り",
@@ -2920,46 +2944,6 @@
    "published": "2026-12-10T08:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの商品「７プレミアム ナポリタン」を食べてみました。 ソースを絡ませた麺を鉄板で炒めることで、洋食屋のような香ばしい味わいのナポリタンです。 298円（税込321.84円） 熱量：447kca […]",
    "image": "http://conmeshi.com/wp-content/uploads/2025/11/2026122339.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/10/231512.html",
-   "title": "緊急メンテ中の｢ウマ娘｣｢グラブル｣など、運用環境をAWSに移行して12月21日以降に順次再開予定——Cygamesが現況と今後の対応を公開",
-   "blog": "taisy0",
-   "published": "2026-12-10T07:45:02Z",
-   "summary": "Cygamesが、『ウマ娘 プリティーダービー』や『グランブルーファンタジー』などの一部ゲームタイトルで緊急メンテナンスを実施している件に関する報告を公開し、現状と今後の対応について明らかにしました。 緊急メンテナンスの […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/Cygameslogo2.png"
-  },
-  {
-   "url": "https://iphone-mania.jp/sale-609894/",
-   "title": "Apple Watchやアクセサリーが豊富〜Amazonアウトレットの販売製品",
-   "blog": "iphone-mania",
-   "published": "2026-12-10T07:35:19Z",
-   "summary": "Amazonアウトレットで、複数のApple Watch Series 12やApple Watch Series 11、Apple Watch SE 3が販売されています。また、BelkinやSpigenなどのAppl […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/10/amazon-outlet-1210.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-154445/",
-   "title": "【2026年11月10日発売】デミソースと食べるとろとろたまごのオムライス【ファミリーマート】美味しいオムライスです!!",
-   "blog": "inukichi",
-   "published": "2026-12-10T07:30:00Z",
-   "summary": "【商品紹介】 ファミリーマートの商品「デミソースと食べるとろとろたまごのオムライス」を食べてみました。 ケチャップライスにとろとろ食感のたまごを合わせ、野菜や肉の旨みが詰まった濃厚なデミグラスソースをかけたオムライスです […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/08/2026123197.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/10/231509.html",
-   "title": "Anker、合計最大150W出力対応の6ポート卓上急速充電器「Anker Nano Charging Station (6-in-1, 150W)」を発売",
-   "blog": "taisy0",
-   "published": "2026-12-10T07:25:41Z",
-   "summary": "本日、Ankerが、「Anker Nano Charging Station (6-in-1, 150W)」を発売しました。 「Anker Nano Charging Station (6-in-1, 150W)」は、U […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/Anker-Nano-Charging-Station-6-in-1-150W.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-3824/",
-   "title": "【2026年9月22日発売】直巻 焼しゃけ【ファミリーマート】定番人気の具材を使った美味しいおむすびです!!",
-   "blog": "inukichi",
-   "published": "2026-12-10T07:00:00Z",
-   "summary": "【商品紹介】 ファミリーマートの商品「直巻 焼しゃけ」を食べてみました。 香ばしく焼き上げた鮭のほぐし身を包んだおむすびです。 発売日：2026年9月22日 174円（税込187円） 熱量：186kcal、たんぱく質：4 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/09/2026121659.jpg"
   }
  ]
 }
