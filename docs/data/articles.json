@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-17T19:45:11Z",
+ "generated": "2026-12-17T21:45:13Z",
  "articles": [
+  {
+   "url": "https://gori.me/ios/ios-news/173975",
+   "title": "iOS 27.4やmacOS Golden Gate 27.4など、パブリックベータ1を配信開始",
+   "blog": "gorime",
+   "published": "2026-12-17T21:35:17Z",
+   "summary": "Appleが米国時間12月17日（日本時間12月18日未明）、iOS 27.4やmacOS Golden Gate 27.4などのパブリックベータ1を配信した。Safariの画像検索では、選んだ写真やファイルが検索エンジンへ自動でアップロー…",
+   "image": "https://gori.me/uploads/2026/12/1797535893145-ios27-updates-in-beta-800x500.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/18/232126.html",
    "title": "Apple、｢iOS 27.3.1｣をまもなくリリースへ",
@@ -2944,14 +2952,6 @@
    "published": "2026-12-10T21:50:00Z",
    "summary": "英国の利用者が、有機ELのMacBook Proで光るAppleロゴのガラスを割り、Apple Storeで本体ごと無償交換になった。当初は79ポンドの修理で、部品待ちは数か月かもしれないと言われていた。iFixitの分解ではロゴの照明が画…",
    "image": "https://gori.me/uploads/2026/12/1796937700055-Broken-Glass-on-MacBookPro-OLED-800x500.jpg"
-  },
-  {
-   "url": "https://gori.me/apple-home/173697",
-   "title": "HomeView 27.3、正式リリース。ChatGPTやClaudeなどのAIアプリが音声で使える",
-   "blog": "gorime",
-   "published": "2026-12-10T21:00:00Z",
-   "summary": "HomeViewのソフトウェア「HomeView 27.3」が米国時間12月10日に配信された。ChatGPTやClaudeなどのAIアプリを音声で使えるようになり、iOS 27.3 RCで有効になっていた機能フラグが正式に入った。iPho…",
-   "image": "https://gori.me/uploads/2026/12/1796935602914-HomeView-OS-27_3-release-1-800x450.jpeg"
   }
  ]
 }
