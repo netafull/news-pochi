@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-17T05:45:11Z",
+ "generated": "2026-12-17T06:45:14Z",
  "articles": [
+  {
+   "url": "https://gori.me/it/173955",
+   "title": "AIによる「iPhoneのパスコード推測」が話題、5本中4本で候補に正解。ただし4桁・固定カメラ・音声入り",
+   "blog": "gorime",
+   "published": "2026-12-17T05:51:23Z",
+   "summary": "OpenAIのGPT-6.3 Astraに、画面が映っていない動画から暗証番号を推測させたところ、5本中4本で10個の候補に正解が入ったという。Intelligence社が12月16日にXで公表した。試されたのは4桁で、カメラは固定、音声入…",
+   "image": "https://gori.me/uploads/2026/12/1797486033562-Gussing-the-passcode-for-iphone-with-AI-1-800x558.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/iphone18-610321/",
    "title": "iPhone Duoより2.5万円安い！iPhone18 ProとiPad miniの2台持ち",
@@ -2952,30 +2960,6 @@
    "published": "2026-12-10T07:00:00Z",
    "summary": "【商品紹介】 ファミリーマートの商品「直巻 焼しゃけ」を食べてみました。 香ばしく焼き上げた鮭のほぐし身を包んだおむすびです。 発売日：2026年9月22日 174円（税込187円） 熱量：186kcal、たんぱく質：4 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/09/2026121659.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iwatch-609840/",
-   "title": "Life360、Apple Watchに対応〜子供の見守り用",
-   "blog": "iphone-mania",
-   "published": "2026-12-10T06:39:55Z",
-   "summary": "家族向けの位置情報共有サービスLife360が、Apple Watch向けアプリの提供を開始しました。スマートフォンをまだ持たない子どもが、Apple Watch単体で家族と居場所を共有したり、メッセージを送り合ったりで […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/09/30/Apple-Watch-Series-12-2up-260909.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-290849/",
-   "title": "もっちりとしたパニーニ てりやきチキン【ローソン】てりやきチキンを使った美味しいパニーニです!!",
-   "blog": "inukichi",
-   "published": "2026-12-10T06:30:00Z",
-   "summary": "【商品紹介】 ローソンの商品「もっちりとしたパニーニ てりやきチキン」を食べてみました。 もっちりとした生地にてりやきチキンフィリングとチーズの相性が抜群！ 203円(税込) 発売日 2026.10.13 熱量：233k […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026123658.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-290353/",
-   "title": "増量 ラーメン荘監修 ファミマの豚ラーメン【ファミリーマート】にんにくが効いています!!",
-   "blog": "inukichi",
-   "published": "2026-12-10T06:00:00Z",
-   "summary": "【商品紹介】 ファミリーマートの今週の新商品「増量 ラーメン荘監修 ファミマの豚ラーメン」を食べてみました。 ラーメン荘歴史を刻め監修のラーメンです。太麺に、濃厚な豚の旨みが特徴のスープを合わせた、ボリュームのある大満足 […]",
-   "image": "https://conmeshi.com/wp-content/uploads/2026/12/2026121413.jpg"
   }
  ]
 }
