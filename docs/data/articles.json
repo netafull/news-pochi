@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-17T23:45:11Z",
+ "generated": "2026-12-18T00:45:13Z",
  "articles": [
+  {
+   "url": "https://taisy0.com/2026/12/18/232141.html",
+   "title": "｢iPhone Air 2｣の新たなダミーモデルの写真公開——2眼カメラ採用で僅かに厚くなる模様",
+   "blog": "taisy0",
+   "published": "2026-12-18T00:29:07Z",
+   "summary": "リーカーのVadim Yuryev氏が、Appleが来春に発売すると言われている「iPhone Air 2」のダミーモデルの写真を公開しています。 「iPhone Air 2」のダミーモデルは先月にも1つ写真が公開されて […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/iPhone-Air-2-dummy-3.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/18/232138.html",
+   "title": "｢iPhone 18e｣の新たなダミーモデルが登場——ディスプレイの大型化やDynamic Island搭載が特徴",
+   "blog": "taisy0",
+   "published": "2026-12-18T00:23:03Z",
+   "summary": "リーカーのVadim Yuryev氏が、Appleが来春に発売すると言われている「iPhone 18e」のダミーモデルの写真を公開しています。 「iPhone 18e」のダミーモデルは先日にも1つ写真が公開されていますが […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/iphone18edummyvs17.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/18/232133.html",
+   "title": "｢iPhone 18｣の新たなダミーモデルが登場——リアカメラのカメラバンプは廃止か",
+   "blog": "taisy0",
+   "published": "2026-12-18T00:11:48Z",
+   "summary": "リーカーのVadim Yuryev氏が、Appleが来春に発売すると言われている「iPhone 18」のダミーモデルの写真を公開しています。 「iPhone 18」のダミーモデルはこれまでにも何度か写真が公開されています […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/iPhone-18-dummy-20261218-1.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/18/232131.html",
+   "title": "iFixitが｢iPad mini (A20 Pro)｣の分解動画を公開——修理し易さは前モデルから向上",
+   "blog": "taisy0",
+   "published": "2026-12-18T00:02:18Z",
+   "summary": "iFixitが、Appleが先月発売した「iPad mini (A20 Pro)」の分解動画を公開しました。 「iPad mini (A20 Pro)」のディスプレイを固定している接着剤は「iMac」に使われているフォー […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/10/ipadmini8-1400x843.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/apple-610363/",
    "title": "iPhone XS Maxと6s Plus、Appleの正規修理が終了",
@@ -2904,46 +2936,6 @@
    "published": "2026-12-11T01:20:32Z",
    "summary": "Windows PCでMacのアプリを1つずつ窓として動かせるオープンソースの「WSM」がGitHubで公開された。裏で仮想化したmacOSを動かし、画面だけをタスクバー付きの窓で表示する。メモリ6GB以上が条件で、起動は約47〜49秒。作…",
    "image": "https://gori.me/uploads/2026/12/1796950725618-Xcode-on-Windows-800x450.jpg"
-  },
-  {
-   "url": "https://gori.me/microsoft/windows/173709",
-   "title": "WindowsでiOS 27が動く。折りたたみのiPhone Duoも起動、MacもiPhone本体も不要",
-   "blog": "gorime",
-   "published": "2026-12-11T00:43:05Z",
-   "summary": "Windows PCでiOS 27を動かせるオープンソースの「vphone-windows」がGitHubで公開された。QEMUでarm64をx86-64に変換し、描画はMetalからVulkanに置き換える。起動は約1分、アプリ起動は3.…",
-   "image": "https://gori.me/uploads/2026/12/1796949319885-Vphone-Windows-800x533.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/11/231597.html",
-   "title": "DJI、12月19日に台湾でドローンやアクションカメラを値上げへ——中国でも先月に続き2度目の値上げを実施との情報",
-   "blog": "taisy0",
-   "published": "2026-12-11T00:41:38Z",
-   "summary": "DJIは先月に中国で「Osmo Pocket 4」「Osmo Pocket 4P」「Osmo Nano」といったハンドベルドカメラの値上げを実施しましたが、The New Cameraによると、同社は12月19日に更なる […]",
-   "image": "https://taisy0.com/wp-content/uploads/2024/11/th_djilogo.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/11/231594.html",
-   "title": "Appleの｢HomeView｣、最新アップデートで日本語に対応",
-   "blog": "taisy0",
-   "published": "2026-12-11T00:23:36Z",
-   "summary": "本日、Appleが「HomeView」向けの最新ソフトウェアアップデート「HomeViewソフトウェア 27.3」をリリースしましたが、その「HomeViewソフトウェア 27.3」では日本語にも対応したことが分かりまし […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/10/th_Apple-HomeView-lineup-261013_Full-Bleed-Image.xlarge_2x.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/11/231588.html",
-   "title": "YouTubeのモバイル向け公式アプリで昔懐かしいアプリアイコンが復活——｢YouTube Premium｣加入者はアプリアイコンを変更可能に",
-   "blog": "taisy0",
-   "published": "2026-12-11T00:14:02Z",
-   "summary": "先月、YouTubeのiOS向け公式アプリで昔懐かしいアプリアイコンが復活するかもとお伝えしましたが、本日、その懐かしいクラシックアイコンが復活しました。 YouTubeは本日より「YouTube Premium」に加入 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/youtubeicon.jpg"
-  },
-  {
-   "url": "https://gori.me/apps/watch-app-news/173706",
-   "title": "Grok Bot、Apple Watchに対応",
-   "blog": "gorime",
-   "published": "2026-12-11T00:03:38Z",
-   "summary": "Grok Bot公式のXアカウントが、Apple Watchに対応したと発表した。iPhone版アプリを最新版に更新すると、腕時計から通話ボタンで音声通話ができ、返答はテキストで表示される。必要なのはwatchOS 26以降で、日本での利用…",
-   "image": "https://gori.me/uploads/2026/12/1796947406915-Grokbot-on-Apple-Watch-800x448.jpg"
   }
  ]
 }
