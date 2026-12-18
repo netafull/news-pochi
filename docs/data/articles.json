@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:45:12Z",
+ "generated": "2026-12-18T14:45:13Z",
  "articles": [
   {
    "url": "https://www.macotakara.jp/Vision/entry-52629.html",
@@ -30,7 +30,7 @@
    "title": "「許可しない」でもiPhoneのカメラが使えた穴〜iOS27.2で修正済み",
    "blog": "iphone-mania",
    "published": "2026-12-18T11:16:11Z",
-   "summary": "カメラの使用を許可していないアプリでも、iPhoneのカメラ映像を取得できる脆弱性がありました。発見した研究者が12月15日に公開した解説によると、iPadでの検証では映像の取得中も緑のインジケーターが表示されなかったと […]",
+   "summary": "カメラの使用を許可していないアプリでも、iPhoneのカメラ映像を取得できる脆弱性がありました。発見した研究者が現地時間12月15日に公開した解説によると、iPadでの検証では映像の取得中も緑のインジケーターが表示されな […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/18/eyecatch-iphone-camera-lens.jpg"
   },
   {
@@ -2880,14 +2880,6 @@
    "published": "2026-12-11T15:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「７プレミアム にんにくマシマシ炒飯」を食べてみました。 パラっとしたお米はにんにくのうま味がしっかり感じられ、やみつき感のある味わいを楽しめるにんにく炒飯です。 268円（税込 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121467.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609990/",
-   "title": "iPhone21に「Privacy Island」を搭載？プライバシーフィルター不要に",
-   "blog": "iphone-mania",
-   "published": "2026-12-11T14:01:19Z",
-   "summary": "将来の「iPhone21」について、Dynamic Islandに覗き見防止機能を組み込んだ「Privacy Island（覗き見防止アイランド）」の想像図を、リーカーのi冰宇宙氏（Ice Universe）が中国SNS […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/11/iPhone21-Privacy-island_IU-2.jpg"
   }
  ]
 }
