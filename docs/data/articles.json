@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-18T00:45:13Z",
+ "generated": "2026-12-18T01:45:18Z",
  "articles": [
+  {
+   "url": "https://gori.me/sale/apple-refurbished/173984",
+   "title": "Apple整備済Mac、8モデル追加。MacBook Neoは10.2万円から、16インチM5 Proも在庫有り",
+   "blog": "gorime",
+   "published": "2026-12-18T01:18:41Z",
+   "summary": "Apple整備済製品のMacに8モデルが追加された。MacBook Neoは256GBが102,800円から、Touch ID付きの512GBが116,800円から。16インチMacBook Pro（M5 Pro）も556,800円で並ぶ。…",
+   "image": "https://gori.me/uploads/2026/12/1797556708863-Mac-Refurbished-model-2026-12-18-800x659.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/carrier-610361/",
+   "title": "スマホ買い替えのきっかけは電池の持ちが67%で最多、安全なOSも48% ドコモ調査",
+   "blog": "iphone-mania",
+   "published": "2026-12-18T01:00:43Z",
+   "summary": "NTTドコモのモバイル社会研究所は12月17日、スマートフォンの買い替え意向に関する調査結果を発表しました。買い替えようと思うきっかけとして最も多かったのは「電池が長い時間もたなくなったら」の67%で、「安全なOS（基本 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/06/25/Apple-iPhone-17-color-lineup-250909_big.large_2x.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/18/232145.html",
+   "title": "XのiOS版で｢更新を元に戻す｣ボタンが利用可能に——タイムラインを誤って更新した際に元の位置に戻れるように",
+   "blog": "taisy0",
+   "published": "2026-12-18T00:57:26Z",
+   "summary": "XがiOS向け公式アプリにおいて、タイムラインの更新を元に戻すボタンを正式に導入しました。 本機能の導入は以前より報告されていたもので、タイムラインを誤って更新してしまった際などに更新前の元の投稿に戻ることが可能です。 […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/iosundobbutton.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/news/entry-52634.html",
+   "title": "Apple、画像から3Dモデルを生成する「FLiTo」を公開",
+   "blog": "macotakara",
+   "published": "2026-12-18T00:54:20Z",
+   "summary": "FLiTo Appleが、Hugging Faceにて、画像から3Dモデルへの変換を高速かつワンステップで実現する手法「FLiTo」を公開しています。 B200では0.2秒、M5 Max搭載のMacBookでは3.2秒で処理が完了します。 …",
+   "image": "https://www.macotakara.jp/archives/001/202612/f26348c1da2c8ffe.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/18/232141.html",
    "title": "｢iPhone Air 2｣の新たなダミーモデルの写真公開——2眼カメラ採用で僅かに厚くなる模様",
@@ -2928,14 +2960,6 @@
    "published": "2026-12-11T02:11:49Z",
    "summary": "HomeViewソフトウェア 27.3：日本語 Apple HomeViewで、HomeViewソフトウェア 27.3以降から、言語と地域の言語に、日本語、韓国語、ポルトガル語（ブラジル）、スペイン語（メキシコ、アメリカ、チリ）が追加されて…",
    "image": "https://www.macotakara.jp/archives/001/202612/e48e5cd279b11928.jpg"
-  },
-  {
-   "url": "https://gori.me/microsoft/windows/173714",
-   "title": "WindowsでMacアプリが1つずつ窓に。WSM 0.2.7、メモリ6GB以上、起動は約47〜49秒",
-   "blog": "gorime",
-   "published": "2026-12-11T01:20:32Z",
-   "summary": "Windows PCでMacのアプリを1つずつ窓として動かせるオープンソースの「WSM」がGitHubで公開された。裏で仮想化したmacOSを動かし、画面だけをタスクバー付きの窓で表示する。メモリ6GB以上が条件で、起動は約47〜49秒。作…",
-   "image": "https://gori.me/uploads/2026/12/1796950725618-Xcode-on-Windows-800x450.jpg"
   }
  ]
 }
