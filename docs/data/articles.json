@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-18T22:45:09Z",
+ "generated": "2026-12-18T23:45:21Z",
  "articles": [
+  {
+   "url": "https://gori.me/macosx/macosx-news/174010",
+   "title": "macOS 27.3、必ずアップデートせよ。Macのパスワード保管庫の親鍵が確認なしで抜ける穴を修正",
+   "blog": "gorime",
+   "published": "2026-12-18T23:20:42Z",
+   "summary": "macOS 27.3で、システムキーチェーンの親鍵が確認画面なしで取り出せる穴が修正された。研究者のNicolas Seriot氏が公開し、管理者権限のないアプリやサンドボックス内でも成功した。Wi-FiやVPNのパスワードなどが解読できた…",
+   "image": "https://gori.me/uploads/2026/12/1797635716565-rc-xyz-nft-gallery-o90yRQoXAM-unsplash-800x534.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/airpods-610494/",
+   "title": "AirPods Pro 4／UltraはカメラとH3搭載へ〜イメージ動画公開",
+   "blog": "iphone-mania",
+   "published": "2026-12-18T22:50:03Z",
+   "summary": "Appleが2027年下半期（7月〜12月）に発表すると噂されるAirPods Pro 4（仮称）について、リーカーのジョン・プロッサー氏が自身のYouTubeチャンネル「fpt.」でイメージ動画を公開しました。 動画で […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/AirPods-Pro-4-fpt_1.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/android-610489/",
    "title": "Google Pixel 11aの主な仕様が流出〜処理性能や本体カラーが判明か",
@@ -2840,30 +2856,6 @@
    "published": "2026-12-11T23:49:36Z",
    "summary": "ローソンから「ゴディバ フォンダンショコラフィナンシェ」登場！ 2026年12月！まるっとわかるキャプテン福田の実食レビュー！ローソンから「ゴディバ フォンダンショコラフィナンシェ」新発売！濃厚でしっとりとした食感のショコラフィナンシェ生地…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUULSG1N5no1SDwxiVH4e6ZZWNKSeqZ0AzFVc8zbApIbero53pL4RlHkqDhv31LxnPcnewEmmTeFrcsVYguJHJ4lhoVTbbmNvGwm85oy0QU7ZYEDHukESOrQk1bWMNNY98NlpB92649b_DZdr4w2YFpA9YApMrn1d8gpaZEf6q3F6duZZXzE0YlHELrJKe/s72-w640-h464-c/IMG_E5021.JPG"
-  },
-  {
-   "url": "https://gori.me/macbookpro/173736",
-   "title": "M5 Pro MacBook Pro＋RTX 5070でGTA Vが60〜70fps。外付けGPUを”復活”",
-   "blog": "gorime",
-   "published": "2026-12-11T23:43:10Z",
-   "summary": "開発者のDiljit Singh氏が、M5 ProのMacBook ProにNVIDIAの外付けGPU「RTX 5070」をThunderbolt 5でつなぎ、Linuxを直接起動してGTA Vを動かす動画を公開。多くの場面で60〜70fp…",
-   "image": "https://gori.me/uploads/2018/07/MacBook-Pro-2018-13inch-Massive-Review-11-723x482.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/12/231625.html",
-   "title": "Microsoft、Windows 11向けに3つの新しい無料壁紙コレクションを公開",
-   "blog": "taisy0",
-   "published": "2026-12-11T23:11:36Z",
-   "summary": "ここ数日、Microsoftは「Windows 11」向けの新しい壁紙を次々とリリースしていたのですが、本日、同社が「Windows 11」向けの新しい壁紙コレクション3種を正式に発表しました。 新しい壁紙コレクションは […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/win11newwallpaper202612.jpeg"
-  },
-  {
-   "url": "https://gori.me/iphone/iphone-news/173735",
-   "title": "iPhone 21のDynamic Island、横から見えなくなる可能性。通知やライブアクティビティを隠せそう",
-   "blog": "gorime",
-   "published": "2026-12-11T22:50:00Z",
-   "summary": "リーカーのIce Universeが、iPhone 21に搭載される可能性があるとして、Dynamic Islandだけが斜めから見ると黒くなるコンセプト画像をWeiboに投稿した。ホーム画面は見えたまま。Galaxy S26 Ultraの…",
-   "image": "https://gori.me/uploads/2026/12/1797028050632-Privacy-Notification-system-coming-to-iphone-800x500.jpg"
   }
  ]
 }
