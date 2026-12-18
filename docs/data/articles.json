@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-18T01:45:18Z",
+ "generated": "2026-12-18T02:45:13Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/iphone18-610368/",
+   "title": "iPhone18の背面ガラスは一体成形を廃止か？カメラプラトーを採用の可能性も",
+   "blog": "iphone-mania",
+   "published": "2026-12-18T02:30:07Z",
+   "summary": "Appleが2027年春に発売すると噂の標準モデル「iPhone18」について、背面ガラスの製法とリアカメラバンプのデザインが変更されるとのリーク情報が浮上しました。背面ガラスの一体成形が廃止されるほか、カメラ周囲がiP […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/04/iphone18-AH-1104.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/etc/Facebook/entry-52636.html",
+   "title": "Meta、パーソナルAIエージェント「Muse」のボイスモード（音声会話機能）を日本でも提供開始",
+   "blog": "macotakara",
+   "published": "2026-12-18T02:07:12Z",
+   "summary": "Muse from Meta 20.2 Metaが、iPhone/iPad/Apple Watch用パーソナルAIエージェントアプリ「Muse from Meta 20.2」を、App Storeにて配信を開始しています。 このバージョンか…",
+   "image": "https://www.macotakara.jp/archives/001/202612/6e6d28d2fa935e2f.jpg"
+  },
+  {
+   "url": "https://gori.me/mac-accessories/mac-prepherial/173986",
+   "title": "外付けSSD「最大60.1％値下げ」発表のバッファロー、確かに安くなってた",
+   "blog": "gorime",
+   "published": "2026-12-18T01:58:44Z",
+   "summary": "バッファローが2026年12月16日に外付けSSDの価格改定を実施。オープン価格の12型番は7.0〜60.1％、希望小売価格設定の18型番は0.9〜58.4％の値下げで、型番によって下げ幅がかなり違う。Amazonでは2TBのSSD-PHP…",
+   "image": "https://gori.me/uploads/2026/12/1797558735323-Buffalo-prices-go-down-significantly-800x500.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/Google/entry-52635.html",
+   "title": "Google、Gemma 4がApple Neural Engineを利用可能に",
+   "blog": "macotakara",
+   "published": "2026-12-18T01:42:50Z",
+   "summary": "Measured on MacBook Pro with M4 Pro：running Gemma 4 Googleが、新しいLiteRTアクセラレータにより、デスクトップ上で「Gemma 4」をより高速に実行できるようになったと発表してい…",
+   "image": "https://www.macotakara.jp/archives/001/202612/248702f738aca99b.jpg"
+  },
   {
    "url": "https://gori.me/sale/apple-refurbished/173984",
    "title": "Apple整備済Mac、8モデル追加。MacBook Neoは10.2万円から、16インチM5 Proも在庫有り",
@@ -2944,22 +2976,6 @@
    "published": "2026-12-11T02:54:33Z",
    "summary": "Apple公式サイトのApple Watch整備済製品に、10モデルが追加され、現在26モデルが購入可能になった。最安はApple Watch SE 3（GPSモデル）の35,800円で、Apple Watch Series 11は67,8…",
    "image": "https://gori.me/uploads/2026/12/1796957353244-AppleWatch-Refurbished-model-2026-12-11-800x685.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/11/231599.html",
-   "title": "XREALが12月14日より｢XREAL福袋2027｣を発売——｢XREAL 1S｣福袋と｢XREAL xbx a01+｣福袋が限定300セット",
-   "blog": "taisy0",
-   "published": "2026-12-11T02:39:59Z",
-   "summary": "AR（拡張現実）グラスを開発・販売しているXREALが、12月14日より数量限定300セットの「XREAL福袋2027」をXREAL公式オンラインショップおよびAmazon公式ストアにて販売することを案内しています。 本 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/XREALluckybag2027.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/HomeView/entry-52556.html",
-   "title": "HomeViewソフトウェア 27.3：日本語を含む4ヶ国語に対応",
-   "blog": "macotakara",
-   "published": "2026-12-11T02:11:49Z",
-   "summary": "HomeViewソフトウェア 27.3：日本語 Apple HomeViewで、HomeViewソフトウェア 27.3以降から、言語と地域の言語に、日本語、韓国語、ポルトガル語（ブラジル）、スペイン語（メキシコ、アメリカ、チリ）が追加されて…",
-   "image": "https://www.macotakara.jp/archives/001/202612/e48e5cd279b11928.jpg"
   }
  ]
 }
