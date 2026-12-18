@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-18T10:45:17Z",
+ "generated": "2026-12-18T11:45:11Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/ios-610427/",
+   "title": "「許可しない」でもiPhoneのカメラが使えた穴〜iOS27.2で修正済み",
+   "blog": "iphone-mania",
+   "published": "2026-12-18T11:16:11Z",
+   "summary": "カメラの使用を許可していないアプリでも、iPhoneのカメラ映像を取得できる脆弱性がありました。発見した研究者が12月15日に公開した解説によると、iPadでの検証では映像の取得中も緑のインジケーターが表示されなかったと […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/18/eyecatch-iphone-camera-lens.jpg"
+  },
   {
    "url": "https://gori.me/apple/apple-news/173999",
    "title": "スマホ新法、施行から1年。どうなった？ → iPhoneの代替ストア6つ参入、WebKit以外のブラウザはゼロ",
@@ -2896,14 +2904,6 @@
    "published": "2026-12-11T12:00:15Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「７プレミアム マカロンアイス ホワイトチョコ」を食べてみました。 ホワイト生チョコソース入りのホワイトチョコアイスをホワイトチョコ味のマカロンでサンドした、冬らしいクリーミーで […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122668.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-609974/",
-   "title": "ファミペイからApple Gift Card購入、最大2.5％還元",
-   "blog": "iphone-mania",
-   "published": "2026-12-11T11:40:31Z",
-   "summary": "ファミマデジタルワンは12月11日、Apple Gift Cardなどをファミペイアプリから購入できる新サービスを発表しました。開始は同日午後11時で、ファミマポイントの還元は通常2％、翌月払いなら合計2.5％相当です。 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/11/famipay_eyecatch_1200x675.png"
   }
  ]
 }
