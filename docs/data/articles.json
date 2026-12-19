@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-19T01:50:28Z",
+ "generated": "2026-12-19T02:45:20Z",
  "articles": [
+  {
+   "url": "https://taisy0.com/2026/12/19/232170.html",
+   "title": "｢iPhone Duo｣、｢iOS 27.4｣でパスワードの自動入力機能が高速化されるかも",
+   "blog": "taisy0",
+   "published": "2026-12-19T02:23:21Z",
+   "summary": "Appleは「iOS 27.4」で「iPhone Duo」のパスワード自動入力機能の高速化に取り組んでいることが分かりました。 これはコード解析者のpdfu氏が明らかにしたもので、新しいデザインでは、自動入力の候補が表示 […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/09/iphoneduoss1.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/hardware/entry-52643.html",
+   "title": "サムスン、MagSafeマウント対応USB4接続ポータブルSSD「P7 Wanderer」を発表",
+   "blog": "macotakara",
+   "published": "2026-12-19T02:08:01Z",
+   "summary": "P7 Wanderer サムスンが、MagSafeマウント対応USB4接続ポータブルSSD「P7 Wanderer Portable SSD USB4 Gen 3x2」を発表しています。 最大40Gbpsの帯域幅を持つUSB4インターフェー…",
+   "image": "https://www.macotakara.jp/archives/001/202612/ead3338d7072dff5.jpg"
+  },
+  {
+   "url": "https://gori.me/apps/ipad-app-news/174016",
+   "title": "会社Macで使える、私物iPadをサブディスプレイ化するアプリが登場。異なるApple Accountでも動作",
+   "blog": "gorime",
+   "published": "2026-12-19T01:54:29Z",
+   "summary": "Apple純正のSidecarは、MacとiPadが同じApple Accountでないと使えない。Sidewovenは、別のApple AccountのiPadもMacの拡張ディスプレイにできるアプリだ。iPhoneやApple TV、A…",
+   "image": "https://gori.me/uploads/2026/12/1797644257354-Sidewoven-Display-second-screen-ipad-different-apple-account-800x600.jpeg"
+  },
   {
    "url": "https://gori.me/iphone/iphone-news/174013",
    "title": "iPhone Duo向けのアプリ最適化ワークショップ、1月と2月に日本で開催",
@@ -55,7 +79,7 @@
    "blog": "iphone-mania",
    "published": "2026-12-18T22:00:00Z",
    "summary": "Googleが2027年春に発売すると噂のミドルレンジスマートフォン「Google Pixel 11a」の製品紹介資料とみられる画像が、オーストラリアの家電量販店「JB Hi-Fi」の店頭で撮影され、Redditに投稿さ […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/Google-Pixel-11a-1219_2.jpeg"
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/th_Google-Pixel-11a-1219_2.jpg"
   },
   {
    "url": "https://shingekifood.com/entry/2026/12/19/055953",
@@ -136,6 +160,14 @@
    "published": "2026-12-18T12:00:20Z",
    "summary": "iPhoneを手放すとき、下取りと買取のどちらが高いかは機種によって違います。128GB（Appleは容量を問わない額）で比べると、iPhone16 ProとiPhone16はauの下取りが、iPhone15 Proとi […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2024/09/20/iPhone16ProReview-hato-1-580x326.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-291155/",
+   "title": "セブンプレミアムゴールド 金の生チョコレートとろけるくちどけ【セブンイレブン】口に入れた瞬間にとろけます!!",
+   "blog": "inukichi",
+   "published": "2026-12-18T12:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの今週の新商品「セブンプレミアムゴールド 金の生チョコレートとろけるくちどけ」を食べてみました。 生クリームの贅沢なおいしさが楽しめる、くちどけの良い生チョコレートです。 498円（税込537 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121341-2.jpg"
   },
   {
    "url": "https://iphone-mania.jp/ios-610427/",
@@ -2832,14 +2864,6 @@
    "published": "2026-12-12T03:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「にんにく推し スタミナ豚焼肉丼」を食べてみました。 ガッツリとにんにくの効いた豚焼肉で、ご飯が進むスタミナ豚焼肉丼です。 648円（税込699.84円） 2026年12月08日 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122659.jpg"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0219009.html",
-   "title": "「iPhone 21」の噂：斜めから見るとDynamic Islandの中身だけ見えなくなる「Privacy Island」",
-   "blog": "netaful-apple",
-   "published": "2026-12-12T02:00:00Z",
-   "summary": "MacRumorsによると「iPhone 21」には、斜めから見るとDynamic Islandの中身だけが見えなくなるプライバシー領域が付く可能性があるそうです。 Dynamic Islandだけ視野角を絞る「Priv...",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-21-privacy-island-001-485x273.jpg"
   }
  ]
 }
