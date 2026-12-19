@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-19T03:45:11Z",
+ "generated": "2026-12-19T04:45:17Z",
  "articles": [
+  {
+   "url": "https://www.macotakara.jp/iphone_app_store/entry-52645.html",
+   "title": "Max Babenko、iPhone用メイクアップミラーアプリ「LumaFold」をリリース",
+   "blog": "macotakara",
+   "published": "2026-12-19T04:27:12Z",
+   "summary": "LumaFold Max Babenkoが、iPhone用メイクアップミラーアプリ「LumaFold」を、App Storeにて配信を開始しています。 画面の片側をライブメイクアップミラーとして、もう片側を顔の照明として使用できます。 「C…",
+   "image": "https://www.macotakara.jp/archives/001/202612/6f43bbe79c8e9a11.jpg"
+  },
+  {
+   "url": "https://gori.me/macbookpro/174035",
+   "title": "有機ELのMacBook Pro向けちらつき対策アプリが登場。画面を暗く見せ、目眩や吐き気の軽減に期待",
+   "blog": "gorime",
+   "published": "2026-12-19T04:06:36Z",
+   "summary": "有機EL搭載のMacBook Proで、明るさを下げたときのちらつきを避ける無料アプリ「SteadyDim」がGitHubで公開された。パネルの明るさを最大に固定し、黒い膜を重ねて暗く見せる仕組みだ。ちらつきは完全には消えず、文字が少し甘く…",
+   "image": "https://gori.me/uploads/2026/11/1794491248045-Hands-on-with-iPad-mini-A20-Pro-and-MacBook-Pro-PROLED-Display-18-800x534.jpg"
+  },
   {
    "url": "https://www.macotakara.jp/Education/entry-52644.html",
    "title": "東京大学、BYOD端末として「MacBook Neo（13インチ、A18 Pro）」も対象に加わる",
@@ -2880,22 +2896,6 @@
    "published": "2026-12-12T06:00:00Z",
    "summary": "【商品紹介】 ファミリーマートの今週の新商品「ねぎたっぷり！豚肉そば」を食べてみました。 そばの香りと歯切れの良さが特徴のそばに、だしのきいたつゆを合わせ、具材として豚肉、白ねぎ・青ねぎをのせた温かいそばです。 発売日： […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/09/2026121259.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iphone18-610014/",
-   "title": "2027年の新型iPhoneは最大8機種？2028年春にAirを廃止し再編の可能性も",
-   "blog": "iphone-mania",
-   "published": "2026-12-12T04:17:32Z",
-   "summary": "Appleが2027年に発売する新型iPhoneは、春と秋の2回に分けて合計8機種という、過去最大規模のラインナップになる可能性があります。 9to5Macは、最新のリーク情報をもとに、2027年前半に投入される標準モデ […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/12/th_iPhone-2027-AH-1212.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/app-610011/",
-   "title": "「Claude Duet」が無料ランキング2位に",
-   "blog": "iphone-mania",
-   "published": "2026-12-12T04:00:23Z",
-   "summary": "Anthropicが提供する「Claude Duet by Anthropic」が、App Store（日本・iPhone）の無料ランキング総合で、12月12日に確認した時点で2位に入っていることがわかりました。直前の7 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-claude-duet-rank2-202612.png"
   }
  ]
 }
