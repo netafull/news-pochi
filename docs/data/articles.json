@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-20T21:45:12Z",
+ "generated": "2026-12-20T22:45:12Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/apple-610603/",
+   "title": "Google Finance、iOSアプリが全世界で登場〜AIが金融の質問に回答",
+   "blog": "iphone-mania",
+   "published": "2026-12-20T22:00:33Z",
+   "summary": "Googleは現地時間12月17日、金融情報サービス「Google Finance」のiOSアプリを全世界で提供開始したと発表しました。中国メディアのIT之家（ITHome）が12月20日に報じています。株価やニュースの […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-editorial-610603-202612.png"
+  },
+  {
+   "url": "https://conmeshi.com/post-84103/",
+   "title": "【2026年12月15日発売】７Ｐ チョコチップ入りいちごツイストスティック ４本入【セブンイレブン】美味しいいちごスティックです!!",
+   "blog": "inukichi",
+   "published": "2026-12-20T22:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの今週の新商品「７Ｐ チョコチップ入りいちごツイストスティック ４本入」を食べてみました。 いちご風味の生地にチョコチップを練り込み、いちご味のクリームを折り込んで、食べやすいスティック状に焼 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2024/12/2026121238.jpg"
+  },
+  {
+   "url": "https://gori.me/iphone-accessories/battery/174081",
+   "title": "iPhone 18eの60Hz、”気にならない”派の声も。iOS 27.3など5本【広場まとめ 12/14週】",
+   "blog": "gorime",
+   "published": "2026-12-20T21:45:00Z",
+   "summary": "12月14日〜20日のゴリミー広場から、盛り上がった5本のスレッドを紹介。iPhone 18eの60Hzは気にならないという声、ディズニーに持っていくモバイルバッテリーの容量、iOS 27.3で最初に触った機能、Macのキーボード、Dyna…",
+   "image": "https://gori.me/uploads/2026/11/gorime-hiroba-weekly-800x450.png"
+  },
   {
    "url": "https://gori.me/apps/iphone-app-news/174080",
    "title": "Outlook、ロック画面ウィジェットが2027年1月中旬に",
@@ -3168,30 +3192,6 @@
    "published": "2026-12-13T22:50:00Z",
    "summary": "Webブラウザ上で初代iPhoneのOSである「iPhone OS 1.0」を動作させるエミュレーター「2007.mobile」が公開されています。 これは今年10月に開発者の Kelindi 氏が公開していたもので、初 […]",
    "image": "https://taisy0.com/wp-content/uploads/2026/12/2007.mobile-iphoneos1emu.jpg"
-  },
-  {
-   "url": "https://gori.me/apple-watch/watch-news/173770",
-   "title": "Apple Watch、2027年に3機種そろって刷新か。watchOSも根本から見直しの噂",
-   "blog": "gorime",
-   "published": "2026-12-13T22:40:26Z",
-   "summary": "Apple Watchが2027年にSeries 13、Ultra 5、SE 4の3機種そろってデザインを刷新するかもしれない。Bloombergの報道によると、watchOSも根本から考え直す動きがあり、健康管理を軸にした見直しになるとさ…",
-   "image": "https://gori.me/uploads/2026/09/Apple-Watch-Ultra3-and-Series12-Comparison-01-800x534.jpg"
-  },
-  {
-   "url": "https://gori.me/iphone/iphone-news/173768",
-   "title": "iOS 28、マルチタスクを作り直しか。WWDCの目玉に、iPhone Duoと大画面Proが恩恵",
-   "blog": "gorime",
-   "published": "2026-12-13T22:15:31Z",
-   "summary": "Mark Gurman氏が、iOS 28ではマルチタスクとアプリの切り替えが6月のWWDCで発表される目玉になると報じた。Appleはハードウェアの変化を生かすため仕組みを設計し直しているという。恩恵はiPhone Duoと、画面が大きくな…",
-   "image": "https://gori.me/uploads/2017/11/iphone-x-multitask-723x487.jpg"
-  },
-  {
-   "url": "https://gori.me/macbookair/173764",
-   "title": "Appleの2027年新製品ラッシュ、初回は3月になりそう。iPhone 18eと18、MacBook Neo・Airなど5機種が3月までに登場か",
-   "blog": "gorime",
-   "published": "2026-12-13T21:55:12Z",
-   "summary": "BloombergのMark Gurman氏が、iPhone 18e、iPhone 18、エントリー向けiPad、MacBook Neo、MacBook Airの5機種を3月までに発表する計画だと改めて伝えた。どれも大きなアップグレードでは…",
-   "image": "https://gori.me/uploads/2026/03/iPhone-17e-Review-Is-it-finally-worth-it-19-800x534.jpg"
   }
  ]
 }
