@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-20T23:45:12Z",
+ "generated": "2026-12-21T00:45:11Z",
  "articles": [
+  {
+   "url": "https://gori.me/apps/mac-app-news/174090",
+   "title": "Macが裏でどこと通信しているか、アプリごとに見える無料アプリEgron。出ていく通信を許可か拒否か選べる",
+   "blog": "gorime",
+   "published": "2026-12-21T00:13:14Z",
+   "summary": "Macの外へ出ていく通信を、アプリごとに許可か拒否か決められる無料のオープンソースアプリ「Egron」がGitHubで公開された。どのアプリがどのサーバーとつながったかを履歴で見られ、Proは14.99ドルの1回払い。macOS 15 Se…",
+   "image": "https://gori.me/uploads/2026/12/1797811064845-Azzurriii-egron-800x523.jpeg"
+  },
+  {
+   "url": "https://conmeshi.com/post-291823/",
+   "title": "７Ｐ 禁断のチーズビビンバおにぎり２個入【セブンイレブン】たっぷりチーズの美味しいおにぎりです!!",
+   "blog": "inukichi",
+   "published": "2026-12-21T00:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの今週の新商品「７Ｐ 禁断のチーズビビンバおにぎり２個入」を食べてみました。 伸びるモッツァレラチーズと、２種類のコチュジャンのコクとうま味が楽しめる２個入おにぎりです。 338円（税込365 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/20261216781.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/21/232278.html",
    "title": "Apple、｢iOS｣の｢写真｣アプリのライブラリのデザインを刷新か——最新の写真が一番上に表示されるように??",
@@ -3224,14 +3240,6 @@
    "published": "2026-12-14T01:10:42Z",
    "summary": "プライム会員が同居する18歳以上の家族1名と、配送特典やPrime Video、Amazon Music、Amazon Photosなどを追加料金なしで共有できる「Amazonファミリー」が日本で始まった。共有されるもの、条件、設定手順を整…",
    "image": "https://gori.me/uploads/2026/12/1797210161935-amazon-family-couple-sofa-800x451.jpg"
-  },
-  {
-   "url": "https://gori.me/apps/iphone-app-news/173809",
-   "title": "Apple Gaming Showcaseレポート：日中韓ゲーム12本が集結。ゲーム素人の感動ポイントを解説",
-   "blog": "gorime",
-   "published": "2026-12-14T00:00:28Z",
-   "summary": "ゲーム機を持たない僕が、Appleのゲームショーケースで日本・中国・韓国の12タイトルをプレイした。iPhone Duoは画面が縦にも広くボタンが押しやすく、鳴潮の4台比較でも操作しやすさはいちばん。ゼンレスゾーンゼロの振動、アークナイツ：…",
-   "image": "https://gori.me/uploads/2026/12/1797152975783-Gaming-Showcase-top-ALL-1797152975-800x500.jpg"
   }
  ]
 }
