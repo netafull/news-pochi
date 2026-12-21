@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-21T01:45:12Z",
+ "generated": "2026-12-21T02:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/it/174095",
+   "title": "MP3のポッドキャスト音声が約半分の容量に。海外の人気ポッドキャスターがエンコーダーを公開",
+   "blog": "gorime",
+   "published": "2026-12-21T02:10:49Z",
+   "summary": "Overcastの開発者Marco Armentが、MP3エンコーダーLAMEを改良した「FLAME」をGitHubで公開した。96kbpsでLAMEの128kbps相当の音質になるとしていて、出力はふつうのMP3のままだ。作者の無料Mac…",
+   "image": "https://gori.me/uploads/2026/12/1797812576258-flipsnack-cQKceh3huwY-unsplash-800x534.jpg"
+  },
+  {
+   "url": "https://netaful.jp/fast-food/0220088.html",
+   "title": "【すき家】「黒毛和牛 霜降り和牛丼」1,280円！てらてら光る霜降り肉が口の中でほろり",
+   "blog": "netaful-eat",
+   "published": "2026-12-21T02:00:00Z",
+   "summary": "すき家の「黒毛和牛 霜降り和牛丼」を食べました。「黒毛和牛 霜降り和牛丼」は、すき家が2026年12月22日9時から数量限定で発売する、黒毛和牛のバラ肉と白髪ねぎをごはんに盛り付け、特製だれをかけた丼です。発売前に先行発...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-016-485x364.jpg"
+  },
   {
    "url": "https://gori.me/apps/mac-app-news/174093",
    "title": "全盲の開発者は毎分910語の読み上げでコードを書く。字下げは音の高さ、Macのエディタは日本製CotEditor",
@@ -3208,14 +3224,6 @@
    "published": "2026-12-14T03:15:00Z",
    "summary": "Bloombergのマーク・ガーマン記者がニュースレター「Power On」の最新版で、Appleが2027年に発表する「iOS28」および関連OSにおいて、マルチタスクとアプリ切り替え機能の再設計に取り組んでいると報じ […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/14/th_ios28-AH-1214.jpg"
-  },
-  {
-   "url": "https://shingekifood.com/entry/2026/12/14/112543",
-   "title": "かつや「タレカツ丼」がボリューム満点！紅生姜コロッケ・鶏むね肉のカツ・海老フライ・イカフライ",
-   "blog": "shingeki",
-   "published": "2026-12-14T02:25:43Z",
-   "summary": "毎日、進撃の正直レビューをお届けします。 2026年12月14日（月）より、かつやが期間限定メニュー「タレカツ丼」を新発売しました。 サクっとジューシーな「鶏むね肉のカツ」、プリッとした食感の「海老フライ」、旨みたっぷりの「イカフライ」とい…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/a330be7a6a1f2fb19a3bf722bfca826fad6e3dc6/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261214%2F20261214111917.jpg"
   }
  ]
 }
