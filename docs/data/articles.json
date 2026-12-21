@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-21T20:45:13Z",
+ "generated": "2026-12-21T21:45:13Z",
  "articles": [
+  {
+   "url": "https://gori.me/google/google-news/174116",
+   "title": "iPhoneでAIの作業を承認。Google「Antigravity」が無料公開、日本語対応・Duo最適化済み",
+   "blog": "gorime",
+   "published": "2026-12-21T21:35:02Z",
+   "summary": "GoogleがAI開発ツール「Antigravity」のiPhone・iPad版を公開した。MacやWindowsで動くAIエージェントの作業を見守り、質問に答え、操作を承認できる。無料でiOS 26以降、日本語にも対応。PCとつなぐリモー…",
+   "image": "https://gori.me/uploads/2026/12/1797885572073-antigravity-mobile-wide-800x450.jpeg"
+  },
+  {
+   "url": "https://gori.me/it/174112",
+   "title": "Claude、年末年始は使用量が半分カウントに",
+   "blog": "gorime",
+   "published": "2026-12-21T21:05:04Z",
+   "summary": "AnthropicがClaudeとClaude Codeのホリデー特典を始めた。日本時間12月22日から2027年1月4日まで、5時間ごとと週間の上限の使用量が半分でカウントされる。対象はPro・Max・Ultra・Team・シート制Ent…",
+   "image": "https://gori.me/uploads/2026/12/1797885060581-2x-usage-for-claude-users-800x427.jpg"
+  },
   {
    "url": "https://gori.me/it/174110",
    "title": "Claude Opus 5.6、GPT-6.3 Astraを上回るスコア。Sonnet 5.6も提供開始",
@@ -3056,54 +3072,6 @@
    "published": "2026-12-14T22:05:09Z",
    "summary": "iOS 27.3とiPadOS 27.3で、再設計されたヘルスケアアプリが日本語を含む10言語で使えるようになった。時間帯で変わるインサイト、ヘルス年齢、自宅でできる12種類の身体評価を搭載し、Fitness+には4週間のジムトレーニングが…",
    "image": "https://gori.me/uploads/2026/12/1797282037291-Apple-Health-app-with-Apple-Intelligence-hero-800x534.jpg"
-  },
-  {
-   "url": "https://gori.me/ios/ios-news/173832",
-   "title": "Siri AIって便利なの？Appleが教えてくれた「試してほしい10のこと」",
-   "blog": "gorime",
-   "published": "2026-12-14T21:35:37Z",
-   "summary": "Siri AIがiOS 27.3などで、メールの一括整理（最大1,000項目）やSafariのページ全体を踏まえた回答に対応した。Appleが挙げた使い方10個を、メール、ヘルスケア、MacとiPadなど場面別に整理。対応言語は10言語に増…",
-   "image": "https://gori.me/uploads/2026/06/WWDC26-OS-Keynote-Presentation-Photos-341-800x534.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52602.html",
-   "title": "Apple、バグを修正したiPhoneアプリ「Appleインビテーション 1.13.1」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T21:31:03Z",
-   "summary": "Appleインビテーション Appleが、iPhone/iMessage用招待状作成アプリ「Appleインビテーション 1.13.1」を、App Storeにて配信を開始しています。 iOS 26.0以降が必要です。",
-   "image": "https://www.macotakara.jp/archives/001/202502/5615ef34e83f12115ee79949d4a1b87a42760e0edab8cf40896b966a12703e6d.png"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52601.html",
-   "title": "Apple、生徒のデバイス管理機能を強化した「Classroom for iPad 2.8.1」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T21:30:07Z",
-   "summary": "Classroom for iPad Appleが、iPad用教育機関向け管理アプリ「Classroom 2.8.1」を、App Storeにて無料配布を開始しています。 システム条件 ・“クラスルーム”のすべての機能を使用するには、教師と…",
-   "image": "https://www.macotakara.jp/archives/001/202611/45342dcb46c296ac46b8b6fbf27e293d9588693f64b21eeb3ec6fd9b7d2521fc.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52600.html",
-   "title": "Apple、生徒のデバイス管理機能を強化した「クラスルーム for Mac 2.8.1」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T21:25:41Z",
-   "summary": "クラスルーム for Mac Appleが、Mac用教育機関向け管理アプリ「クラスルーム 2.8.1」を、Mac App Storeにて無料配布を開始しています。 システム条件 ・“クラスルーム”のすべての機能を使用するには、教師と生徒両方…",
-   "image": "https://www.macotakara.jp/archives/001/202611/0c73fd789e2c2ff8f3b2aca27c66f725d4fe20d7e773af5a5e21e6d493ea704f.jpg"
-  },
-  {
-   "url": "https://gori.me/ios/ios-news/173829",
-   "title": "iOS 27.3など各OSが正式リリース。Duoの”簡易Face ID”、新ヘルスケア、Safariの縦タブまで",
-   "blog": "gorime",
-   "published": "2026-12-14T21:00:55Z",
-   "summary": "iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3など7つのOSの配信が始まった。Siri AIは1回の頼みで最大1,000件のメールや写真を扱え、HomePod mini 2とApple TVでは日本語…",
-   "image": "https://gori.me/uploads/2026/12/1797278421534-ios27_3-Official-updates-800x500.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/tvOS/entry-52599.html",
-   "title": "tvOS 27.3：Apple TV 4Kで日本語に対応したSiri AIが利用可能に",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:53:53Z",
-   "summary": "tvOS 27.3：Siri と Apple Intelligence tvOS 27.3以降から、Apple TV 4K (第2世代)以降で、Siri AIの言語対応が拡大され、日本語に対応しています。 Siri AI を使用してスマート…",
-   "image": "https://www.macotakara.jp/archives/001/202612/d3a4e598ac1fb763.jpg"
   }
  ]
 }
