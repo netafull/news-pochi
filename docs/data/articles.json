@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-21T19:45:24Z",
+ "generated": "2026-12-21T20:45:13Z",
  "articles": [
+  {
+   "url": "https://gori.me/it/174110",
+   "title": "Claude Opus 5.6、GPT-6.3 Astraを上回るスコア。Sonnet 5.6も提供開始",
+   "blog": "gorime",
+   "published": "2026-12-21T20:28:44Z",
+   "summary": "Anthropicが米国時間12月21日にOpus 5.6とSonnet 5.6を発表した。料金は5.5と同じ。Opusは複雑なコーディングや3Dデザイン向け、Sonnetは日々の作業と大量処理向けで、ベンチマークは11項目すべてOpusが…",
+   "image": "https://gori.me/uploads/2026/12/1797883798483-claude-opus-5-6-and-sonnet-5-6-800x433.jpg"
+  },
+  {
+   "url": "https://gori.me/ios/ios-news/174107",
+   "title": "iOS 27.3.1やiPadOS 27.3.1など、配信開始。プライベートリレーのIP漏れを修正",
+   "blog": "gorime",
+   "published": "2026-12-21T19:51:08Z",
+   "summary": "iOS 27.3.1とiPadOS 27.3.1が日本時間12月22日未明に配信された。27.3で再発していたiCloudプライベートリレーのIP漏れが修正され、報告者はMyskの2人。ほかに悪用の可能性があるとされるバックアップ機能の脆弱…",
+   "image": "https://gori.me/uploads/2026/12/1797882519491-ios27_3_1-updates-800x500.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/ios-610671/",
    "title": "iOS27.3.1などが正式リリース〜セキュリティ修正で旧OSも同時更新",
@@ -3088,86 +3104,6 @@
    "published": "2026-12-14T20:53:53Z",
    "summary": "tvOS 27.3：Siri と Apple Intelligence tvOS 27.3以降から、Apple TV 4K (第2世代)以降で、Siri AIの言語対応が拡大され、日本語に対応しています。 Siri AI を使用してスマート…",
    "image": "https://www.macotakara.jp/archives/001/202612/d3a4e598ac1fb763.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/category-54/entry-52593.html",
-   "title": "iOS 27.3：iPhone Duoのアウターディスプレイで「簡易アクセス」機能が利用可能に",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:26:28Z",
-   "summary": "iOS 27.3：iPhone Duoの「簡易アクセス」 iOS 27.3から、iPhone Duoのアウターディスプレイで「簡易アクセス」機能が利用可能になりました。 設定＞アクセシビリティ＞タッチ「簡易アクセス」が追加されていて、オンに…",
-   "image": "https://www.macotakara.jp/archives/001/202612/4ef88a729adec5b9.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/category-54/entry-52591.html",
-   "title": "iOS 27.3：iPhone Duoの前面カメラでロックを解除が可能に",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:26:02Z",
-   "summary": "iOS 27.3：iPhone Duoの前面カメラでロックを解除 iOS 27.3から、iPhone Duoで顔を認識したあとに、前面カメラを使ってロックを解除することができるようになりました。 前面カメラでロックを解除は、iPhone D…",
-   "image": "https://www.macotakara.jp/archives/001/202612/1418b8162e443b9f.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/safari/entry-52592.html",
-   "title": "iOS/iPadOS/macOS 27.3：Safariに「タブの縦表示」機能が追加",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:25:23Z",
-   "summary": "iOS 27.3：Safariのタブの縦表示 iOS 27.3がインストールされたiPhone Duo、iPadOS 27.3、macOS 27.3から、設定＞アプリ＞Safariに「タブの縦表示」が追加されています。",
-   "image": "https://www.macotakara.jp/archives/001/202612/cd724794fc2bf6cb.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/category-54/entry-52590.html",
-   "title": "iOS/iPadOS 27.3：カレンダーのデザインがリニューアル",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:24:16Z",
-   "summary": "iOS 27.3：カレンダー iOS 27.3、iPadOS 27.3からカレンダーのデザインがリニューアルされています。 これまで、カレンダー表示項目選択、参加依頼は右端下に表示され、検索ボタンは右上に表示されていましたが、これらが画面中…",
-   "image": "https://www.macotakara.jp/archives/001/202612/310977a33b6794ea.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/category-54/entry-52589.html",
-   "title": "iOS 27.3：新しいスタンバイモード機能",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:23:43Z",
-   "summary": "iOS 27.3：スタンバイ iOS 27.3以降から、スタンバイモードに表示できる項目が追加されています。 これまでの時計表示は上下にスワイプすることで時計のデザインを変更することが出来ましたが、新しいスタンバイモードでは「アナログ「デジ…",
-   "image": "https://www.macotakara.jp/archives/001/202612/9a090753aebe54c2.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/safari/entry-52567.html",
-   "title": "Safari 27.3：Safariに「適応型ダークモード」機能が追加",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:23:13Z",
-   "summary": "iOS 27.3：Safariの適応型ダークモード iOS 27.3、iPadOS 27.3、macOS 27.3から搭載されたSafari 27.3の設定＞アプリ＞Safariに「適応型ダークモード」が追加されています。 AppleのWe…",
-   "image": "https://www.macotakara.jp/archives/001/202612/b82157bcf918ab6c.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/category-54/entry-52575.html",
-   "title": "iOS/iPadOS 27.3：再設計されたヘルスケアアプリが日本語に対応",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:21:38Z",
-   "summary": "ヘルスケア iOS 27.2以降から提供が開始された再設計された「ヘルスケア」アプリに関して、iOS 27.3、iPadOS 27.3以降からは日本語を含む、英語（グローバル）、中国語（簡体字、繁体字）、フランス語、韓国語、ノルウェー語、ポ…",
-   "image": "https://www.macotakara.jp/archives/001/202612/9629d7ff9e3fdacd.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/fitness/entry-52574.html",
-   "title": "iOS/iPadOS/watchOS 27.3：Apple Fitness+に「ジムトレーニング」を追加",
-   "blog": "macotakara",
-   "published": "2026-12-14T20:19:24Z",
-   "summary": "Apple Fitness+：ジムトレーニング iOS 27.3、iPadOS 27.3、watchOS 27.3から、有料サービス「Apple Fitness+」に「ジムトレーニング」が追加されています。 この新しい機能では、ユーザーの目…",
-   "image": "https://www.macotakara.jp/archives/001/202612/95dcf6e8757dbbbd.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52598.html",
-   "title": "Apple、安定性を改善したWindows用アプリ「Appleデバイス Ver.1.7.3.57」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:52:01Z",
-   "summary": "Appleデバイス for Windows Appleが、Windows用アプリ「Appleデバイス Ver.1.7.3.57」を、Microsoft Storeにて配信を開始しています。 Windows 11 Version 26100.…",
-   "image": "https://www.macotakara.jp/archives/001/202609/f8dfb78f58ff724ae9bd1e976da29418d12a14c081809871b0c8e767a43ed086.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52597.html",
-   "title": "Apple、安定性を改善したWindows用アプリ「Apple TV Ver.1.7.3.57」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:51:30Z",
-   "summary": "Apple TV for Windows Appleが、Windows用アプリ「Apple TV Ver.1.7.3.57」を、Microsoft Storeにて配信を開始しています。 Windows 11 Version 26100.0 …",
-   "image": "https://www.macotakara.jp/archives/001/202610/d48c9b76b28c102a5aa11759a711e3ec86de5fa5284344b25c25330b11e75ce1.jpg"
   }
  ]
 }
