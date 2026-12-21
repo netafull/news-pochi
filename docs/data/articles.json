@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-21T18:45:23Z",
+ "generated": "2026-12-21T19:45:24Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/ios-610671/",
+   "title": "iOS27.3.1などが正式リリース〜セキュリティ修正で旧OSも同時更新",
+   "blog": "iphone-mania",
+   "published": "2026-12-21T19:25:10Z",
+   "summary": "Appleが日本時間2026年12月22日、iOS27.3.1、iPadOS27.3.1、macOS Golden Gate 27.3.1などをリリースしました。 iOS27.3.1にはセキュリティ修正が含まれており、i […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/22/iOS2731-BP.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-292020/",
    "title": "メンチカツバラエティサンド【セブンイレブン】色々な味を楽しめるサンドイッチです!!",
@@ -3160,118 +3168,6 @@
    "published": "2026-12-14T19:51:30Z",
    "summary": "Apple TV for Windows Appleが、Windows用アプリ「Apple TV Ver.1.7.3.57」を、Microsoft Storeにて配信を開始しています。 Windows 11 Version 26100.0 …",
    "image": "https://www.macotakara.jp/archives/001/202610/d48c9b76b28c102a5aa11759a711e3ec86de5fa5284344b25c25330b11e75ce1.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52596.html",
-   "title": "Apple、安定性を改善したWindows版アプリ「Apple Music for Windows Ver.1.7.3.57」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:42:49Z",
-   "summary": "Apple Music for Windows Appleが、Windows版Apple Musicアプリ「Apple Music for Windows Ver.1.7.3.57」をMicrosoft Storeにて配信を開始しています。…",
-   "image": "https://www.macotakara.jp/archives/001/202610/281f1de8a8865faaade1f1822eb23bc015397fc5724a2395690d49a9256729da.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52595.html",
-   "title": "Apple、いくつかの問題を修正したMac用動画編集アプリ「Final Cut Pro 13.0.1」をリリース",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:31:41Z",
-   "summary": "Final Cut Pro Appleが、Mac用動画編集アプリ「Final Cut Pro 13.0.1」の配布を開始しています。 システム条件は、macOS Tahoe 26.6以降、8ギガバイトのメモリ（16ギガバイトを推奨）、Met…",
-   "image": "https://www.macotakara.jp/archives/001/202312/6fb83c5561de41a324b837a6f9d378d37deebe952a2e004200a603baeaa6a171.png"
-  },
-  {
-   "url": "https://gori.me/apps/iphone-app-news/173825",
-   "title": "Claude、iPhoneとAndroidのウィジェットを作成可能に。Pro以上のベータ機能",
-   "blog": "gorime",
-   "published": "2026-12-14T19:30:45Z",
-   "summary": "AnthropicがClaudeアプリで、iPhone・iPad・Androidのホーム画面に置くウィジェットを作れるようにした。Pro・Max・Ultraプランのベータ機能で、必要なのはiOS 26.4以降またはAndroid 12以降。…",
-   "image": "https://gori.me/uploads/2026/12/1797276190700-Claude-make-your-own-ios-android-widgets-800x450.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-60/entry-52594.html",
-   "title": "Apple、バグを修正したMacアプリ「iMovie 10.4.7」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:27:35Z",
-   "summary": "iMovie Appleが、Mac App Storeから「iMovie 10.4.7」アップデートの配布を開始しています。 システム条件として、macOS Tahoe 26.6以降、4GBメモリ以上のMacが必要です。 バージョン 10.…",
-   "image": "https://www.macotakara.jp/archives/001/202601/37ee63f504bfdb895ecae02733bc18a8bfd61d958b9be0ea37c3230958df53fb.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/HomePod/entry-52582.html",
-   "title": "Apple、HomePod mini 2でSiri Alが利用可能になった「HomePodソフトウェア 27.3」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:18:33Z",
-   "summary": "HomePodソフトウェア 27.3 Appleが、iOSのホームApp＞HomePod経由で「HomePodソフトウェア 27.3」の配布を開始しています。 このアップデートでは、HomePod mini 2でSiri Alを使用できるよ…",
-   "image": "https://www.macotakara.jp/archives/001/202612/f333d667ff2fdae5.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/mac_os_x/entry-52588.html",
-   "title": "Apple、Siri AI機能などを強化した「macOS Golden Gate 27.3」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:12:32Z",
-   "summary": "macOS 27 Golden Gate Appleが、ソフトウェア・アップデート経由で、macOSの最新版「macOS Golden Gate 27.3」の提供を開始しています。 このアップデートではSiri AIの機能強化が提供され、1…",
-   "image": "https://www.macotakara.jp/archives/001/202609/5dc073bdef747fe4838fbecb7783dfd372fd34112114fd8a81a5db30e052363b.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/mac_os_x/entry-52587.html",
-   "title": "Apple、セキュリティを修正した「macOS Tahoe 26.7.4」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:07:47Z",
-   "summary": "macOS Tahoe 26 Appleが、ソフトウェア・アップデート経由で、macOSの最新版「macOS Tahoe 26.7.4」の提供を開始しています。 このアップデートには、バグ修正とセキュリティアップデートが含まれています。",
-   "image": "https://www.macotakara.jp/archives/001/202509/56832f934d3235bc5e1c6dadae84f6631c7b39bb942263872413cdf9e4cfe01c.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-610156/",
-   "title": "watchOS27.3とmacOS Golden Gate 27.3がリリース",
-   "blog": "iphone-mania",
-   "published": "2026-12-14T19:06:28Z",
-   "summary": "Appleが2026年12月15日、watchOS27.3とmacOS Golden Gate 27.3をリリースしました。watchOS27.3とmacOS Golden Gate 27.3の新機能を、リリースノートで […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/th_watchos273-1215.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/mac_os_x/entry-52586.html",
-   "title": "Apple、セキュリティを修正した「macOS Sequoia 15.8.4」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:06:20Z",
-   "summary": "macOS Sequoia Appleが、ソフトウェア・アップデート経由で、macOSの最新版「macOS Sequoia 15.8.4」の提供を開始しています。 このアップデートには重要なセキュリティ修正が含まれ、すべてのユーザに推奨され…",
-   "image": "https://www.macotakara.jp/archives/001/202409/bad529bed31bedd31f2f7363d08966a78273a666376b1b0e7f8d01e8e3ecd06a.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/tvOS/entry-52581.html",
-   "title": "Apple、Siri AIが日本語に対応した「tvOS 27.3」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T19:04:19Z",
-   "summary": "tvOS 27 Appleが、Apple TV 4K (第2世代)以降の一般＞ソフトウェアをアップデート経由で「tvOS 27.3」（build 24K312）の配布を開始しています。 このアップデートでは、Siri AIの言語対応が拡大さ…",
-   "image": "https://www.macotakara.jp/archives/001/202309/083bdb764b441f93647e0e5e8710e46f6d672c6f572353f2811434664db292c0.jpg"
-  },
-  {
-   "url": "https://gori.me/google/google-news/173822",
-   "title": "Gemini agent、米国・カナダ・オーストラリア・韓国で提供開始。日本は対象外",
-   "blog": "gorime",
-   "published": "2026-12-14T19:03:54Z",
-   "summary": "GoogleがGeminiアプリに「Agent」タブを加え、Gemini agentを米国・カナダ・オーストラリア・韓国で提供開始した。無料で、Android、iOS、Web、macOS、Windowsで使える。予定やメール、買い物、店への…",
-   "image": "https://gori.me/uploads/2026/12/1797274963091-Google_Gemini-Agent-800x457.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/iPadOS/entry-52578.html",
-   "title": "Apple、Siri AIなどを強化した「iPadOS 27.3」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T18:58:29Z",
-   "summary": "iPadOS 27.3 ソフトウェア・アップデート Appleが、iTunes経由または、iPadOSデバイスのソフトウェア・アップデート経由で「iPadOS 27.3 ソフトウェア・アップデート」の配布を開始しています。 このアップデート…",
-   "image": "https://www.macotakara.jp/archives/001/202612/c04836ce3783d070.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/iPadOS/entry-52579.html",
-   "title": "Apple、セキュリティを修正した「iPadOS 26.7.4」を配布開始",
-   "blog": "macotakara",
-   "published": "2026-12-14T18:56:06Z",
-   "summary": "iPadOS 26.7.4 ソフトウェア・アップデート Appleが、iTunes経由または、iPadOSデバイスのソフトウェア・アップデート経由で「iPadOS 26.7.4 ソフトウェア・アップデート」の配布を開始しています。 このアッ…",
-   "image": "https://www.macotakara.jp/archives/001/202612/a547ff8b63cc817a.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/ios-610153/",
-   "title": "iOS/iPadOS27.3が公開〜リリースノートで新機能を確認",
-   "blog": "iphone-mania",
-   "published": "2026-12-14T18:47:50Z",
-   "summary": "Appleが2026年12月15日、iOS27.3とiPadOS27.3を公開しました。iOS27.3では、iPhone Duoで「前面カメラでロックを解除」が利用可能になる他、Siri AIの機能強化、Safariにお […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/iOS273-AF.jpg"
   }
  ]
 }
