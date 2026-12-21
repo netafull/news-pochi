@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-21T00:45:11Z",
+ "generated": "2026-12-21T01:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/apps/mac-app-news/174093",
+   "title": "全盲の開発者は毎分910語の読み上げでコードを書く。字下げは音の高さ、Macのエディタは日本製CotEditor",
+   "blog": "gorime",
+   "published": "2026-12-21T00:55:02Z",
+   "summary": "全盲の開発者Quinが、ブログでプログラミング環境を公開した。読み上げは毎分910語、字下げの深さは音の高さで聞き分け、Macのエディタは日本製のCotEditor。頭の中では6点点字でコードを見ているという。僕が聞いても全く聞き取れなかっ…",
+   "image": "https://gori.me/uploads/2026/12/1797812036713-jefferson-santos-9SoCnyQmkzI-unsplash-800x534.jpg"
+  },
   {
    "url": "https://gori.me/apps/mac-app-news/174090",
    "title": "Macが裏でどこと通信しているか、アプリごとに見える無料アプリEgron。出ていく通信を許可か拒否か選べる",
@@ -3208,38 +3216,6 @@
    "published": "2026-12-14T02:25:43Z",
    "summary": "毎日、進撃の正直レビューをお届けします。 2026年12月14日（月）より、かつやが期間限定メニュー「タレカツ丼」を新発売しました。 サクっとジューシーな「鶏むね肉のカツ」、プリッとした食感の「海老フライ」、旨みたっぷりの「イカフライ」とい…",
    "image": "https://cdn.image.st-hatena.com/image/scale/a330be7a6a1f2fb19a3bf722bfca826fad6e3dc6/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261214%2F20261214111917.jpg"
-  },
-  {
-   "url": "https://gori.me/iphone/iphone-news/173815",
-   "title": "初代iPhoneの「iPhone OS 1.0」、体験できます。16個の標準アプリ、日本未発売の2007年の操作をブラウザで",
-   "blog": "gorime",
-   "published": "2026-12-14T01:40:11Z",
-   "summary": "初代iPhone向けのiPhone OS 1.0が、URLを開くだけでブラウザ上で動く。作者のKelindiが2007.mobileで公開し、標準の16個のアプリは画面が開くところまで到達した。インターネット、携帯回線、カメラは未対応。日本…",
-   "image": "https://gori.me/uploads/2026/12/1797207918426-iPhone-OS-1-Emulator-01-800x500.jpg"
-  },
-  {
-   "url": "https://netaful.jp/apple/0219110.html",
-   "title": "新しい「Apple Pencil」が2027年前半に2モデル登場か｜iPad 3機種と合わせて発売",
-   "blog": "netaful-apple",
-   "published": "2026-12-14T01:30:00Z",
-   "summary": "MacRumorsによると、2027年前半に新しいiPad 3機種と合わせて、新しいApple Pencilが2モデル発売されるそうです。 USB-C版とProの後継モデルか これはBloombergのMark Gurm...",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/apple-pencil-news-485x273.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iphone18-610091/",
-   "title": "2027年のApple新製品と特徴まとめ〜iPhoneとWatchがデザイン刷新へ",
-   "blog": "iphone-mania",
-   "published": "2026-12-14T01:15:04Z",
-   "summary": "Bloombergのマーク・ガーマン記者がニュースレター「Power On」の最新版で、2027年にAppleが投入する新製品とAI戦略の全体像を報じました。 同氏によると、2027年は過去最多となる新型iPhoneの投 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/14/th_Apple-2027-AH-1214.jpg"
-  },
-  {
-   "url": "https://gori.me/amazon/amazon-news/173819",
-   "title": "Amazonファミリーが日本で開始。同居の家族1名がプライム特典を追加料金なしで利用可能に",
-   "blog": "gorime",
-   "published": "2026-12-14T01:10:42Z",
-   "summary": "プライム会員が同居する18歳以上の家族1名と、配送特典やPrime Video、Amazon Music、Amazon Photosなどを追加料金なしで共有できる「Amazonファミリー」が日本で始まった。共有されるもの、条件、設定手順を整…",
-   "image": "https://gori.me/uploads/2026/12/1797210161935-amazon-family-couple-sofa-800x451.jpg"
   }
  ]
 }
