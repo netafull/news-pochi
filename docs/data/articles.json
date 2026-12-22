@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-22T20:45:14Z",
+ "generated": "2026-12-22T21:45:13Z",
  "articles": [
+  {
+   "url": "https://gori.me/apps/iphone-app-news/174148",
+   "title": "App Storeのアプリ売り込み、ドイツの媒体で1月の30倍。ゴリミーにも毎日5〜6件、AI文面が届く",
+   "blog": "gorime",
+   "published": "2026-12-22T21:45:00Z",
+   "summary": "ドイツのApple系媒体iphone-ticker.deに届くアプリの売り込みが、11月は1月の30倍を超え、1日100件超に。買い切り約33％、月額約50％。ゴリミーにも毎日5〜6件届き、文面はほぼAIっぽい。Appfiguresの分析で…",
+   "image": "https://gori.me/uploads/2026/12/1797974074096-App-pitches-coming-into-inboxes-every-day-800x450.jpeg"
+  },
+  {
+   "url": "https://gori.me/ios/ios-news/174145",
+   "title": "iOS 27.4ベータ1、1週間で改訂版を配信。新機能は増えず、watchOSなど7つのOSが対象",
+   "blog": "gorime",
+   "published": "2026-12-22T21:07:48Z",
+   "summary": "iOS 27.4のベータ1に新しいビルドが出た。Appleは米国時間12月22日（日本時間12月23日）、iOS、macOS Golden Gate、watchOSなど7つのOSに、改訂版ベータ1を開発者向けに配信。Safariの画像検索な…",
+   "image": "https://gori.me/uploads/2026/12/1797535893145-ios27-updates-in-beta-800x500.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-62028/",
    "title": "【2026最新】７プレミアム 担々麺 ＢＩＧ【セブンイレブン】辛くて美味しいカップ麺です!!",
@@ -3184,14 +3200,6 @@
    "published": "2026-12-15T22:00:00Z",
    "summary": "GarminがAppleに、iPhoneの通知を時計で扱う操作の開放を要求した。Apple Watchの「1時間ミュート」などを他社の時計でも使えるようにする内容で、Aaron Perris氏が12月14日に文面を公表。Appleの回答はま…",
    "image": "https://gori.me/uploads/2026/12/1797368835072-jj-shev-P0nP7X_r73s-unsplash-800x600.jpg"
-  },
-  {
-   "url": "https://gori.me/macmini/173888",
-   "title": "Mac mini、米国ヒューストン製の出荷を開始。米国の顧客には来週届く",
-   "blog": "gorime",
-   "published": "2026-12-15T21:30:00Z",
-   "summary": "Appleが米国時間12月15日、Mac miniの出荷をヒューストンの施設から始めたと発表した。対象はM6とM5 Proを搭載した現行モデルで、米国の顧客には来週届く。日本では9月22日に発売済みで、価格（税込）はM6モデルが149,80…",
-   "image": "https://gori.me/uploads/2026/02/Mac-mini-with-american-flag-800x559.jpg"
   }
  ]
 }
