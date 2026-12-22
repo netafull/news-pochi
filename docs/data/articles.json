@@ -1,13 +1,29 @@
 {
- "generated": "2026-12-22T08:45:14Z",
+ "generated": "2026-12-22T09:45:22Z",
  "articles": [
+  {
+   "url": "https://gori.me/apps/iphone-app-news/174135",
+   "title": "iPhoneで中古マンション探すなら入れたい。480円の「高杉チェッカー」、国の取引価格で0〜99%判定",
+   "blog": "gorime",
+   "published": "2026-12-22T09:40:32Z",
+   "summary": "iPhoneのSafariでSUUMOの中古マンションのページを開くと、国土交通省の実際の取引価格と比べた「高杉度」を0〜99%で表示するアプリ「高杉チェッカー」が公開された。価格は買い切り480円でiOS 17以降に対応。設定でオンにする…",
+   "image": "https://gori.me/uploads/2026/12/1797927488560-App-store-takasugi-checker-800x720.jpg"
+  },
+  {
+   "url": "https://gori.me/ios/ios-news/174133",
+   "title": "iOS 27.3の写真アプリ、最新が上に来る並びを準備中らしい",
+   "blog": "gorime",
+   "published": "2026-12-22T09:23:52Z",
+   "summary": "iPhoneの写真アプリで、最新の写真がいちばん上に来る並びが試されているらしい。iOS 27.3の中に、ライブラリの並びを逆にする設定が無効のまま入っているとAppleInsiderが報じた。設定は無効なので、今は使えない。僕は下に積む並…",
+   "image": "https://gori.me/uploads/2026/12/1797927453286-pdfu-photos-album-testing-800x474.jpg"
+  },
   {
    "url": "https://shingekifood.com/entry/2026/12/22/174523",
    "title": "すき家「いちごシェイク」を正直レビュー！「塩バターキャラメルシェイク」の方がおいしい",
    "blog": "shingeki",
    "published": "2026-12-22T08:45:23Z",
    "summary": "毎日、進撃の正直レビューをお届けします。 2026年12月22日（火）より、すき家が「Sukiシェイク いちご」を新発売しました。 すっきりとした後味のバニラシェイクに、つぶつぶ果肉入りのいちごソースを合わせた商品です。 ソースにすりつぶし…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/53b06c41653089cb2df239581763925712952456/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261217%2F20261217110742.jpg"
+   "image": "https://cdn.image.st-hatena.com/image/scale/38d5ba2d509b727ba24dbc31ed3e21c9c7d66cb3/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261222%2F20261222171042.jpg"
   },
   {
    "url": "https://conmeshi.com/post-291990/",
@@ -3168,22 +3184,6 @@
    "published": "2026-12-15T10:06:32Z",
    "summary": "iOS27.3は、Appleの一覧（12月14日付）で137件の脆弱性を修正しています。同じ12月14日付のiOS26.7.4の一覧と筆者が1件ずつ突き合わせると、うち62件は載っていませんでした。どちらの一覧にも、悪用 […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/8bfafcbbbf7550b0de19fd7e666941be.png"
-  },
-  {
-   "url": "https://gori.me/microsoft/windows/173882",
-   "title": "Windowsアプリの見本、まさかのApple製。MicrosoftのWinUI動画にApple MusicとApple TV",
-   "blog": "gorime",
-   "published": "2026-12-15T09:22:31Z",
-   "summary": "Microsoftが92秒の動画「Modern Apps Are Built with WinUI」を公開し、Apple Music・Apple TV・iCloud for Windowsを見本に使った。Windows Latestは、Ou…",
-   "image": "https://gori.me/uploads/2026/12/1797326004904-vd-photography-krD6ZvNcED0-unsplash-800x450.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/accessories/entry-52609.html",
-   "title": "ベルキン、Qi2 25W対応車載ワイヤレス充電器「UltraCharge Qi2 25W ワイヤレス車載充電器」を販売開始",
-   "blog": "macotakara",
-   "published": "2026-12-15T09:08:57Z",
-   "summary": "UltraCharge Qi2 25W ワイヤレス車載充電器 ベルキンが、Qi2 25Wに対応したマグネット式のワイヤレス車載充電器「UltraCharge Qi2 25W ワイヤレス車載充電器」を販売開始しています。 車内環境に合わせて選…",
-   "image": "https://www.macotakara.jp/archives/001/202612/9db2e56631d55a2b.jpg"
   }
  ]
 }
