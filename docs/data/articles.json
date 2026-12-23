@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-23T06:45:11Z",
+ "generated": "2026-12-23T07:45:23Z",
  "articles": [
+  {
+   "url": "https://gori.me/iphone/iphone-news/174167",
+   "title": "iOS 26のまま使うiPhoneは注意。6週間セキュリティ修正なし、今すぐiOS 27へ",
+   "blog": "gorime",
+   "published": "2026-12-23T07:40:44Z",
+   "summary": "iOS 26のままのiPhoneには、11月9日のiOS 26.7.3を最後にセキュリティ修正が届いていない。12月21日の配信では、iOS 18のiPhone XSやiPadOS 26の古いiPadには修正が出たのに、iOS 26のiPh…",
+   "image": "https://gori.me/uploads/2026/12/1798006019237-iOS26-with-iphone-background-800x450.jpeg"
+  },
+  {
+   "url": "https://iphone-mania.jp/iphone-air-610755/",
+   "title": "iPhone Air 2は本体厚5.93mmに？カメラ部は約1mm厚く",
+   "blog": "iphone-mania",
+   "published": "2026-12-23T07:39:05Z",
+   "summary": "iPhone18に続き、iPhone Air 2の金属製モックアップの各部の寸法を、YouTubeチャンネル「Max Tech」のVadim Yuryev氏（＠VadimYuryev）がXに投稿しました。 報告通りであれ […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/23/th_iPhone-Air-2-AR.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/ios-610747/",
+   "title": "iOS27はiOS26より本当に速い？iPhone11と17の実測で差を比較",
+   "blog": "iphone-mania",
+   "published": "2026-12-23T07:09:28Z",
+   "summary": "古いiPhoneをiOS27に上げると、重くなるのか、速くなるのか。海外の2つのベータ版検証では、iPhone11 Pro MaxとiPhone17のどちらもiOS26より速くなり、遅くなった操作はありませんでした。ただ […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/23/724a70cafb569ff40cbdd8cd9df26f22.png"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/23/232378.html",
+   "title": "ソフトバンク、｢年末年始Apple Gift Cardキャンペーン｣を開催中——最大10％相当分をポイント還元",
+   "blog": "taisy0",
+   "published": "2026-12-23T07:09:23Z",
+   "summary": "コンビニ4社だけでなく、ソフトバンク・ワイモバイル・LINEMOが、Apple Gift Cardを購入すると最大10％相当を還元するキャンペーンを実施しています。 本キャンペーンでは、「ソフトバンクギフトコードストア」 […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/th_pc_mainvisual_apple-giftcard-cp-20261223.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-30477/",
+   "title": "【2026年12月15日発売】まちかど厨房 海鮮かき揚げ【ローソン】サクサク食感の美味しいかき揚げです!!",
+   "blog": "inukichi",
+   "published": "2026-12-23T07:00:00Z",
+   "summary": "【商品紹介】 ローソンの商品「まちかど厨房 海鮮かき揚げ」を食べてみました。 中央に海老とイカをトッピングした、お蕎麦のトッピングとしてもおすすめの海鮮かき揚げです。 297円(税込) 発売日 2026.12.15 熱量 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2025/12/2026122535-1.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-292408/",
    "title": "【関東の一部】［店舗スタッフ発案］ザクザク！ダブル食感クッキーデニッシュ（ホイップクリーム）【ファミリーマート】食感も楽しめるホイップクリームパンです!!",
@@ -3104,22 +3144,6 @@
    "published": "2026-12-16T07:52:48Z",
    "summary": "本日、Amazonが、Vポイントサービスの提供を開始したと発表しました。 V会員（Vポイントを利用しているユーザー）はAmazonアカウントとV会員番号を連携（Vポイント利用手続き）することで、手持ちのVポイントをAma […]",
    "image": "https://taisy0.com/wp-content/uploads/2026/12/amazonvpoint.jpg"
-  },
-  {
-   "url": "https://shingekifood.com/entry/2026/12/16/160532",
-   "title": "「マクドナルドの福袋2027」の抽選結果発表！公式アプリで当選（当たり）落選（ハズレ）を確認",
-   "blog": "shingeki",
-   "published": "2026-12-16T07:05:32Z",
-   "summary": "毎日、進撃の正直レビューをお届けします。 2026年12月16日（水）14時より、マクドナルドが公式アプリにて「マクドナルドの福袋2027」の抽選結果を発表しています。 私の抽選結果は「落選（ハズレ）」でした。 「当選（当たり）」だった方は…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/43916a1509f6ea449e46e57fb17702dc1bb57075/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261216%2F20261216160723.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/ios-610237/",
-   "title": "iOS27.3でiCloud Private RelayのIP漏洩が再発〜修正済みバグが復活",
-   "blog": "iphone-mania",
-   "published": "2026-12-16T07:00:45Z",
-   "summary": "Appleの最新アップデートiOS27.3で、プライバシー保護機能「iCloud Private Relay（プライベートリレー）」からユーザーのIPアドレスが漏れるバグが再発したと、米メディアAppleInsiderが […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/09/19/Apple-Siri-AI-conversation-01.jpg"
   }
  ]
 }
