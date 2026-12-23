@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-23T22:45:20Z",
+ "generated": "2026-12-23T23:45:11Z",
  "articles": [
+  {
+   "url": "https://gori.me/mac/mac-news/174197",
+   "title": "M5 MaxのMacで95BのAIが23.19GiBで動いた。無料のInferrax、MLXの約1.55倍速",
+   "blog": "gorime",
+   "published": "2026-12-23T23:25:06Z",
+   "summary": "Mac専用の推論エンジン「Inferrax」がGitHubで公開。作者の計測では、950億パラメータのMoEモデルを最大約23.19GiBのメモリで動かし、Apple純正MLXの約1.55倍の速さだったとしている。必要なエキスパートだけをメ…",
+   "image": "https://gori.me/uploads/2026/12/1798057657527-boliviainteligente-DEci5GH0r0k-unsplash-800x500.jpg"
+  },
+  {
+   "url": "https://netaful.jp/iphone/0220376.html",
+   "title": "「iPhone 20 Pro」の噂まとめ：20周年モデルの新機能3つ",
+   "blog": "netaful-apple",
+   "published": "2026-12-23T23:15:00Z",
+   "summary": "9to5Macが、2027年秋に登場する見込みの「iPhone 20 Pro」と「iPhone 20 Pro Max」について、これまでの噂から新機能3つをまとめています。iPhone発売20周年の節目に合わせた大きなデ...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-20-pro-roundup-001-485x273.jpg"
+  },
+  {
+   "url": "https://netaful.jp/iphone/0220373.html",
+   "title": "「iPhone 20 Pro」の噂：全面ガラスは難しかった？ ネジで割れてしまう問題",
+   "blog": "netaful-apple",
+   "published": "2026-12-23T23:00:00Z",
+   "summary": "MacRumorsによると、2027年秋の「iPhone 20 Pro」と「iPhone 20 Pro Max」は、前面と背面のガラスの間に細い金属の帯を残す形になる可能性があるそうです。 全面ガラス案は初期に断念か、四...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-20-pro-001-485x273.jpg"
+  },
+  {
+   "url": "https://netaful.jp/iphone/0220370.html",
+   "title": "「iPhone Duo 2」の噂：カメラ台座が「iPhone 18 Pro」風に｜望遠カメラ追加の可能性、MagSafeウォレットは使えなくなるかも",
+   "blog": "netaful-apple",
+   "published": "2026-12-23T22:45:00Z",
+   "summary": "MacRumorsによると、第2世代の「iPhone Duo 2」では、背面のカメラ台座（カメラプラトーとも呼ばれる部分）が「iPhone 18 Pro」に似た形になる可能性があるそうです。 カメラ台座は「iPhone ...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-duo-2-001-485x273.jpg"
+  },
   {
    "url": "https://shingekifood.com/entry/2026/12/24/074413",
    "title": "【2026年】クリスマスに食べたいコンビニ新商品7選",
@@ -18,12 +50,28 @@
    "image": "https://gori.me/uploads/2026/12/1798055520138-Unboxing-the-iPhone-Duo-06-1798055520-800x534.jpg"
   },
   {
+   "url": "https://netaful.jp/apple/0220367.html",
+   "title": "Appleの天気予報に無許可の疑い、気象庁が指摘｜近く予報業務許可を取得する見込み",
+   "blog": "netaful-apple",
+   "published": "2026-12-23T22:30:00Z",
+   "summary": "共同通信によると、AppleがiPhoneのアプリなどで日本に提供している天気予報について、気象庁が無許可での予報業務に当たり、気象業務法違反の疑いがあると指摘していたことが分かりました。Appleは近く、予報業務の許可...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/apple-weather-app-001-485x273.jpg"
+  },
+  {
    "url": "https://gori.me/iphone/iphone-news/174192",
    "title": "iPhone Duo 2、カメラ部はiPhone 18 Pro似か。MagSafeウォレットは使えなくなりそう",
    "blog": "gorime",
    "published": "2026-12-23T22:15:14Z",
    "summary": "リーカーFixed Focus Digitalが、iPhone Duo 2のカメラ部はiPhone 18 Proに似ていると投稿した。新しい配置ではMagSafeウォレットが使えなくなるという。2027年秋のProで四辺曲面ではない2機種は…",
    "image": "https://gori.me/uploads/2026/12/1798055953699-iPhone-Duo-and-Galaxy-Fold8-comparison-31-800x534.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-292552/",
+   "title": "ポンデケージョ チーズ＆のり塩【セブンイレブン】もちもちで美味しいポンデケージョです!!",
+   "blog": "inukichi",
+   "published": "2026-12-23T22:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの商品「ポンデケージョ チーズ＆のり塩」を食べてみました。 チーズとのり塩を使ったもちもち食感のポンデケージョです。 198円（税込213.84円） 2026年12月15日（火）以降順次発売 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121049.jpg"
   },
   {
    "url": "https://gori.me/macbookpro/174189",
@@ -3144,30 +3192,6 @@
    "published": "2026-12-16T23:52:23Z",
    "summary": "ファミリーマートから「イタリア栗のモンブラン」登場！ まるっとわかるキャプテン福田の実食レビュー！ファミリーマートから「イタリア栗のモンブラン」新発売！カロリー糖質も記載。画像満載。断面画像も！クランブルの食感がアクセントのマドレーヌ生地を…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMh6lu_gzOIy4YuK6FOnOoRjrHMOhda-UQPWICscVwJnWXNLWIykaXvAsS7xYHjEL1WBIJoNQL8i9tsVLTB0ooIWY0R7BQsUjbd7VEVRgmO_r82eqWLZ4si8sSqe7JQKfXdzkV6S1KDK_taAIMHMIUCs4y9aY1SKSzb_YKoz6zjYyfuTn4ryps52HP9_qf/s72-w610-h640-c/IMG_E5771.JPG"
-  },
-  {
-   "url": "https://supersalariedman.blogspot.com/2026/12/2.html",
-   "title": "実食！ふわもちパンケーキ芋あん2個入（ローソン）カロリー糖質は？",
-   "blog": "supersalariedman",
-   "published": "2026-12-16T23:32:50Z",
-   "summary": "ローソンから「ふわもちパンケーキ芋あん2個入」登場！ まるっとわかるキャプテン福田の実食レビュー！ローソンから「ふわもちパンケーキ芋あん2個入」新発売！カロリー糖質も記載。画像満載。断面画像も！芋あんとホイップクリームをふわもち食感の生地で…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgj47_0ddnJhHsFXntoV_Iio00Oy6z88f0IVgOCxb9PbOZf4pOSxfF4QeTfnySdnjQoXKEsQ7xwS7ZsLNwUHGzsPkO0jMoSNIXM1mSKuJsdoPQ8KlBIxROQ30BJgxcwSztH1mTVH2Wl4pZF-1Z1_4VGS4WeEXijzurtdZ_Ljlby8B6NGZ_A9wPnKhspZplC/s72-w640-h358-c/IMG_E5736.JPG"
-  },
-  {
-   "url": "https://supersalariedman.blogspot.com/2026/12/blog-post_17.html",
-   "title": "実食！森永製菓監修 生キャラメルクレープ（セブン）カロリー糖質は？",
-   "blog": "supersalariedman",
-   "published": "2026-12-16T23:20:42Z",
-   "summary": "セブンイレブンから「森永製菓監修 生キャラメルクレープ」登場！ まるっとわかるキャプテン福田の実食レビュー！セブンイレブンから「森永製菓監修 生キャラメルクレープ」新発売！カロリー糖質も記載。画像満載。断面画像も！森永製菓「ミルクキャラメル…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAdlideAxiQ4DmujRRO8bQeOb3J9CDdKvWS5PsPDa_pnx8j-5goFD5QmZJMj0kot9D2ROMcFQ7iLzYrbqcb0UKJI-lSU67yt3YpkIPvaWvYDiF5d5fCMDNgiqRSvRKSAGqfS4r0eOHf6Z2S9g3gR8J1qg4ErB7cwR7NHRbkRwtMijdDQvNYTbiO6bXgS1O/s72-w640-h516-c/IMG_E5871.JPG"
-  },
-  {
-   "url": "https://supersalariedman.blogspot.com/2026/12/blog-post_116.html",
-   "title": "実食！森永製菓白いパリパリサンド（ファミマで購入）カロリー糖質は？",
-   "blog": "supersalariedman",
-   "published": "2026-12-16T23:20:35Z",
-   "summary": "セブンイレブンから「森永製菓白いパリパリサンド」登場！ まるっとわかるキャプテン福田の実食レビュー！セブンイレブンから「森永製菓白いパリパリサンド」新発売！カロリー糖質も記載。画像満載。断面画像も！パリパリ食感のホワイトチョコが楽しめるバニ…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1nq2nt8f-jEWuQj5YC62YTivf0mRjKxijZ-P6ucDea_CtksB4J7MmNy4hnVT6mGnjAOxvyFz8_hKTO5O4Hi39TTfYDcA116tbtCX63sUFoG4FNM2lwTxALy6EdiFBAlYENXtpXqSxbioJc0OlWE28L_8ixqA4RSSCkhgk3baMIdjxPD24HKP518-Rwdc3/s72-w640-h510-c/IMG_E5821.JPG"
   }
  ]
 }
