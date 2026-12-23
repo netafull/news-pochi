@@ -1,12 +1,44 @@
 {
- "generated": "2026-12-23T05:45:18Z",
+ "generated": "2026-12-23T06:45:11Z",
  "articles": [
+  {
+   "url": "https://conmeshi.com/post-292408/",
+   "title": "【関東の一部】［店舗スタッフ発案］ザクザク！ダブル食感クッキーデニッシュ（ホイップクリーム）【ファミリーマート】食感も楽しめるホイップクリームパンです!!",
+   "blog": "inukichi",
+   "published": "2026-12-23T06:30:00Z",
+   "summary": "【商品紹介】 ファミリーマートの商品「【関東の一部】［店舗スタッフ発案］ザクザク！ダブル食感クッキーデニッシュ（ホイップクリーム）」を食べてみました。 ファミマ店舗スタッフ発案！「ホイップクリームパン」の南関東エリア代表 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121338-4.jpg"
+  },
+  {
+   "url": "https://gori.me/sale/apple-refurbished/174166",
+   "title": "Apple整備済iPad、23モデル追加。M3 iPad Airは13.5万円から、12.9インチiPad Proも在庫有り",
+   "blog": "gorime",
+   "published": "2026-12-23T06:13:20Z",
+   "summary": "iPadの整備済製品に23モデルが追加され、いま買えるのは66モデル。13インチM3 iPad Air（11モデル）、M4 iPad Pro（4モデル）、12.9インチiPad Pro（第6世代・7モデル）がそろう。新品との差がいちばん大き…",
+   "image": "https://gori.me/uploads/2026/12/iPad-Refurbished-2026-12-23-800x450.jpg"
+  },
+  {
+   "url": "https://gori.me/apps/iphone-app-news/174163",
+   "title": "Things 3.26でMCP対応、AIからタスクを操作",
+   "blog": "gorime",
+   "published": "2026-12-23T06:03:00Z",
+   "summary": "Things 3.26が、ChatGPTやClaudeとつなぐMCPに公開ベータで対応した。Mac版はローカルサーバー経由で受信箱の振り分けや日付変更、完了まで任せられるが、iPhone・iPad・ウェブはタスクとプロジェクトの追加だけ。接…",
+   "image": "https://gori.me/uploads/2026/12/1798005737759-Things-support-MCP-800x500.jpeg"
+  },
+  {
+   "url": "https://conmeshi.com/post-279050/",
+   "title": "焼パスタ チーズ&カルボナーラ【ファミリーマート】ソースたっぷりの焼パスタです!!",
+   "blog": "inukichi",
+   "published": "2026-12-23T06:00:00Z",
+   "summary": "【商品紹介】 ファミリーマートの商品「焼パスタ チーズ&カルボナーラ」を食べてみました。 カルボナーラに特製チーズソースをトッピングして焼上げた焼パスタです。 発売日：2026年12月15日 554円（税込598 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122697.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/carrier-610722/",
    "title": "iPhone17、何年使って売ると安い？",
    "blog": "iphone-mania",
    "published": "2026-12-23T05:04:08Z",
-   "summary": "iPhone17の256GBをApple Storeで一括購入し、途中で売ると、1年あたりの費用は売るまでの年数によって変わります。アメモバの買取の上限額を目安にすると、最も安いのは5年使う場合の26,360円、最も高い […]",
+   "summary": "iPhone17の256GBをApple Storeで一括購入し、途中で売ると、1年あたりの費用は売るまでの年数によって変わります。スマホ買取サービス「アメモバ」の買取の上限額を目安にすると、最も安いのは5年使う場合の2 […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610722-202612.jpg"
   },
   {
@@ -19,10 +51,10 @@
   },
   {
    "url": "https://netaful.jp/seven-eleven/0220328.html",
-   "title": "【セブン】「７プレミアム オニオングラタン味ヌードル」181円！どろっと濃厚を想像したらやさしいオニオンスープに麺だった",
+   "title": "【セブン】「7プレミアム オニオングラタン味ヌードル」181円！どろっと濃厚を想像したらやさしいオニオンスープに麺だった",
    "blog": "netaful-eat",
    "published": "2026-12-23T03:40:00Z",
-   "summary": "セブンイレブンの「７プレミアム オニオングラタン味ヌードル」を食べました。「７プレミアム オニオングラタン味ヌードル」は、セブンイレブンが2026年12月15日から発売したカップ麺です。 セブンイレブンの「７プレミアム ...",
+   "summary": "セブンイレブンの「7プレミアム オニオングラタン味ヌードル」を食べました。「7プレミアム オニオングラタン味ヌードル」は、セブンイレブンが2026年12月15日から発売したカップ麺です。 セブンイレブンの「7プレミアム ...",
    "image": "https://netaful.jp/wp-content/uploads/2026/12/711-onigura-cup-004-485x364.jpg"
   },
   {
@@ -78,7 +110,7 @@
    "title": "iOS27がGalaxy S26で起動〜エミュレーター不要の「iDroid」で実現",
    "blog": "iphone-mania",
    "published": "2026-12-23T01:01:23Z",
-   "summary": "Appleの最新OSであるiOS27が、SamsungのスマートフォンGalaxy S26の上で、エミュレーターを使わずに起動したと、米メディア9to5Macが現地時間12月22日に伝えました。Android上でiOSを […]",
+   "summary": "Appleの最新OSであるiOS27が、SamsungのスマートフォンGalaxy S26の上で、エミュレーター（別の機器をまねて動かすソフト）を使わずに起動したと、米メディア9to5Macが現地時間12月22日に伝えま […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610716-202612.jpg"
   },
   {
@@ -3088,30 +3120,6 @@
    "published": "2026-12-16T07:00:45Z",
    "summary": "Appleの最新アップデートiOS27.3で、プライバシー保護機能「iCloud Private Relay（プライベートリレー）」からユーザーのIPアドレスが漏れるバグが再発したと、米メディアAppleInsiderが […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/09/19/Apple-Siri-AI-conversation-01.jpg"
-  },
-  {
-   "url": "https://shingekifood.com/entry/2026/12/16/154416",
-   "title": "【マクドナルド】お得なパーティーセットはポテトが一番多い！「無料のケチャップ」「都心型では720円も安い」",
-   "blog": "shingeki",
-   "published": "2026-12-16T06:44:16Z",
-   "summary": "毎日、進撃の正直レビューをお届けします。 2026年12月16日（水）から2026年12月31日（木）まで、マクドナルドが「トクニナルド パーティーセット」シリーズを新発売しました。 期間限定の「トクニナルド」、ナゲット・チキン・ポテトなど…",
-   "image": "https://cdn.image.st-hatena.com/image/scale/21ee2d9f5b4262ee5dc1b50fb7918551973d613c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261216%2F20261216154017.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/mac-610183/",
-   "title": "Mini LED搭載MacBook Proは2027年秋で終了か〜OLEDタッチに一本化",
-   "blog": "iphone-mania",
-   "published": "2026-12-16T06:00:35Z",
-   "summary": "AppleがMini LEDディスプレイ搭載の高性能MacBook Proを、2027年秋にも生産終了する可能性があると、Bloombergのマーク・ガーマン記者がニュースレター「Power On」で伝えました。中国メデ […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/10/29/OLED-MacBook-Pro_2.jpg"
-  },
-  {
-   "url": "https://gori.me/sale/apple-refurbished/173940",
-   "title": "Apple整備済Mac、34モデル追加。M5 MacBook Airは20.4万円、Neoは10.2万円から",
-   "blog": "gorime",
-   "published": "2026-12-16T05:54:30Z",
-   "summary": "Apple公式のMac整備済製品に34モデルが追加され、購入できるのは159モデルになった。13インチMacBook Air（M5）は204,800円、MacBook Neoは102,800円、16インチMacBook Pro（M5 Pro…",
-   "image": "https://gori.me/uploads/2026/12/1797400458196-Mac-Refurbished-model-2026-12-16-800x658.jpg"
   }
  ]
 }
