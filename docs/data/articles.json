@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-23T18:45:13Z",
+ "generated": "2026-12-23T21:45:23Z",
  "articles": [
+  {
+   "url": "https://gori.me/google/google-news/174201",
+   "title": "Google AI Pro、半額の年間プランが解約される報告",
+   "blog": "gorime",
+   "published": "2026-12-23T21:40:00Z",
+   "summary": "ブラックフライデーに半額で買ったGoogle AI Proの年間プランが、本人が何もしていないのに解約されたという報告が相次いでいる。日割りで返金され、5TBのストレージが使えなくなった人もいる。Googleは「自動化システム」が原因と説明…",
+   "image": "https://gori.me/uploads/2026/03/rubaitul-azad-58HvxSq7rrU-unsplash-800x539.jpg"
+  },
+  {
+   "url": "https://gori.me/mac/mac-news/174185",
+   "title": "MacBookの3つのマイク、話す方向まで分かる",
+   "blog": "gorime",
+   "published": "2026-12-23T21:30:00Z",
+   "summary": "開発者のJeff Kaufman氏が、MacBookに3つあるマイクの音を別々に取り出し、声がどの方向から来たかを当てる試作を作った。macOSの声の処理の設定を有効にすると3本分の音が取れるという。結果はよく当たるが完ぺきではなく、試した…",
+   "image": "https://gori.me/uploads/2022/02/14inch-MacBookPro-2021-on-GoriMe-Desk-03-800x534.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/apple-610794/",
+   "title": "iPhone18とMacBook Neo 2は値上げ回避なるか〜2027年の製品展望",
+   "blog": "iphone-mania",
+   "published": "2026-12-23T21:00:00Z",
+   "summary": "Bloombergのマーク・ガーマン記者が、2026年最後となるポッドキャスト「Power On」で、2027年にAppleが発売する見込みの新製品について、同僚のブラド・サボフ氏（Vlad Savov氏）およびテックレ […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/24/MacBook-Neo-2-AH-1224_1200.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-292522/",
    "title": "７プレミアム 砂肝のアヒージョ風【セブンイレブン】にんにくがしっかりときいたアヒージョ風です!!",
@@ -3168,14 +3192,6 @@
    "published": "2026-12-16T21:45:57Z",
    "summary": "山崎実業の「角度が調節できるマグネットシャワーホルダー タワー」を浴室に2つ付けた。ポール式は高さを変えるたびに締め直す必要があり、子どもには扱いにくかった。背面のマグネットで壁に貼るだけで、角度は3段階。子どもも自分で付け替えている。1個…",
    "image": "https://gori.me/uploads/2026/12/1797387372864-tower-yamazaki-shower-holder-13-800x600.jpg"
-  },
-  {
-   "url": "https://gori.me/apple/apple-news/173946",
-   "title": "Apple、約85億ドルでMicronの米国製メモリを購入。自社5Gモデム向けに2028年生産開始",
-   "blog": "gorime",
-   "published": "2026-12-16T21:30:36Z",
-   "summary": "AppleとMicronが米国時間12月16日に戦略的合意を発表。Appleは自社設計の5Gモデムに載せるLPDDR5Xを、バージニア州Manassas工場から約85億ドルで購入する。Micronは10億ドル超を追加で投じて生産能力を広げる…",
-   "image": "https://gori.me/uploads/2026/08/samuel-angor-h2DMohtW9Y0-unsplash-800x534.jpg"
   }
  ]
 }
