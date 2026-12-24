@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-24T03:45:20Z",
+ "generated": "2026-12-24T04:45:13Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/ios-610801/",
+   "title": "iPhoneの写真がAI編集か見分けられる？JPEGで書き出すと署名なし",
+   "blog": "iphone-mania",
+   "published": "2026-12-24T04:03:59Z",
+   "summary": "AppleがiOS27.3から、AIで編集した写真に「デジタル署名」を付けていることが分かりました。この署名を手がかりにすれば、iPhoneの写真がAIで編集されたものか見分けられる見込みです。署名の有無は、Appleの […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/24/apple-no-metadata-detected-eyecatch.jpg"
+  },
   {
    "url": "https://www.macotakara.jp/news/entry-52689.html",
    "title": "ソフトバンク、Apple Gift Card購入で最大3,000円分のPayPayポイントが貰えるキャンペーンを実施（1/5まで）",
@@ -3224,14 +3232,6 @@
    "published": "2026-12-17T04:47:03Z",
    "summary": "MacRumorsは12月16日（現地時間）、折りたたみ型のiPhone Duoと、iPhone18 ProとiPad miniの2台持ちを比べる動画を公開しました。日本のApple公式ストアで各製品の最低価格を比べると […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/17/8068350cf9f23d2d63bad4a0a9877b17.png"
-  },
-  {
-   "url": "https://iphone-mania.jp/iphone17-610318/",
-   "title": "SIMだけの乗り換え特典、どこが多い？au・楽天・ahamoなど7社",
-   "blog": "iphone-mania",
-   "published": "2026-12-17T04:00:28Z",
-   "summary": "SIMだけで他社から乗り換える場合の特典を比べると、au、楽天モバイル、ahamo、UQモバイルの4社が最大20,000円相当で並び、いちばん額が小さいLINEMOの12,000円相当との差は8,000円です（いずれも1 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/06/25/Apple-iPhone-17-color-lineup-250909_big.large_2x.jpg"
   }
  ]
 }
