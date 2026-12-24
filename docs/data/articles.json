@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-24T13:45:18Z",
+ "generated": "2026-12-24T14:45:14Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/iphone18-610860/",
+   "title": "iPhone18は4,500万台でAir 2は900万台？出荷計画の差は5倍",
+   "blog": "iphone-mania",
+   "published": "2026-12-24T14:43:02Z",
+   "summary": "iPhone Air 2の出荷台数がiPhone18よりずっと少ないと聞くと、人気がないのか、発売後に買いにくいのかが気になります。中国のリーカーは、2027年9月までの世界向けの出荷計画を、標準モデルのiPhone18 […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/24/35dd8bac70935e5eb01119e12607d413.png"
+  },
+  {
+   "url": "https://iphone-mania.jp/iphone-air-610851/",
+   "title": "iPhone Air 2の2眼カメラ搭載は超薄型Face IDで実現？Macに応用も",
+   "blog": "iphone-mania",
+   "published": "2026-12-24T13:48:46Z",
+   "summary": "広角カメラに超広角カメラが追加され、2眼カメラを搭載するとみられているiPhone Air 2について、AppleはFace ID機構を薄型化することで内部部品の干渉を回避するとの予想を、中国SNS「Weibo」ユーザー […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/24/iPhone-Air-2-X8_1200.jpg"
+  },
   {
    "url": "https://taisy0.com/2026/12/24/232441.html",
    "title": "中国BOEが次期｢iPad Air 11インチ｣向けOLEDの量産を開始——来春に発売見込み",
@@ -3272,46 +3288,6 @@
    "published": "2026-12-17T14:47:12Z",
    "summary": "Microsoftが「Surface Laptop Ultra」向けの最新のファームウェアアップデートをリリースし、予期しない再起動が頻繁に発生する可能性がある問題を修正しました。 同社は先日12月10日付けで「Surf […]",
    "image": "https://taisy0.com/wp-content/uploads/2026/10/Surface-Laptop-Ultra-2.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/17/231820.html",
-   "title": "ASUS、NVIDIA RTX Spark搭載ミニPC「ProArt GR1X」を明日から家電量販店等でも順次販売へ",
-   "blog": "taisy0",
-   "published": "2026-12-17T14:40:52Z",
-   "summary": "本日、ASUSが、クリエイター向けブランド「ProArt」より、NVIDIA RTX Sparkを搭載したミニPC「ProArt GR1X」の3モデルを12月18日より順次、全国の家電量販店およびECサイトでも販売すると […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/ProArt-GR1X.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/support/entry-52627.html",
-   "title": "Apple、インドでセルフサービス修理プログラムと純正部品販売代理店プログラムを提供開始",
-   "blog": "macotakara",
-   "published": "2026-12-17T14:23:04Z",
-   "summary": "Self Service Repair Appleが、インドにおいて、セルフサービス修理プログラムと純正部品販売代理店プログラムを提供開始すると発表しています。 両プログラムは、Servifyの「Self Service Repair」を通…",
-   "image": "https://www.macotakara.jp/archives/001/202612/7482b7c337cdb630.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/macintosh/entry-52626.html",
-   "title": "Omdia：Apple、2026年第3四半期の米国におけるPC出荷台数で1位を獲得",
-   "blog": "macotakara",
-   "published": "2026-12-17T14:11:49Z",
-   "summary": "US desktop and notebook shipments (market share and annual growth)：Omdia PC Market Pulse: 3Q26 Informa TechTarget傘下で事業を展…",
-   "image": "https://www.macotakara.jp/archives/001/202612/233222b2c5a1246d.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/17/231817.html",
-   "title": "Apple、｢セルフサービス修理プログラム｣をインドでも提供開始",
-   "blog": "taisy0",
-   "published": "2026-12-17T14:06:54Z",
-   "summary": "本日、Appleが、インドで「Self Service Repair (セルフサービス修理プログラム)」と「Genuine Parts Distributor」の提供を開始したと発表しました。 これにより、インドの個人ユ […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/th_iPhone-Self-Service-Repair.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/17/231813.html",
-   "title": "Google、｢Google検索｣の4ページ目以降のログイン必須化を認める——スパムやスクレイピングへの対抗措置",
-   "blog": "taisy0",
-   "published": "2026-12-17T13:50:59Z",
-   "summary": "昨日あたりからGoogle検索で検索結果の4ページ目以降を閲覧するにはGoogleアカウントへのログインが必須になったとの報告が相次いでおり、筆者の環境でも日本語版のGoogle検索で確認済みですが、Googleが正式に […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/googleSearch202612-2.jpg"
   }
  ]
 }
