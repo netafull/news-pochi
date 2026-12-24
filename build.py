@@ -38,6 +38,7 @@ RELATED = [
     ("https://famires.netaful.jp/", "ファミレスポチ", "ファミレスの期間限定フェア"),
     ("https://campaign.netaful.jp/", "キャンペーンポチ", "チェーンのキャンペーン"),
     ("https://sale.netaful.jp/", "セールカレンダーポチ", "セールとお得な日"),
+    ("https://100kin.netaful.jp/", "100均ポチ", "ダイソーの新商品"),
 ]
 
 
