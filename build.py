@@ -40,6 +40,7 @@ RELATED = [
     ("https://sale.netaful.jp/", "セールカレンダーポチ", "セールとお得な日"),
     ("https://100kin.netaful.jp/", "100均ポチ", "ダイソーの新商品"),
     ("https://gacha.netaful.jp/", "ガチャポチ", "ガチャの新作"),
+    ("https://tenrankai.netaful.jp/", "展覧会ポチ", "展覧会の会期"),
 ]
 
 
