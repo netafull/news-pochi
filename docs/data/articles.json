@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-24T04:45:13Z",
+ "generated": "2026-12-24T05:45:12Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/app-610821/",
+   "title": "AntigravityをiPhoneで無料検証、作成・承認・通知を試した",
+   "blog": "iphone-mania",
+   "published": "2026-12-24T05:43:02Z",
+   "summary": "GoogleのAI開発ツール「Antigravity」のiPhone版を、無料の個人Googleアカウントで試しました。確認できたのは、自宅PCにアプリを導入していない環境でのHTML作成、操作の許可・拒否、完了通知から […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/24/antigravity_official_mobile_wide.png"
+  },
+  {
+   "url": "https://gori.me/sale/apple-refurbished/174205",
+   "title": "Apple整備済Mac、14モデル追加。MacBook Neoは10.2万円、M5 Pro MacBook Proも6モデル",
+   "blog": "gorime",
+   "published": "2026-12-24T05:21:17Z",
+   "summary": "Mac整備済製品に、前回から2日で14モデルが追加。MacBook Neo 7モデル（102,800円から）、M5 Pro MacBook Pro 6モデル、M5 Max MacBook Pro 1モデルが入った。M4 Maxを使う僕が次は…",
+   "image": "https://gori.me/uploads/2026/12/Mac-Refurbished-2026-12-24-800x450.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/24/232414.html",
+   "title": "ソニー、｢DualSense ワイヤレスコントローラー｣の新モデルを準備中か",
+   "blog": "taisy0",
+   "published": "2026-12-24T05:15:40Z",
+   "summary": "PlayStation 5のコントローラー「DualSense ワイヤレスコントローラー」の新モデルが準備されていることが分かりました。 今回、FCC（米連邦通信委員会）に「CFI-ZCT3」という新たなモデルが登場した […]",
+   "image": "https://taisy0.com/wp-content/uploads/2021/05/DualSense.jpg"
+  },
+  {
+   "url": "https://iphone-mania.jp/guide-610800/",
+   "title": "iPhone16 128GB、発売から27か月で発売時より15,000円高く値上がり",
+   "blog": "iphone-mania",
+   "published": "2026-12-24T05:08:08Z",
+   "summary": "iPhone16 128GB（2024年9月20日発売）の新品価格を、Apple Store（SIMフリー・税込）で12月24日に確認したところ139,800円でした。発売時の124,800円より15,000円高い価格で […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610800-202612.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/ios-610801/",
    "title": "iPhoneの写真がAI編集か見分けられる？JPEGで書き出すと署名なし",
@@ -3224,14 +3256,6 @@
    "published": "2026-12-17T05:51:23Z",
    "summary": "OpenAIのGPT-6.3 Astraに、画面が映っていない動画から暗証番号を推測させたところ、5本中4本で10個の候補に正解が入ったという。Intelligence社が12月16日にXで公表した。試されたのは4桁で、カメラは固定、音声入…",
    "image": "https://gori.me/uploads/2026/12/1797486033562-Gussing-the-passcode-for-iphone-with-AI-1-800x558.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iphone18-610321/",
-   "title": "iPhone Duoより2.5万円安い！iPhone18 ProとiPad miniの2台持ち",
-   "blog": "iphone-mania",
-   "published": "2026-12-17T04:47:03Z",
-   "summary": "MacRumorsは12月16日（現地時間）、折りたたみ型のiPhone Duoと、iPhone18 ProとiPad miniの2台持ちを比べる動画を公開しました。日本のApple公式ストアで各製品の最低価格を比べると […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/17/8068350cf9f23d2d63bad4a0a9877b17.png"
   }
  ]
 }
