@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-25T21:45:11Z",
+ "generated": "2026-12-25T22:45:11Z",
  "articles": [
+  {
+   "url": "https://gori.me/macbookair/174212",
+   "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
+   "blog": "gorime",
+   "published": "2026-12-25T22:31:46Z",
+   "summary": "Fermion Researchが公開した「Neutrino-2」は、19.5GBのAIを4.8GBに縮め、ファンの無い16GBのM5 MacBook Airで毎秒最大102.1トークンで動くとしている。9つの試験では公式版の98.8%の成…",
+   "image": "https://gori.me/uploads/2026/08/daniel-romero-AW3Bqveb24w-unsplash-800x535.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/apple-610917/",
    "title": "iPhone20のMagSafeが2重リングに？薄型化と磁気吸着力向上が狙い",
@@ -3096,22 +3104,6 @@
    "published": "2026-12-18T22:50:03Z",
    "summary": "Appleが2027年下半期（7月〜12月）に発表すると噂されるAirPods Pro 4（仮称）について、リーカーのジョン・プロッサー氏が自身のYouTubeチャンネル「fpt.」でイメージ動画を公開しました。 動画で […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/AirPods-Pro-4-fpt_1.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/android-610489/",
-   "title": "Google Pixel 11aの主な仕様が流出〜処理性能や本体カラーが判明か",
-   "blog": "iphone-mania",
-   "published": "2026-12-18T22:00:00Z",
-   "summary": "Googleが2027年春に発売すると噂のミドルレンジスマートフォン「Google Pixel 11a」の製品紹介資料とみられる画像が、オーストラリアの家電量販店「JB Hi-Fi」の店頭で撮影され、Redditに投稿さ […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/th_Google-Pixel-11a-1219_2.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-291222/",
-   "title": "チョコホイップデニッシュ チョコチップ入り【セブンイレブン】チョコづくしの美味しいデニッシュです!!",
-   "blog": "inukichi",
-   "published": "2026-12-18T22:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの今週の新商品「チョコホイップデニッシュ チョコチップ入り」を食べてみました。 ココアを配合したデニッシュ生地に、チョコホイップとチョコチップを挟んだ菓子パンです。 208円（税込224.64 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121838-1.jpg"
   }
  ]
 }
