@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-24T23:45:12Z",
+ "generated": "2026-12-25T00:45:12Z",
  "articles": [
+  {
+   "url": "https://netaful.jp/iphone/0220475.html",
+   "title": "「iPhone 20」の噂：無印モデルは薄く軽くなってバッテリーも増える｜MagSafeの磁石は2つのリングに？",
+   "blog": "netaful-apple",
+   "published": "2026-12-25T00:00:00Z",
+   "summary": "MacRumorsによると、通常モデルの「iPhone 20」は「iPhone 18」より薄く軽くなり、バッテリー容量も増える可能性があるそうです。MagSafeの磁石も、1つのリングから同心円状の2つのリングに変わると...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone18-news-1-485x273.jpg"
+  },
   {
    "url": "https://netaful.jp/iphone/0220469.html",
    "title": "「iPhone 18」と「iPhone 18e」のダミーはカメラ台座なし｜「iPhone Air 2」は台座を残してレンズ2つ",
@@ -3176,38 +3184,6 @@
    "published": "2026-12-18T00:54:20Z",
    "summary": "FLiTo Appleが、Hugging Faceにて、画像から3Dモデルへの変換を高速かつワンステップで実現する手法「FLiTo」を公開しています。 B200では0.2秒、M5 Max搭載のMacBookでは3.2秒で処理が完了します。 …",
    "image": "https://www.macotakara.jp/archives/001/202612/f26348c1da2c8ffe.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/18/232141.html",
-   "title": "｢iPhone Air 2｣の新たなダミーモデルの写真公開——2眼カメラ採用で僅かに厚くなる模様",
-   "blog": "taisy0",
-   "published": "2026-12-18T00:29:07Z",
-   "summary": "リーカーのVadim Yuryev氏が、Appleが来春に発売すると言われている「iPhone Air 2」のダミーモデルの写真を公開しています。 「iPhone Air 2」のダミーモデルは先月にも1つ写真が公開されて […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/iPhone-Air-2-dummy-3.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/18/232138.html",
-   "title": "｢iPhone 18e｣の新たなダミーモデルが登場——ディスプレイの大型化やDynamic Island搭載が特徴",
-   "blog": "taisy0",
-   "published": "2026-12-18T00:23:03Z",
-   "summary": "リーカーのVadim Yuryev氏が、Appleが来春に発売すると言われている「iPhone 18e」のダミーモデルの写真を公開しています。 「iPhone 18e」のダミーモデルは先日にも1つ写真が公開されていますが […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/iphone18edummyvs17.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/18/232133.html",
-   "title": "｢iPhone 18｣の新たなダミーモデルが登場——リアカメラのカメラバンプは廃止か",
-   "blog": "taisy0",
-   "published": "2026-12-18T00:11:48Z",
-   "summary": "リーカーのVadim Yuryev氏が、Appleが来春に発売すると言われている「iPhone 18」のダミーモデルの写真を公開しています。 「iPhone 18」のダミーモデルはこれまでにも何度か写真が公開されています […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/iPhone-18-dummy-20261218-1.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/18/232131.html",
-   "title": "iFixitが｢iPad mini (A20 Pro)｣の分解動画を公開——修理し易さは前モデルから向上",
-   "blog": "taisy0",
-   "published": "2026-12-18T00:02:18Z",
-   "summary": "iFixitが、Appleが先月発売した「iPad mini (A20 Pro)」の分解動画を公開しました。 「iPad mini (A20 Pro)」のディスプレイを固定している接着剤は「iMac」に使われているフォー […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/10/ipadmini8-1400x843.jpg"
   }
  ]
 }
