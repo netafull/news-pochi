@@ -1,6 +1,38 @@
 {
- "generated": "2026-12-27T21:45:17Z",
+ "generated": "2026-12-27T22:45:15Z",
  "articles": [
+  {
+   "url": "https://gori.me/apps/mac-app-news/174304",
+   "title": "MacでWindowsアプリが動く無料ツールOSMates。導入10分弱、Proも49ドル買い切り",
+   "blog": "gorime",
+   "published": "2026-12-27T22:25:08Z",
+   "summary": "AppleシリコンのMacでWindows 11やLinux、macOSを動かす無料の仮想化アプリ「OSMates」が公開ベータで配布中。「Show Apps Only」にするとWindowsアプリが1本ずつMacのウィンドウとDockのア…",
+   "image": "https://gori.me/uploads/2026/12/1798406960749-osmates-com-macos-windows11-linux-800x417.jpeg"
+  },
+  {
+   "url": "https://gori.me/macbookpro/174294",
+   "title": "macOS 27、メニューバーのアプリメニューを隠せる。コマンド1行、ノッチのMacBook Pro向き",
+   "blog": "gorime",
+   "published": "2026-12-27T22:05:24Z",
+   "summary": "macOS 27に、メニューバーの「ファイル」「編集」などのアプリのメニューを、ポインタを乗せたときだけ表示する隠し設定がある。ターミナルにコマンドを1行打てば有効になり、1行で元に戻せる。メニューバーの帯は残るので作業スペースは広がらない…",
+   "image": "https://gori.me/uploads/2026/12/1798401057939-Automatically-show-and-hide-menu-bar-800x534.jpeg"
+  },
+  {
+   "url": "https://iphone-mania.jp/carrier-611022/",
+   "title": "auがiPhone17e 512GBを16,800円値下げ〜1月11日までの期間限定",
+   "blog": "iphone-mania",
+   "published": "2026-12-27T22:04:28Z",
+   "summary": "auは、iPhone17e 512GBを2026年12月25日から2027年1月11日までの期間限定で値下げしています。機種代金は186,800円から170,000円になり、一括（機種変更・新規・乗り換え）や返却プログラ […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2025/07/06/iPhoneMania-SIMs.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-293376/",
+   "title": "７Ｐレーズン蒸しパン【セブンイレブン】食べ応え抜群のレーズン蒸しパンです!!",
+   "blog": "inukichi",
+   "published": "2026-12-27T22:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの今週の新商品「７Ｐレーズン蒸しパン」を食べてみました。 レーズン風味豊かな生地にレーズンをトッピングして蒸し上げた、ずっしりボリュームのある蒸しパンです。 188円（税込203.04円） 2 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122268-1.jpg"
+  },
   {
    "url": "https://gori.me/ios/ios-news/174296",
    "title": "Appleの初売り、狙いはApple Watch UltraとiPad mini【広場まとめ 12/21週】",
@@ -3160,22 +3192,6 @@
    "published": "2026-12-20T22:55:26Z",
    "summary": "Keith Haringが絵を描いたとされるMacintosh Plusが、フランスの競売に出品されている。本体の全面とマウス、キーボードに絵が入り、予想落札価格は8000〜1万ユーロ。動作品だがキーが1つ欠けており、米国の電圧仕様とみられ…",
    "image": "https://gori.me/uploads/2026/12/1797805780402-Macintosh-Plus-Haring-Charcter-800x500.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-610603/",
-   "title": "Google Finance、iOSアプリが全世界で登場〜AIが金融の質問に回答",
-   "blog": "iphone-mania",
-   "published": "2026-12-20T22:00:33Z",
-   "summary": "Googleは現地時間12月17日、金融情報サービス「Google Finance」のiOSアプリを全世界で提供開始したと発表しました。中国メディアのIT之家（ITHome）が12月20日に報じています。株価やニュースの […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610603-202612.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-84103/",
-   "title": "【2026年12月15日発売】７Ｐ チョコチップ入りいちごツイストスティック ４本入【セブンイレブン】美味しいいちごスティックです!!",
-   "blog": "inukichi",
-   "published": "2026-12-20T22:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの今週の新商品「７Ｐ チョコチップ入りいちごツイストスティック ４本入」を食べてみました。 いちご風味の生地にチョコチップを練り込み、いちご味のクリームを折り込んで、食べやすいスティック状に焼 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2024/12/2026121238.jpg"
   }
  ]
 }
