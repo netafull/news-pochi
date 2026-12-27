@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-27T01:45:17Z",
+ "generated": "2026-12-27T02:45:12Z",
  "articles": [
+  {
+   "url": "https://www.macotakara.jp/news/entry-52701.html",
+   "title": "C smart「C smart お正月キャンペーン」開催！（2027）",
+   "blog": "macotakara",
+   "published": "2026-12-27T02:18:49Z",
+   "summary": "夢をここから Apple Premium PartnerのC smartが、2027年1月1日(金)から「C smart お正月キャンペーン」を開催すると発表しています。（オンラインストアを除く） キャンペーン期間中は、Apple Watc…",
+   "image": "https://www.macotakara.jp/archives/001/202612/600e7cb6ba59d914.jpg"
+  },
+  {
+   "url": "https://gori.me/macbookpro/174268",
+   "title": "ロゴ光るMacBook Pro PROLED XDR、発売2カ月で4.8万円還元。Apple初売り2027の目玉だ",
+   "blog": "gorime",
+   "published": "2026-12-27T01:50:58Z",
+   "summary": "2027年のAppleの初売りは1月2日から5日まで。MacBook Proは14インチ（M6）が32,000円、16インチとPROLED XDRが48,000円分のギフトカード付きで、米国のブラックフライデーで外れたM6とPROLED X…",
+   "image": "https://gori.me/uploads/2026/12/1798332777531-MacBook-Pro-PROLED-AppleNewYears2027-01-800x534.jpg"
+  },
   {
    "url": "https://shingekifood.com/entry/2026/12/27/103525",
    "title": "【マクドナルド】新作バーガーが3年前とほぼ同じ！コラボ新商品「鬼滅の刃」「ゴジラバーガー」が似ている",
@@ -3168,14 +3184,6 @@
    "published": "2026-12-20T03:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「ＣＡＦＥ ＢＯＸ 骨付きチキンビリヤニ」を食べてみました。 南インドカレーの名店「エリックサウス」監修の商品です。インド米（バスマティライス）を使用し、香り高いスパイスと肉の旨 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/08/2026122337.jpg"
-  },
-  {
-   "url": "https://www.macotakara.jp/etc/category-50/entry-52649.html",
-   "title": "X、Premiumプラン以上で、Grok Build使用時にmacOS仮想化環境が利用可能に",
-   "blog": "macotakara",
-   "published": "2026-12-20T02:34:27Z",
-   "summary": "Grok Build xが、AIコーディングエージェント「Grok Build」（旧称：Cursor）で、Mac VMとAndroidエミュレータのサポートを追加したと発表しています。 追加された「macOS Cloud Agents」は、…",
-   "image": "https://www.macotakara.jp/archives/001/202612/a636b33b0553adf6.jpg"
   }
  ]
 }
