@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-27T22:45:15Z",
+ "generated": "2026-12-27T23:45:12Z",
  "articles": [
+  {
+   "url": "https://netaful.jp/iphone/0220770.html",
+   "title": "「iPhone 20 Pro」の噂：少し幅広になってバッテリーも大きくなる｜画面も6.4インチと7インチに拡大か",
+   "blog": "netaful-apple",
+   "published": "2026-12-27T23:15:00Z",
+   "summary": "MacRumorsによると「iPhone 20 Pro」と「iPhone 20 Pro Max」は、前モデルより少し幅が広くなり、バッテリーも大きくなるそうです。 幅が広がるぶん画面も大きくなる可能性 これは中国のリーカ...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-20-pro-001-2-485x273.jpg"
+  },
+  {
+   "url": "https://taisy0.com/2026/12/28/232540.html",
+   "title": "｢DJI Osmo Nano 2｣、製品画像に続いてパッケージ写真も流出",
+   "blog": "taisy0",
+   "published": "2026-12-27T23:00:00Z",
+   "summary": "DJIは1月7日に中国でモジュール式の小型アクションカメラ「DJI Osmo Nano 2」を発表する予定ですが、その製品画像に続き、パッケージを撮影した写真まで流出しました。 既に製品デザインは明らかになっている為、パ […]",
+   "image": "https://taisy0.com/wp-content/uploads/2026/12/djiosmonano2package.jpg"
+  },
+  {
+   "url": "https://gori.me/macbookpro/174295",
+   "title": "MacBook ProでAIを使うなら48GBあれば安心。1年前の最先端級がネット無しで動く",
+   "blog": "gorime",
+   "published": "2026-12-27T22:45:22Z",
+   "summary": "48GBのMacBook Proに収まる40B未満の公開重みモデルは、最先端のAIに平均11.2か月遅れで追いついている。Epoch AIの分析で、首位のMuse Glimmer 1.5は1年前のGPT-5.2 Proとほぼ同点。ただしコー…",
+   "image": "https://gori.me/uploads/2026/11/1793883544393-Early-Review-of-MacBookPro-M6-Chip-13-1793883544-800x534.jpg"
+  },
+  {
+   "url": "https://gori.me/amazon/amazon-news/174291",
+   "title": "藤沢市、5.5万円のRing防犯ドアホン プロを1,000世帯に無料配布。工事費と録画は自己負担",
+   "blog": "gorime",
+   "published": "2026-12-27T22:45:11Z",
+   "summary": "神奈川県藤沢市とアマゾンジャパンが協定を結び、市内の戸建て1,000世帯に定価5万4,900円の「Ring防犯ドアホン プロ」を無償で配る。申請は2027年1月4日から2月26日までの先着順。無料なのは本体と送料までで、設置工事費と通信費は…",
+   "image": "https://gori.me/uploads/2026/12/1798362413716-Ring-Doorphone-800x800.jpeg"
+  },
+  {
+   "url": "https://netaful.jp/iphone/0220765.html",
+   "title": "「iPhone Duo 2」の噂：カメラも「iPhone 18 Pro」風になるか",
+   "blog": "netaful-apple",
+   "published": "2026-12-27T22:45:00Z",
+   "summary": "MacRumorsによると、第2世代の「iPhone Duo 2」は、背面カメラまわりが「iPhone 18 Pro」に似たものになる可能性が高まっているそうです。 カメラ台座の見た目だけでなくカメラ自体も似る可能性 こ...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-duo-2-001-1-485x273.jpg"
+  },
   {
    "url": "https://gori.me/apps/mac-app-news/174304",
    "title": "MacでWindowsアプリが動く無料ツールOSMates。導入10分弱、Proも49ドル買い切り",
@@ -3128,70 +3168,6 @@
    "published": "2026-12-21T00:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「７Ｐ 禁断のチーズビビンバおにぎり２個入」を食べてみました。 伸びるモッツァレラチーズと、２種類のコチュジャンのコクとうま味が楽しめる２個入おにぎりです。 338円（税込365 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/20261216781.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/21/232278.html",
-   "title": "Apple、｢iOS｣の｢写真｣アプリのライブラリのデザインを刷新か——最新の写真が一番上に表示されるように??",
-   "blog": "taisy0",
-   "published": "2026-12-20T23:43:04Z",
-   "summary": "コード解析者のpdfu氏によると、Appleが「iOS」の「写真」アプリのデザイン刷新をテストしていることが分かりました。 その刷新では、写真ライブラリでの写真の表示順序が新しい順に並べられるようになり、最新の写真が一番 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/iosphotoappLibrary.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/iwatch-610396/",
-   "title": "ChatGPTがApple Watchに対応、「dot」と音声会話",
-   "blog": "iphone-mania",
-   "published": "2026-12-20T23:33:06Z",
-   "summary": "OpenAIは12月17日付のリリースノートで、Apple Watch向けChatGPTアプリを発表しました。日本のApp Storeにも対応表示があり、自分専用のAIアシスタント「dot」とやりとりできる機能です。18 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/18/apple-watch-series12-large.jpg"
-  },
-  {
-   "url": "https://gori.me/apple/apple-news/174087",
-   "title": "Apple Store初の労組店、閉店で職を失った7人が修理店「ACORE」で再出発。2027年1月開店へ",
-   "blog": "gorime",
-   "published": "2026-12-20T23:32:13Z",
-   "summary": "2026年6月に閉店した米Apple Towson Town Centerの元店員7人が、労働者協同組合の修理店「ACORE」を設立する。開店は2027年初めで、保証の切れたiPhoneやMacBookの修理とアクセサリー販売から始める。保…",
-   "image": "https://gori.me/uploads/2026/12/1797808132166-Apple-Towson-Town-Center-800x520.jpeg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/21/232275.html",
-   "title": "ソニー、インドで同社初のステムがある新型ワイヤレスイヤホンの発表を予告",
-   "blog": "taisy0",
-   "published": "2026-12-20T23:31:56Z",
-   "summary": "The Walkman Blogによると、ソニーがインドで新型ワイヤレスイヤホンを2027年1月7日に発表することを予告していることが分かりました。 そのティザー画像が上記画像ですが、ティザー画像からはこの新型イヤホンが […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/sonyindiaTeaser202612.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/21/232273.html",
-   "title": "【本日限り】Apple、Apple Watchのアクティビティチャレンジ｢ワールドメディテーションデーチャレンジ｣を開催中",
-   "blog": "taisy0",
-   "published": "2026-12-20T23:21:18Z",
-   "summary": "昨日にお伝えした通り、本日、Appleが「World Meditation Day （世界瞑想デー）」に合わせて、Apple Watchのアクティビティチャレンジ「ワールドメディテーションデーチャレンジ」を開催しています […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/challenge20261221.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/21/232271.html",
-   "title": "X、タイムラインから｢表示回数｣だけでなく｢いいね数｣や｢リポスト数｣も消える方向か——マスク氏｢重視すべきは投稿の質だけ｣",
-   "blog": "taisy0",
-   "published": "2026-12-20T23:17:44Z",
-   "summary": "Xでは最近になってタイムラインで投稿の詳細を閲覧しなければ表示回数を確認することが出来なくなりましたが、今後、「いいね」や「リポスト」の件数も非表示になる可能性が浮上しました。 これはイーロン・マスク氏が明らかにしたもの […]",
-   "image": "https://taisy0.com/wp-content/uploads/2025/08/xlogonew202508.jpg"
-  },
-  {
-   "url": "https://netaful.jp/apple/0220048.html",
-   "title": "Apple、他社製スマートウォッチでもiPhoneの通知に返信できるように｜日本で2027年に3機能を開放へ",
-   "blog": "netaful-apple",
-   "published": "2026-12-20T23:00:00Z",
-   "summary": "9to5Macによると、Appleは2027年に日本で、他社製スマートウォッチからiPhoneの通知に返信できるようにする計画です。 他社製スマートウォッチで通知への返信などが可能に これは、公正取引委員会が2026年1...",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/smartwatch-notification-reply-485x273.jpg"
-  },
-  {
-   "url": "https://gori.me/mac/mac-news/174083",
-   "title": "Keith Haring絵入りのMacintosh Plus、オークションに。予想落札は8000〜1万ユーロ",
-   "blog": "gorime",
-   "published": "2026-12-20T22:55:26Z",
-   "summary": "Keith Haringが絵を描いたとされるMacintosh Plusが、フランスの競売に出品されている。本体の全面とマウス、キーボードに絵が入り、予想落札価格は8000〜1万ユーロ。動作品だがキーが1つ欠けており、米国の電圧仕様とみられ…",
-   "image": "https://gori.me/uploads/2026/12/1797805780402-Macintosh-Plus-Haring-Charcter-800x500.jpg"
   }
  ]
 }
