@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-28T19:45:12Z",
+ "generated": "2026-12-28T20:45:12Z",
  "articles": [
+  {
+   "url": "https://shingekifood.com/entry/2026/12/29/051957",
+   "title": "【肉の日】12月29日に食べたい、人気チェーンの肉グルメ5選（マクドナルド・すき家・松屋・かつやなど）",
+   "blog": "shingeki",
+   "published": "2026-12-28T20:19:57Z",
+   "summary": "毎日、進撃の正直レビューをお届けします。 今回は、肉の日（2026年12月29日）に食べたい、今月食べて記事を書いた人気チェーン店の肉グルメ、個人的なおすすめ5選をまとめて紹介します。 ※すべて新商品です。 ・「マクドナルド」「トクニナルド…",
+   "image": "https://cdn.image.st-hatena.com/image/scale/6213623e0785b891ee76e50abdb750cb7c0d713e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshingeki_food%2F20261216%2F20261216154038.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-290346/",
    "title": "７プレミアム 小籠包【セブンイレブン】ジューシーな味わいの小籠包です!!",
@@ -3168,22 +3176,6 @@
    "published": "2026-12-21T21:05:04Z",
    "summary": "AnthropicがClaudeとClaude Codeのホリデー特典を始めた。日本時間12月22日から2027年1月4日まで、5時間ごとと週間の上限の使用量が半分でカウントされる。対象はPro・Max・Ultra・Team・シート制Ent…",
    "image": "https://gori.me/uploads/2026/12/1797885060581-2x-usage-for-claude-users-800x427.jpg"
-  },
-  {
-   "url": "https://gori.me/it/174110",
-   "title": "Claude Opus 5.6、GPT-6.3 Astraを上回るスコア。Sonnet 5.6も提供開始",
-   "blog": "gorime",
-   "published": "2026-12-21T20:28:44Z",
-   "summary": "Anthropicが米国時間12月21日にOpus 5.6とSonnet 5.6を発表した。料金は5.5と同じ。Opusは複雑なコーディングや3Dデザイン向け、Sonnetは日々の作業と大量処理向けで、ベンチマークは11項目すべてOpusが…",
-   "image": "https://gori.me/uploads/2026/12/1797883798483-claude-opus-5-6-and-sonnet-5-6-800x433.jpg"
-  },
-  {
-   "url": "https://gori.me/ios/ios-news/174107",
-   "title": "iOS 27.3.1やiPadOS 27.3.1など、配信開始。プライベートリレーのIP漏れを修正",
-   "blog": "gorime",
-   "published": "2026-12-21T19:51:08Z",
-   "summary": "iOS 27.3.1とiPadOS 27.3.1が日本時間12月22日未明に配信された。27.3で再発していたiCloudプライベートリレーのIP漏れが修正され、報告者はMyskの2人。ほかに悪用の可能性があるとされるバックアップ機能の脆弱…",
-   "image": "https://gori.me/uploads/2026/12/1797882519491-ios27_3_1-updates-800x500.jpg"
   }
  ]
 }
