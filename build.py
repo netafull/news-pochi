@@ -42,6 +42,7 @@ RELATED = [
     ("https://gacha.netaful.jp/", "ガチャポチ", "ガチャの新作"),
     ("https://tenrankai.netaful.jp/", "展覧会ポチ", "展覧会の会期"),
     ("https://sapa.netaful.jp/", "SA・PAポチ", "高速道路の駐車場と設備"),
+    ("https://omosa.netaful.jp/", "食べ物の重さポチ", "食べ物の実測の重さ"),
 ]
 
 
