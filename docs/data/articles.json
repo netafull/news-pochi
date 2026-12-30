@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-30T22:45:13Z",
+ "generated": "2026-12-30T23:45:13Z",
  "articles": [
+  {
+   "url": "https://gori.me/mac/mac-news/174384",
+   "title": "スマートホームのハブを1台減らせるかも。MacをZigbeeの親機にする無料ツールが登場",
+   "blog": "gorime",
+   "published": "2026-12-30T23:05:49Z",
+   "summary": "M3世代以降のMacの多くに入っているのに、macOSがほとんど使っていないThreadチップ。そのチップで、Hueブリッジのような専用ハブ無しにMacをZigbeeの親機にする無料ツール「maczigbee」が公開された。なぜそんなことが…",
+   "image": "https://gori.me/uploads/2026/12/1798668685175-user_pascal-JxgSbyAqUlk-unsplash-800x534.jpg"
+  },
   {
    "url": "https://gori.me/mac/mac-news/174382",
    "title": "MacBook、2年以内の故障率は0.6%。2位のDellの半分、らしい",
@@ -2488,38 +2496,6 @@
    "published": "2026-12-23T23:46:14Z",
    "summary": "12月下旬、タッチ対応MacBook Proに不振説と品薄説が相次ぎました。どちらにも販売台数の裏付けがなく、売れていないとも好調とも決められません。米国で1月着だったのは、映り込みをさらに抑えるNano-texture […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/24/MacBook-Pro-PROLED-Touch-1.webp"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0220379.html",
-   "title": "「iPhone 18」の噂：コストダウンのしわ寄せで批判されるかも？ でも価格の安さでよく売れるという予測",
-   "blog": "netaful-apple",
-   "published": "2026-12-23T23:45:00Z",
-   "summary": "MacRumorsによると、「iPhone 18」はコストダウンのしわ寄せで批判されるかもしれませんが、価格の安さでよく売れるという予測が出ています。 iPhone 17より劣るわけではない これはリーカーのInstan...",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-18-001-485x273.jpg"
-  },
-  {
-   "url": "https://gori.me/mac/mac-news/174197",
-   "title": "M5 MaxのMacで95BのAIが23.19GiBで動いた。無料のInferrax、MLXの約1.55倍速",
-   "blog": "gorime",
-   "published": "2026-12-23T23:25:06Z",
-   "summary": "Mac専用の推論エンジン「Inferrax」がGitHubで公開。作者の計測では、950億パラメータのMoEモデルを最大約23.19GiBのメモリで動かし、Apple純正MLXの約1.55倍の速さだったとしている。必要なエキスパートだけをメ…",
-   "image": "https://gori.me/uploads/2026/12/1798057657527-boliviainteligente-DEci5GH0r0k-unsplash-800x500.jpg"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0220376.html",
-   "title": "「iPhone 20 Pro」の噂まとめ：20周年モデルの新機能3つ",
-   "blog": "netaful-apple",
-   "published": "2026-12-23T23:15:00Z",
-   "summary": "9to5Macが、2027年秋に登場する見込みの「iPhone 20 Pro」と「iPhone 20 Pro Max」について、これまでの噂から新機能3つをまとめています。iPhone発売20周年の節目に合わせた大きなデ...",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-20-pro-roundup-001-485x273.jpg"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0220373.html",
-   "title": "「iPhone 20 Pro」の噂：全面ガラスは難しかった？ ネジで割れてしまう問題",
-   "blog": "netaful-apple",
-   "published": "2026-12-23T23:00:00Z",
-   "summary": "MacRumorsによると、2027年秋の「iPhone 20 Pro」と「iPhone 20 Pro Max」は、前面と背面のガラスの間に細い金属の帯を残す形になる可能性があるそうです。 全面ガラス案は初期に断念か、四...",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-20-pro-001-485x273.jpg"
   }
  ]
 }
