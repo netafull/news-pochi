@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-31T03:45:13Z",
+ "generated": "2026-12-31T04:45:13Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/apple-611219/",
+   "title": "iPhone20 Proのベゼルはどう消える？光の屈折で実現する新デザインを図で解説",
+   "blog": "iphone-mania",
+   "published": "2026-12-31T03:50:05Z",
+   "summary": "2027年秋に発売されると噂のiPhone発売20周年モデル「iPhone20 Pro」について、上下左右の4辺が湾曲するカバーガラスを用いてベゼルを目立たなくする光学的な仕組みを、リーカーのIce Universe氏（ […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/08/13/iPhone20-Pro-Max-AH-0813.jpg"
+  },
   {
    "url": "https://iphone-mania.jp/goods-611201/",
    "title": "【レビュー】iPhone Duo用ケブラー製Deffケース、薄さとヒンジ保護を両立",
@@ -2488,14 +2496,6 @@
    "published": "2026-12-24T05:08:08Z",
    "summary": "iPhone16 128GB（2024年9月20日発売）の新品価格を、Apple Store（SIMフリー・税込）で12月24日に確認したところ139,800円でした。発売時の124,800円より15,000円高い価格で […]",
    "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610800-202612.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/ios-610801/",
-   "title": "iPhoneの写真がAI編集か見分けられる？JPEGで書き出すと署名なし",
-   "blog": "iphone-mania",
-   "published": "2026-12-24T04:03:59Z",
-   "summary": "AppleがiOS27.3から、AIで編集した写真に「デジタル署名」を付けていることが分かりました。この署名を手がかりにすれば、iPhoneの写真がAIで編集されたものか見分けられる見込みです。署名の有無は、Appleの […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/24/apple-no-metadata-detected-eyecatch.jpg"
   }
  ]
 }
