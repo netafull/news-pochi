@@ -1,6 +1,30 @@
 {
- "generated": "2027-01-01T22:45:17Z",
+ "generated": "2027-01-01T23:45:12Z",
  "articles": [
+  {
+   "url": "https://gori.me/macbookair/174433",
+   "title": "MacBook Proの初売り2027、買うならPROLED XDR。還元率1位のMacBook Airも、M5で十分なら今買っていい",
+   "blog": "gorime",
+   "published": "2027-01-01T23:25:36Z",
+   "summary": "MacBookの初売り2027で、どれを買うべきか。MacBook Pro PROLED XDRは48,000円分、MacBook Airは32,000円分のギフトカードが付く。価格と実質を7モデルで並べ、MacBook Airを今買ってい…",
+   "image": "https://gori.me/uploads/2027/01/1798840985940-MacBook-Pro-on-New-Years-Sale-Apple-800x500.jpg"
+  },
+  {
+   "url": "https://www.macotakara.jp/entry-52723.html",
+   "title": "スキンで表示デザインを自由に変えられるメディアプレイヤー「Winamp for Mac」リリース",
+   "blog": "macotakara",
+   "published": "2027-01-01T22:52:21Z",
+   "summary": "Winamp for Mac Kasun Peirisが、1997年にNullsoftでJustin Frankel氏とDmitry Boldyrev氏が開発したオリジナル版「Winamp」にインスパイアされたMac用メディアプレイヤー「W…",
+   "image": "https://www.macotakara.jp/archives/001/202701/029acbee3f79da68.jpg"
+  },
+  {
+   "url": "https://netaful.jp/apple/0221138.html",
+   "title": "【Apple】「Appleの初売り」が始まった｜最高48,000円分のギフトカードと限定AirTag、買い方次第で三重取り（1/5まで）",
+   "blog": "netaful-apple",
+   "published": "2027-01-01T22:30:00Z",
+   "summary": "Appleが2027年1月2日から5日まで、最高48,000円分のギフトカードや限定のAirTagがもらえる「Appleの初売り」を始めました。2026年12月27日に発表された予告記事で紹介したとおり、今年はDarum...",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/apple-hatsuuri-2027-001-485x364.jpg"
+  },
   {
    "url": "https://www.macotakara.jp/apple_store/entry-52722.html",
    "title": "Apple、最高で48,000円分のApple Gift Cardが貰える「Appleの初売り2027」を開催（1/5まで）",
@@ -2384,14 +2408,6 @@
    "published": "2026-12-25T23:55:59Z",
    "summary": "オランダのアムステルダム地方裁判所が2026年12月24日、Ray-Ban Metaなどカメラ付きメガネの販売停止をMetaに仮処分で命じた。撮影中の光が目立たず、撮られていることに気づきにくいと判断。守らなければ2027年1月18日から1…",
    "image": "https://gori.me/uploads/2024/05/Meta-Ray-Ban-Glasses-800x489.jpeg"
-  },
-  {
-   "url": "https://gori.me/iphone/iphone-news/174224",
-   "title": "AirDrop「連絡先のみ」でiPhone乗っ取り攻撃のおそれ。素通りの穴、iOS 27.3.1で修正",
-   "blog": "gorime",
-   "published": "2026-12-25T22:57:03Z",
-   "summary": "AirDropを「連絡先のみ」にしていても、iOS 27.3までのiPhoneは近くのパソコンになりすまされ、PDFから乗っ取れることをCalifが実演した。原因の穴はiOS 27.3.1で修正済み。ただ盗んだ鍵を使う2つ目の攻撃は27.3…",
-   "image": "https://gori.me/uploads/2026/12/1798238657971-airdrophentai2_TP_V-800x480.jpg"
   }
  ]
 }
