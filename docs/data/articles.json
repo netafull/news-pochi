@@ -1,6 +1,30 @@
 {
- "generated": "2027-01-01T21:45:13Z",
+ "generated": "2027-01-01T22:45:17Z",
  "articles": [
+  {
+   "url": "https://www.macotakara.jp/apple_store/entry-52722.html",
+   "title": "Apple、最高で48,000円分のApple Gift Cardが貰える「Appleの初売り2027」を開催（1/5まで）",
+   "blog": "macotakara",
+   "published": "2027-01-01T22:25:12Z",
+   "summary": "Appleの初売り2027 Appleが、2027年1月2日〜5日にApple公式サイトとApple Storeにて、対象製品を買うと、最高48,000円分のApple Gift Cardがもらえる「Appleの初売り」を開催しています。（…",
+   "image": "https://www.macotakara.jp/archives/001/202701/6847a34c73c08dbc.png"
+  },
+  {
+   "url": "https://conmeshi.com/post-293413/",
+   "title": "ふんわりドーナツ ミルクホイップサンド【セブンイレブン】ミルクの味わいを楽しめるふんわりドーナツです!!",
+   "blog": "inukichi",
+   "published": "2027-01-01T22:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの商品「ふんわりドーナツ ミルクホイップサンド」を食べてみました。 ふんわりとしたイースト生地のドーナツに、ミルク風味のホイップをサンドしたドーナツです。 178円（税込192.24円） 20 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2027/01/2026121638.jpg"
+  },
+  {
+   "url": "https://gori.me/apple-watch/174426",
+   "title": "Apple Watchの初売り2027、イチオシはUltra 4。1.6万円＋α戻ってくる、2日持つ電池は別格だ",
+   "blog": "gorime",
+   "published": "2027-01-01T21:55:20Z",
+   "summary": "Apple Watchの初売りは1月5日まで。Ultra 4に16,000円分、Series 12とSE 3に8,000円分のApple Gift Cardが付く。楽天リーベイツの3％も引いた実質価格と、電池・画面・健康機能の違いを表で比較…",
+   "image": "https://gori.me/uploads/2027/01/1798836632176-Apple-Watch-Ultra-4-New-Year-Campaign_2-800x500.jpg"
+  },
   {
    "url": "https://gori.me/it/174431",
    "title": "ポケふたの公式ページが止まり、ファンサイトに検索10倍",
@@ -2368,30 +2392,6 @@
    "published": "2026-12-25T22:57:03Z",
    "summary": "AirDropを「連絡先のみ」にしていても、iOS 27.3までのiPhoneは近くのパソコンになりすまされ、PDFから乗っ取れることをCalifが実演した。原因の穴はiOS 27.3.1で修正済み。ただ盗んだ鍵を使う2つ目の攻撃は27.3…",
    "image": "https://gori.me/uploads/2026/12/1798238657971-airdrophentai2_TP_V-800x480.jpg"
-  },
-  {
-   "url": "https://gori.me/macbookair/174212",
-   "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
-   "blog": "gorime",
-   "published": "2026-12-25T22:31:46Z",
-   "summary": "Fermion Researchが公開した「Neutrino-2」は、19.5GBのAIを4.8GBに縮め、ファンの無い16GBのM5 MacBook Airで毎秒最大102.1トークンで動くとしている。9つの試験では公式版の98.8%の成…",
-   "image": "https://gori.me/uploads/2026/08/daniel-romero-AW3Bqveb24w-unsplash-800x535.jpg"
-  },
-  {
-   "url": "https://netaful.jp/iphone/0220567.html",
-   "title": "「iPhone 20 Pro」の噂：四辺曲面ガラスの写真が流出｜Foxconnから漏れたカバーガラス",
-   "blog": "netaful-apple",
-   "published": "2026-12-25T22:30:00Z",
-   "summary": "9to5Macによると、2027年秋に発売されるとみられる「iPhone 20 Pro」シリーズの四辺曲面カバーガラスとされる写真が流出しました。 上下左右へ曲がり込むガラスでベゼルは見えなく これはリーカーのIce U...",
-   "image": "https://netaful.jp/wp-content/uploads/2026/12/iphone-20-pro-001-1-485x273.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-292988/",
-   "title": "ティラミスクリームデニッシュ【セブンイレブン】ティラミスの味わいを楽しめる菓子パンです!!",
-   "blog": "inukichi",
-   "published": "2026-12-25T22:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの今週の新商品「ティラミスクリームデニッシュ」を食べてみました。 コーヒーシロップが染み込んだ歯切れのよいデニッシュ生地に２種類のクリームをサンドした菓子パンです。 248円（税込267.84 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121518.jpg"
   }
  ]
 }
