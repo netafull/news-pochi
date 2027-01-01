@@ -1,6 +1,22 @@
 {
- "generated": "2027-01-01T20:45:14Z",
+ "generated": "2027-01-01T21:45:13Z",
  "articles": [
+  {
+   "url": "https://gori.me/it/174431",
+   "title": "ポケふたの公式ページが止まり、ファンサイトに検索10倍",
+   "blog": "gorime",
+   "published": "2027-01-01T21:33:47Z",
+   "summary": "ポケモンのマンホール「ポケふた」の公式ページが10月下旬から約3週間見られなくなり、個人のファンサイトpokefuta.comにGoogle検索からのクリックが普段の約10倍流れ込んだ。運営者によると月間利用者は最大約15万人に増えたが、1…",
+   "image": "https://gori.me/uploads/2027/01/1798839204871-pokefuta_dot_com_toppage-800x742.jpg"
+  },
+  {
+   "url": "https://gori.me/gadget/174429",
+   "title": "Plaudの録音と文字起こし、第三者に見られていた。対象者にはメールで通知",
+   "blog": "gorime",
+   "published": "2027-01-01T21:26:40Z",
+   "summary": "iPhoneに付けて使うAIボイスレコーダー「Plaud」で、一部の利用者の録音・文字起こし・AI要約が第三者に見られていたことが分かった。12月15日に不正アクセスを検知し、対象者にはメールで通知中。人数や日本の利用者が含まれるかは未公表…",
+   "image": "https://gori.me/uploads/2027/01/1798838624725-Plaud-Security-Problem-1-800x436.jpg"
+  },
   {
    "url": "https://conmeshi.com/post-81853/",
    "title": "【2027最新】７プレミアム 厚焼き玉子【セブンイレブン】たまごの美味しさを味わえます!!",
@@ -2376,14 +2392,6 @@
    "published": "2026-12-25T22:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの今週の新商品「ティラミスクリームデニッシュ」を食べてみました。 コーヒーシロップが染み込んだ歯切れのよいデニッシュ生地に２種類のクリームをサンドした菓子パンです。 248円（税込267.84 […]",
    "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026121518.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-610917/",
-   "title": "iPhone20のMagSafeが2重リングに？薄型化と磁気吸着力向上が狙い",
-   "blog": "iphone-mania",
-   "published": "2026-12-25T21:05:05Z",
-   "summary": "2028年春に発売されると噂のiPhone20（仮称）でMagSafeの磁気吸着リングが2重リング構造に変更される理由について、リーカーの定焦数码氏が中国SNS「Weibo」で説明しています。 同氏によれば、MagSaf […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/26/iPhone20-AC-1226_1200.jpg"
   }
  ]
 }
