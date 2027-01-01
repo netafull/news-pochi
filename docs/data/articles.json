@@ -1,6 +1,22 @@
 {
- "generated": "2027-01-01T07:45:11Z",
+ "generated": "2027-01-01T08:45:12Z",
  "articles": [
+  {
+   "url": "https://iphone-mania.jp/app-611268/",
+   "title": "iPhoneだけでアプリを試作〜Codex Cloudに頼んだら3分で完成",
+   "blog": "iphone-mania",
+   "published": "2027-01-01T08:33:43Z",
+   "summary": "OpenAIの「Codex Cloud」が、開発中のiPhoneアプリのプレビューに対応しました。Codex Cloudは、AIコーディングエージェント「Codex」をクラウド上で動かすサービスです。パソコンを使わなくて […]",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2027/01/01/chatgpt-iphone-app-eyecatch.jpg"
+  },
+  {
+   "url": "https://conmeshi.com/post-293668/",
+   "title": "７Ｐ 博多もつ鍋やまや監修 もつ鍋【セブンイレブン】間違いのない美味しさのもつ鍋です!!",
+   "blog": "inukichi",
+   "published": "2027-01-01T08:00:00Z",
+   "summary": "【商品紹介】 セブンイレブンの商品「７Ｐ 博多もつ鍋やまや監修 もつ鍋」を食べてみました。 もつ鍋の名店「博多もつ鍋やまや」監修の、ちゃんぽん麺入りのもつ鍋です。焼きあごだしと本醸造醤油を使用した深みのあるスープと国産牛 […]",
+   "image": "http://conmeshi.com/wp-content/uploads/2027/01/2026121266.jpg"
+  },
   {
    "url": "https://gori.me/apple/apple-news/174413",
    "title": "楽天リーベイツの事前エントリーは今日23時59分まで。Appleの初売りで買う人、忘れると数千円分の損",
@@ -211,7 +227,7 @@
   },
   {
    "url": "https://conmeshi.com/post-293416/",
-   "title": "ふんわりドーナツ いちご＆ホイップサンド【セブンイレブン】いちごの風味を楽しめるふんわりドーナです!!",
+   "title": "ふんわりドーナツ いちご＆ホイップサンド【セブンイレブン】いちごの風味を楽しめるふんわりドーナツです!!",
    "blog": "inukichi",
    "published": "2026-12-31T22:00:00Z",
    "summary": "【商品紹介】 セブンイレブンの商品「ふんわりドーナツ いちご＆ホイップサンド」を食べてみました。 ふんわりとしたイースト生地のドーナツに、いちごジャムとホイップクリームをサンドし、赤色の上掛けをコーティングしたドーナツで […]",
@@ -2360,30 +2376,6 @@
    "published": "2026-12-25T10:05:55Z",
    "summary": "ミニPCでお馴染みのGMKtcが、来月に米ラスベガスで開催される「CES 2027」の特設ページを開設し、新製品の一部情報を公開しています。 まず、次世代フラッグシップゲーミングミニPC「NEO-X6」が2027年3月に […]",
    "image": "https://taisy0.com/wp-content/uploads/2026/12/gmktecces2027-2.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-204354/",
-   "title": "【2026年10月6日発売】手巻寿司 まぐろたたき巻【セブンイレブン】定番具材で美味しい手巻寿司です!!",
-   "blog": "inukichi",
-   "published": "2026-12-25T08:30:00Z",
-   "summary": "【商品紹介】 セブンイレブンの商品「手巻寿司 まぐろたたき巻」を食べてみました。 巻き寿司の定番具材である、まぐろを使った手巻寿司です。 248円（税込267.84円） 2026年10月06日（火）以降順次発売 熱量：1 […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/03/2026121639.jpg"
-  },
-  {
-   "url": "https://iphone-mania.jp/apple-610887/",
-   "title": "iPhone Duo、120万回開閉でも折り目深まらず〜CNET耐久試験の続報",
-   "blog": "iphone-mania",
-   "published": "2026-12-25T08:02:29Z",
-   "summary": "Apple初の折りたたみiPhoneであるiPhone Duoが、米メディアCNETの開閉試験で累計120万回を超え、折り目の大きさと深さは増えておらず、画面に損傷もないと報告されました。 iPhone Maniaが11 […]",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610887-202612.jpg"
-  },
-  {
-   "url": "https://conmeshi.com/post-292008/",
-   "title": "イルキャンティ監修 カーチョエペペ【セブンイレブン】チーズの濃厚な味わいを楽しめるパスタソースです!!",
-   "blog": "inukichi",
-   "published": "2026-12-25T08:00:00Z",
-   "summary": "【商品紹介】 セブンイレブンの商品「イルキャンティ監修 カーチョエペペ」を食べてみました。 ローマ3大パスタの1つとして注目が高まっているカーチョエペペのパスタソースです。ペコリーノロマーノとパルメザンチーズを使用し、チ […]",
-   "image": "http://conmeshi.com/wp-content/uploads/2026/12/2026122268.jpg"
   }
  ]
 }
