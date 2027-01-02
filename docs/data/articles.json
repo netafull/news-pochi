@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:45:12Z",
+ "generated": "2027-01-02T10:45:11Z",
  "articles": [
   {
    "url": "https://conmeshi.com/post-57912/",
@@ -235,10 +235,10 @@
   },
   {
    "url": "https://gori.me/apple/apple-news/174420",
-   "title": "Apple初売り2027スタート。最大4.8万円分の還元は1月5日まで、限定AirTagは先着115,000名",
+   "title": "Apple初売り2027スタート。最大4.8万円分の還元は1月5日まで、限定AirTagはオンライン終了",
    "blog": "gorime",
    "published": "2027-01-01T15:00:48Z",
-   "summary": "Apple初売り2027が1月2日0時に始まった。対象30製品で最大48,000円分のApple Gift Cardがもらえ、iPhone 17など4機種には先着115,000名の限定AirTagが付く。楽天リーベイツを使った買い方、製品ご…",
+   "summary": "Apple初売り2027が1月2日0時に始まった。対象30製品で最大48,000円分のApple Gift Cardがもらえ、iPhone 17など4機種の限定AirTagはオンライン分が初日に終了。楽天リーベイツを使った買い方、製品ごとの…",
    "image": "https://gori.me/uploads/2026/12/1798583948188-Apple-Japan-New-Years-Sale-2027-Products-03-800x534.jpg"
   },
   {
@@ -2336,30 +2336,6 @@
    "published": "2026-12-26T11:00:00Z",
    "summary": "松のやの「“国産黒豚”ロースかつ＆有頭大海老フライ（1尾）定食」を食べました。「“国産黒豚”ロースかつ＆有頭大海老フライ（1尾）定食」は、松のやが2026年12月23日15時から発売した、南九州産の国産黒豚を使ったロース...",
    "image": "https://netaful.jp/wp-content/uploads/2026/12/matsunoya-coupon-secret1-001-485x364.jpg"
-  },
-  {
-   "url": "https://gori.me/mac/mac-news/174231",
-   "title": "macOS 27がAppleシリコン無しで動いた。128コアArm機、1.6TFLOPSでM3 Ultra超え",
-   "blog": "gorime",
-   "published": "2026-12-26T10:20:44Z",
-   "summary": "Jeff Geerling氏が、128コアArm機「Thelio Astra」とRaspberry Pi 5でmacOS 27を仮想化なしに起動した。カーネルを改造して126コアを使い、HPLは1.6TFLOPSでM3 Ultraを上回る。…",
-   "image": "https://gori.me/uploads/2026/12/1798251638960-Hackintosh-in-the-apple-silicon-era-800x500.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/26/232499.html",
-   "title": "OpenAIが開発中のAIハードウェア製品は日本でも発売へ——国内でマーケティングマネージャーを募集中",
-   "blog": "taisy0",
-   "published": "2026-12-26T10:15:48Z",
-   "summary": "OpenAIは初のコンシューマー向けAIデバイスの開発を進めており、その発表・発売時期は早くても2027年春以降になるとみられていますが、CNET JAPANによると、同社がハードウェア製品の日本での発売準備などを担うプ […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/openailogo.jpg"
-  },
-  {
-   "url": "https://taisy0.com/2026/12/26/232497.html",
-   "title": "｢iPhone 18｣の発売日は3月10日(水)という噂",
-   "blog": "taisy0",
-   "published": "2026-12-26T09:53:18Z",
-   "summary": "Appleは来春に「iPhone 18」や「iPhone 18e」「iPhone Air 2」といった新型iPhoneを発売すると言われていますが、その中の「iPhone 18」の発売日に関する噂が出て来ました。 その情 […]",
-   "image": "https://taisy0.com/wp-content/uploads/2026/12/iPhone-18-dummy-20261218-1.jpg"
   }
  ]
 }
