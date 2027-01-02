@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-02T12:45:20Z",
+ "generated": "2027-01-02T13:45:13Z",
  "blogs": {
   "netaful-apple": {
-   "last_success": "2027-01-02T10:45:11Z",
-   "last_error": "https://netaful.jp/mac/feed: HTTP 415; https://netaful.jp/macbook/feed: HTTP 415; https://netaful.jp/iphone/feed: HTTP 415; https://netaful.jp/apple/feed: HTTP 415",
-   "feeds_ok": 0,
+   "last_success": "2027-01-02T13:45:13Z",
+   "last_error": null,
+   "feeds_ok": 4,
    "feeds_total": 4,
-   "fetched": 0,
+   "fetched": 80,
    "excluded": 0,
-   "with_image": 0
+   "with_image": 80
   },
   "gorime": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
@@ -20,7 +20,7 @@
    "with_image": 9
   },
   "iphone-mania": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
@@ -29,16 +29,16 @@
    "with_image": 30
   },
   "macotakara": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
-   "fetched": 18,
-   "excluded": 2,
-   "with_image": 18
+   "fetched": 17,
+   "excluded": 3,
+   "with_image": 17
   },
   "taisy0": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
@@ -47,25 +47,25 @@
    "with_image": 13
   },
   "netaful-eat": {
-   "last_success": "2027-01-02T10:45:11Z",
-   "last_error": "https://netaful.jp/tag/pickup/feed: HTTP 415",
-   "feeds_ok": 0,
-   "feeds_total": 1,
-   "fetched": 0,
-   "excluded": 0,
-   "with_image": 0
-  },
-  "shingeki": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
-   "fetched": 14,
-   "excluded": 16,
-   "with_image": 14
+   "fetched": 20,
+   "excluded": 0,
+   "with_image": 20
+  },
+  "shingeki": {
+   "last_success": "2027-01-02T13:45:13Z",
+   "last_error": null,
+   "feeds_ok": 1,
+   "feeds_total": 1,
+   "fetched": 15,
+   "excluded": 15,
+   "with_image": 15
   },
   "supersalariedman": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
@@ -74,7 +74,7 @@
    "with_image": 24
   },
   "inukichi": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
@@ -83,7 +83,7 @@
    "with_image": 20
   },
   "amaikeiki": {
-   "last_success": "2027-01-02T12:45:20Z",
+   "last_success": "2027-01-02T13:45:13Z",
    "last_error": null,
    "feeds_ok": 1,
    "feeds_total": 1,
